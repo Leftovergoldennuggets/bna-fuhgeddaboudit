@@ -3,40 +3,40 @@
   "source_url": "https://waymo.com/safety/impact/#downloads",
   "data_through": "June 2026",
   "data_through_ym": 202606,
-  "last_updated": "2026-11-16",
+  "last_updated": "2026-11-23",
   "cities": {
     "San Francisco": {
-      "miles_millions": 82.421
+      "miles_millions": 99.105
     },
     "Phoenix": {
-      "miles_millions": 92.121
+      "miles_millions": 102.126
     },
     "Los Angeles": {
-      "miles_millions": 67.098
+      "miles_millions": 82.461
     },
     "Austin": {
-      "miles_millions": 21.064
+      "miles_millions": 26.911
     },
     "Atlanta": {
-      "miles_millions": 8.624
+      "miles_millions": 12.013
     },
     "Miami": {
-      "miles_millions": null
+      "miles_millions": 4.017
     },
     "Orlando": {
-      "miles_millions": null
+      "miles_millions": 3.325
     },
     "Dallas": {
-      "miles_millions": null
+      "miles_millions": 3.551
     },
     "Houston": {
-      "miles_millions": null
+      "miles_millions": 1.957
     },
     "San Antonio": {
-      "miles_millions": null
+      "miles_millions": 1.237
     },
     "Nashville": {
-      "miles_millions": null
+      "miles_millions": 2.396
     },
     "Denver": {
       "miles_millions": null
@@ -60,5 +60,5 @@
       "miles_millions": null
     }
   },
-  "total_miles_millions": 271.329
+  "total_miles_millions": 339.098
 }

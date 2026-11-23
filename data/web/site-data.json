@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-16T19:58:00.121784",
+    "generated_at": "2026-11-23T21:51:51.362939",
     "pipeline_version": "2.0",
     "total_rows_in_merged": 2559,
     "date_range_start": 202009,
@@ -838,59 +838,59 @@
   },
   "city_mileage": {
     "San Francisco": {
-      "miles_millions": 82.421,
+      "miles_millions": 99.105,
       "crashes_in_window": 817,
-      "crashes_per_million_miles": 9.9
+      "crashes_per_million_miles": 8.2
     },
     "Phoenix": {
-      "miles_millions": 92.121,
+      "miles_millions": 102.126,
       "crashes_in_window": 450,
-      "crashes_per_million_miles": 4.9
+      "crashes_per_million_miles": 4.4
     },
     "Los Angeles": {
-      "miles_millions": 67.098,
+      "miles_millions": 82.461,
       "crashes_in_window": 440,
-      "crashes_per_million_miles": 6.6
+      "crashes_per_million_miles": 5.3
     },
     "Austin": {
-      "miles_millions": 21.064,
+      "miles_millions": 26.911,
       "crashes_in_window": 162,
-      "crashes_per_million_miles": 7.7
+      "crashes_per_million_miles": 6.0
     },
     "Atlanta": {
-      "miles_millions": 8.624,
+      "miles_millions": 12.013,
       "crashes_in_window": 61,
-      "crashes_per_million_miles": 7.1
+      "crashes_per_million_miles": 5.1
     },
     "Miami": {
-      "miles_millions": null,
+      "miles_millions": 4.017,
       "crashes_in_window": 13,
-      "crashes_per_million_miles": null
+      "crashes_per_million_miles": 3.2
     },
     "Orlando": {
-      "miles_millions": null,
+      "miles_millions": 3.325,
       "crashes_in_window": 6,
-      "crashes_per_million_miles": null
+      "crashes_per_million_miles": 1.8
     },
     "Dallas": {
-      "miles_millions": null,
+      "miles_millions": 3.551,
       "crashes_in_window": 6,
-      "crashes_per_million_miles": null
+      "crashes_per_million_miles": 1.7
     },
     "Houston": {
-      "miles_millions": null,
+      "miles_millions": 1.957,
       "crashes_in_window": 8,
-      "crashes_per_million_miles": null
+      "crashes_per_million_miles": 4.1
     },
     "San Antonio": {
-      "miles_millions": null,
+      "miles_millions": 1.237,
       "crashes_in_window": 4,
-      "crashes_per_million_miles": null
+      "crashes_per_million_miles": 3.2
     },
     "Nashville": {
-      "miles_millions": null,
+      "miles_millions": 2.396,
       "crashes_in_window": 4,
-      "crashes_per_million_miles": null
+      "crashes_per_million_miles": 1.7
     },
     "Denver": {
       "miles_millions": null,
@@ -1730,7 +1730,7 @@
     "source_url": "https://waymo.com/safety/impact/",
     "study_url": "https://doi.org/10.1080/15389588.2025.2499887",
     "study_citation": "Kusano et al. (2025), Traffic Injury Prevention",
-    "total_rider_only_miles": 271329000,
+    "total_rider_only_miles": 339098000,
     "data_through": "June 2026",
     "serious_crash_reduction_pct": 94.8,
     "injury_crash_reduction_pct": 82.1,
