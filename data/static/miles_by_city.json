@@ -1,9 +1,9 @@
 {
   "description": "Cumulative rider-only miles by metro from the Waymo Safety Impact Data Hub (CSV1). Regenerated automatically by the pipeline.",
   "source_url": "https://waymo.com/safety/impact/#downloads",
-  "data_through": "June 2026",
-  "data_through_ym": 202606,
-  "last_updated": "2026-12-15",
+  "data_through": "September 2026",
+  "data_through_ym": 202609,
+  "last_updated": "2026-12-21",
   "cities": {
     "San Francisco": {
       "miles_millions": 99.105

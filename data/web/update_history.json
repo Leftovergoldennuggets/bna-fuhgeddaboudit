@@ -98,5 +98,15 @@
     "fatal_crashes": 3,
     "moderate_plus": 31,
     "new_crashes": 149
+  },
+  {
+    "date": "2026-12-21",
+    "total_crashes": 2430,
+    "supervised_crashes": 296,
+    "federal_data_through": 202611,
+    "hub_data_through": 202609,
+    "fatal_crashes": 3,
+    "moderate_plus": 34,
+    "new_crashes": 150
   }
 ]

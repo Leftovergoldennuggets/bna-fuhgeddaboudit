@@ -20357,5 +20357,3012 @@
   "__city__Tampa|FL": {
     "lat": 27.944985,
     "lon": -82.458311
-  }
+  },
+  "__city__Charlotte|NC": {
+    "lat": 35.227209,
+    "lon": -80.843083
+  },
+  "__city__Cupertino|CA": {
+    "lat": 37.322893,
+    "lon": -122.03229
+  },
+  "__city__Decatur|GA": {
+    "lat": 30.873661,
+    "lon": -84.574095
+  },
+  "__city__Saint Paul|MN": {
+    "lat": 44.949749,
+    "lon": -93.093103
+  },
+  "v2|Alemany Boulevard near Mt. Vernon Avenue|San Francisco|CA": {
+    "lat": 37.737461,
+    "lon": -122.407204,
+    "precision": "road"
+  },
+  "v2|Valencia Street near McCoppin Street|San Francisco|CA": {
+    "lat": 37.762748,
+    "lon": -122.421698,
+    "precision": "road"
+  },
+  "v2|31 Bush Street, near Sansome Street|San Francisco|CA": {
+    "lat": 37.79123,
+    "lon": -122.399281,
+    "precision": "road"
+  },
+  "v2|Sepulveda Boulevard at National Boulevard|Los Angeles|CA": {
+    "lat": 34.027479,
+    "lon": -118.428126,
+    "precision": "street"
+  },
+  "v2|Euclid Avenue near Arguello Boulevard|San Francisco|CA": {
+    "lat": 37.783648,
+    "lon": -122.458959,
+    "precision": "street"
+  },
+  "v2|Vine Hill Drive near Onion Crossing Drive|Austin|TX": {
+    "lat": 30.173119,
+    "lon": -97.746752,
+    "precision": "road"
+  },
+  "v2|1st Avenue near W. Van Buren Street|Phoenix|AZ": {
+    "lat": 33.4513,
+    "lon": -112.075602,
+    "precision": "street"
+  },
+  "v2|Alma Street near Green Meadow Way|Palo Alto|CA": {
+    "lat": 37.411545,
+    "lon": -122.113281,
+    "precision": "road"
+  },
+  "v2|Sunset Boulevard near N. Wetherly Drive|West Hollywood|CA": {
+    "lat": 34.091162,
+    "lon": -118.382578,
+    "precision": "road"
+  },
+  "v2|West Saint Johns Avenue at Easy Wind Drive|Austin|TX": {
+    "lat": 30.343155,
+    "lon": -97.727342,
+    "precision": "road"
+  },
+  "v2|21st Street near Alabama Street|San Francisco|CA": {
+    "lat": 37.756293,
+    "lon": -122.427042,
+    "precision": "road"
+  },
+  "v2|Green Street near Grant Avenue|San Francisco|CA": {
+    "lat": 37.799834,
+    "lon": -122.407516,
+    "precision": "street"
+  },
+  "v2|the entrance to a parking lot at 1195 Borregas Avenue|Sunnyvale|CA": {
+    "lat": 37.407705,
+    "lon": -122.020303,
+    "precision": "road"
+  },
+  "v2|parking lot at 6214 Cameron Road|Austin|TX": {
+    "lat": 30.320504,
+    "lon": -97.696809,
+    "precision": "street"
+  },
+  "v2|Fillmore Street near Laussat Street|San Francisco|CA": {
+    "lat": 37.778526,
+    "lon": -122.431764,
+    "precision": "road"
+  },
+  "v2|West University Drive at South 52nd Street|Tempe|AZ": {
+    "lat": 33.421603,
+    "lon": -111.969692,
+    "precision": "street"
+  },
+  "v2|Collins Avenue near 10th Street|Miami Beach|FL": {
+    "lat": 25.792692,
+    "lon": -80.129685,
+    "precision": "road"
+  },
+  "v2|West 30th Street at Normandie Avenue|Los Angeles|CA": {
+    "lat": 33.878192,
+    "lon": -118.299812,
+    "precision": "road"
+  },
+  "v2|Thomas Road near North 24th Place|Phoenix|AZ": {
+    "lat": 33.480381,
+    "lon": -112.085812,
+    "precision": "road"
+  },
+  "v2|Seaport Boulevard near the northeastbound U.S. Route 101 on-ramp|Redwood City|CA": {
+    "lat": 37.510774,
+    "lon": -122.200182,
+    "precision": "road"
+  },
+  "v2|South Park View Street near West 7th Street|Los Angeles|CA": {
+    "lat": 34.053587,
+    "lon": -118.282798,
+    "precision": "road"
+  },
+  "v2|South McClintock Drive near East Rio Salado Parkway|Tempe|AZ": {
+    "lat": 33.392575,
+    "lon": -111.90914,
+    "precision": "road"
+  },
+  "v2|Mateo Street near Palmetto Street|Los Angeles|CA": {
+    "lat": 34.026209,
+    "lon": -118.232222,
+    "precision": "road"
+  },
+  "v2|parking lot at 8539 Sunset Boulevard|West Hollywood|CA": {
+    "lat": 34.093725,
+    "lon": -118.378068,
+    "precision": "street"
+  },
+  "v2|Piedmont Road Northeast near Garson Drive Northeast and Adina Drive Northeast|Atlanta|GA": {
+    "lat": 33.818581,
+    "lon": -84.367186,
+    "precision": "road"
+  },
+  "v2|Drumm Street at Washington Street|San Francisco|CA": {
+    "lat": 37.796924,
+    "lon": -122.397104,
+    "precision": "road"
+  },
+  "v2|Polaris Avenue near West Sunset Road|Las Vegas|NV": {
+    "lat": 36.131859,
+    "lon": -115.185586,
+    "precision": "road"
+  },
+  "v2|North Goldwater Boulevard near Fashion Square Drive|Scottsdale|AZ": {
+    "lat": 33.491028,
+    "lon": -111.930197,
+    "precision": "road"
+  },
+  "v2|East 12th Street near South I-35 Frontage Road|Austin|TX": {
+    "lat": 30.272589,
+    "lon": -97.727291,
+    "precision": "road"
+  },
+  "v2|Polk Street at Turk Street|San Francisco|CA": {
+    "lat": 37.782202,
+    "lon": -122.419407,
+    "precision": "street"
+  },
+  "v2|West 30th Street near Cedar Street|Austin|TX": {
+    "lat": 30.29583,
+    "lon": -97.740686,
+    "precision": "road"
+  },
+  "v2|South 1st Street at West Riverside Drive|Austin|TX": {
+    "lat": 30.226541,
+    "lon": -97.769453,
+    "precision": "road"
+  },
+  "v2|Cullen Lane near West Slaughter Lane|Austin|TX": {
+    "lat": 30.165285,
+    "lon": -97.791292,
+    "precision": "road"
+  },
+  "v2|Brazos Street at West 3rd Street|Austin|TX": {
+    "lat": 30.278802,
+    "lon": -97.737337,
+    "precision": "road"
+  },
+  "v2|Melrose Avenue near Highland Avenue|Los Angeles|CA": {
+    "lat": 34.08357,
+    "lon": -118.298071,
+    "precision": "road"
+  },
+  "v2|25th Avenue near California Street|San Francisco|CA": {
+    "lat": 37.783778,
+    "lon": -122.484928,
+    "precision": "street"
+  },
+  "v2|Bosworth Street at Chilton Avenue|San Francisco|CA": {
+    "lat": 37.733709,
+    "lon": -122.435217,
+    "precision": "road"
+  },
+  "v2|Napoleon Street near Evans Avenue|San Francisco|CA": {
+    "lat": 37.746979,
+    "lon": -122.395307,
+    "precision": "street"
+  },
+  "v2|San Jacinto Boulevard near West 3rd Street|Austin|TX": {
+    "lat": 30.284814,
+    "lon": -97.7338,
+    "precision": "road"
+  },
+  "v2|3rd Avenue North at Union Street|Nashville|TN": {
+    "lat": 36.185621,
+    "lon": -86.791875,
+    "precision": "road"
+  },
+  "v2|parking lot at 11570 S. Orange Blossom Trail|Orlando|FL": {
+    "lat": 28.398414,
+    "lon": -81.405937,
+    "precision": "street"
+  },
+  "v2|Geary Boulevard at Steiner Street|San Francisco|CA": {
+    "lat": 37.779741,
+    "lon": -122.493862,
+    "precision": "road"
+  },
+  "v2|4th Avenue North near Union Street|Nashville|TN": {
+    "lat": 36.17407,
+    "lon": -86.785684,
+    "precision": "road"
+  },
+  "v2|Jessie Street near 3rd Street|San Francisco|CA": {
+    "lat": 37.776249,
+    "lon": -122.415944,
+    "precision": "road"
+  },
+  "v2|21st Street near Capp Street|San Francisco|CA": {
+    "lat": 37.756293,
+    "lon": -122.427042,
+    "precision": "road"
+  },
+  "v2|Rhode Island Street near 18th Street|San Francisco|CA": {
+    "lat": 37.761984,
+    "lon": -122.402426,
+    "precision": "street"
+  },
+  "v2|Northwest 42nd Street near Northwest 5th Avenue|Miami|FL": {
+    "lat": 25.81405,
+    "lon": -80.223045,
+    "precision": "road"
+  },
+  "v2|Davis Street near Lee Street|Houston|TX": {
+    "lat": 29.785517,
+    "lon": -95.342769,
+    "precision": "road"
+  },
+  "v2|East Broadway Road near South 23rd Street|Phoenix|AZ": {
+    "lat": 33.406854,
+    "lon": -112.036253,
+    "precision": "road"
+  },
+  "v2|South Rural Road near East Elliot Road|Tempe|AZ": {
+    "lat": 33.37392,
+    "lon": -111.928663,
+    "precision": "road"
+  },
+  "v2|passenger loading zone at 108 1st Avenue South|Nashville|TN": {
+    "lat": 36.162057,
+    "lon": -86.77373,
+    "precision": "road"
+  },
+  "v2|7th Street near Mission Bay Drive|San Francisco|CA": {
+    "lat": 37.775139,
+    "lon": -122.40584,
+    "precision": "road"
+  },
+  "v2|Marietta Boulevard Northwest near West Marietta Street Northwest|Atlanta|GA": {
+    "lat": 33.78614,
+    "lon": -84.427841,
+    "precision": "road"
+  },
+  "v2|Oak Street near Masonic Avenue|San Francisco|CA": {
+    "lat": 37.771821,
+    "lon": -122.445808,
+    "precision": "street"
+  },
+  "v2|Cheshire Bridge Road Northeast at the T-intersection with Manchester Street Northeast|Atlanta|GA": null,
+  "v2|Norman Berry Drive at Lester Street|Atlanta|GA": {
+    "lat": 33.758781,
+    "lon": -84.408879,
+    "precision": "road"
+  },
+  "v2|Clay Street at Larkin Street|San Francisco|CA": {
+    "lat": 37.792519,
+    "lon": -122.419567,
+    "precision": "street"
+  },
+  "v2|Scott Street near Alhambra Street and Francisco Street|San Francisco|CA": {
+    "lat": 37.802058,
+    "lon": -122.441574,
+    "precision": "road"
+  },
+  "v2|Sutter Street near Mason Street|San Francisco|CA": {
+    "lat": 37.789055,
+    "lon": -122.410625,
+    "precision": "street"
+  },
+  "v2|Noe Street near Market Street|San Francisco|CA": {
+    "lat": 37.764621,
+    "lon": -122.432617,
+    "precision": "street"
+  },
+  "v2|Fremont Street near Natoma Street|San Francisco|CA": {
+    "lat": 37.789464,
+    "lon": -122.39544,
+    "precision": "road"
+  },
+  "v2|the passenger loading zone at the Golden Gate Bridge Plaza near Shoreline Highway|San Francisco|CA": null,
+  "v2|Taylor Street near South Good Latimer Expressway|Dallas|TX": {
+    "lat": 32.631656,
+    "lon": -96.956404,
+    "precision": "road"
+  },
+  "v2|Venice Boulevard near Toberman St.|Los Angeles|CA": {
+    "lat": 34.044202,
+    "lon": -118.357991,
+    "precision": "road"
+  },
+  "v2|Evans Avenue near Marin Street|San Francisco|CA": {
+    "lat": 37.742249,
+    "lon": -122.386953,
+    "precision": "road"
+  },
+  "v2|Horner Street near La Cienega Boulevard|Los Angeles|CA": {
+    "lat": 34.049594,
+    "lon": -118.37458,
+    "precision": "road"
+  },
+  "v2|South Centinela Avenue near Jefferson Boulevard|Culver City|CA": {
+    "lat": 33.981087,
+    "lon": -118.395144,
+    "precision": "road"
+  },
+  "v2|parking lot at 3000 Bridgepointe Parkway|San Mateo|CA": {
+    "lat": 37.5611,
+    "lon": -122.280009,
+    "precision": "street"
+  },
+  "v2|North Doheny Drive near Burton Way|Beverly Hills|CA": {
+    "lat": 34.069753,
+    "lon": -118.38972,
+    "precision": "road"
+  },
+  "v2|Oregon Expressway near Waverley Street|Palo Alto|CA": {
+    "lat": 37.442081,
+    "lon": -122.126574,
+    "precision": "road"
+  },
+  "v2|Van Ness Avenue near Jackson Street|San Francisco|CA": {
+    "lat": 37.794095,
+    "lon": -122.42315,
+    "precision": "street"
+  },
+  "v2|Sunset Boulevard at Virgil Avenue|Los Angeles|CA": {
+    "lat": 34.089553,
+    "lon": -118.276805,
+    "precision": "road"
+  },
+  "v2|Stanford Avenue at East 10th Street|Los Angeles|CA": {
+    "lat": 34.040184,
+    "lon": -118.243343,
+    "precision": "road"
+  },
+  "v2|North Spaulding Avenue near Melrose Avenue|Los Angeles|CA": {
+    "lat": 34.095323,
+    "lon": -118.357088,
+    "precision": "road"
+  },
+  "v2|Austin Avenue Northeast near Euclid Avenue Northeast|Atlanta|GA": {
+    "lat": 33.761864,
+    "lon": -84.349838,
+    "precision": "road"
+  },
+  "v2|parking lot at 2201 East Ben White Boulevard|Austin|TX": {
+    "lat": 30.215395,
+    "lon": -97.742361,
+    "precision": "street"
+  },
+  "v2|Cedar Springs Road near Manor Way|Dallas|TX": {
+    "lat": 32.792487,
+    "lon": -96.805026,
+    "precision": "road"
+  },
+  "v2|West Washington Boulevard at Oak Street|Los Angeles|CA": {
+    "lat": 33.994743,
+    "lon": -118.439222,
+    "precision": "road"
+  },
+  "v2|Winklebleck Street near California Street|Redwood City|CA": {
+    "lat": 37.48558,
+    "lon": -122.233609,
+    "precision": "road"
+  },
+  "v2|Hayden Road near East Garfield Street|Scottsdale|AZ": {
+    "lat": 33.501519,
+    "lon": -111.908772,
+    "precision": "road"
+  },
+  "v2|Ellis Street at Taylor Street|San Francisco|CA": {
+    "lat": 37.78512,
+    "lon": -122.411478,
+    "precision": "street"
+  },
+  "v2|6th Street near Jessie Street|San Francisco|CA": {
+    "lat": 37.776249,
+    "lon": -122.415944,
+    "precision": "street"
+  },
+  "v2|Marine Parkway near Island Parkway|Redwood City|CA": {
+    "lat": 37.541071,
+    "lon": -122.248011,
+    "precision": "road"
+  },
+  "v2|North Doheny Drive at Dorrington Avenue|Los Angeles|CA": {
+    "lat": 34.069753,
+    "lon": -118.38972,
+    "precision": "road"
+  },
+  "v2|East Lincoln Drive near North 32nd Street|Phoenix|AZ": {
+    "lat": 33.530962,
+    "lon": -112.025104,
+    "precision": "road"
+  },
+  "v2|Wycliff Avenue at Lemmon Avenue|Dallas|TX": {
+    "lat": 32.816829,
+    "lon": -96.811527,
+    "precision": "street"
+  },
+  "v2|Bush Street near Polk Street|San Francisco|CA": {
+    "lat": 37.78833,
+    "lon": -122.421856,
+    "precision": "street"
+  },
+  "v2|South Munger Boulevard near Lindsley Avenue|Dallas|TX": {
+    "lat": 32.791194,
+    "lon": -96.75634,
+    "precision": "road"
+  },
+  "v2|Battery Street near Clay Street|San Francisco|CA": {
+    "lat": 37.795004,
+    "lon": -122.399972,
+    "precision": "street"
+  },
+  "v2|parking lot at 1047 South Terrace Road|Tempe|AZ": {
+    "lat": 33.417206,
+    "lon": -111.922766,
+    "precision": "street"
+  },
+  "v2|John Lewis Freedom Parkway Northeast near Ralph McGill Boulevard Northeast|Atlanta|GA": {
+    "lat": 33.770026,
+    "lon": -84.349031,
+    "precision": "road"
+  },
+  "v2|9th Street Northwest near Howell Mill Road|Atlanta|GA": {
+    "lat": 33.780568,
+    "lon": -84.404698,
+    "precision": "road"
+  },
+  "v2|Maple Avenue near Lucas Dr|Dallas|TX": {
+    "lat": 32.811381,
+    "lon": -96.822537,
+    "precision": "road"
+  },
+  "v2|Fell Street at Divisadero Street|San Francisco|CA": {
+    "lat": 37.773358,
+    "lon": -122.443073,
+    "precision": "road"
+  },
+  "v2|Sunset Boulevard near Cahuenga Boulevard|Los Angeles|CA": {
+    "lat": 34.089553,
+    "lon": -118.276805,
+    "precision": "road"
+  },
+  "v2|7th Street near Townsend Street|San Francisco|CA": {
+    "lat": 37.771669,
+    "lon": -122.401992,
+    "precision": "street"
+  },
+  "v2|W. 8th Street at S. Spring Street|Los Angeles|CA": {
+    "lat": 34.044035,
+    "lon": -118.255138,
+    "precision": "road"
+  },
+  "v2|East Elwood Street at South 16th Street|Phoenix|AZ": {
+    "lat": 33.414321,
+    "lon": -112.023362,
+    "precision": "road"
+  },
+  "v2|Pacific Boulevard at East 39th Avenue|San Mateo|CA": {
+    "lat": 37.530279,
+    "lon": -122.28781,
+    "precision": "road"
+  },
+  "v2|6th Street near Howard Street|San Francisco|CA": {
+    "lat": 37.7637,
+    "lon": -122.417361,
+    "precision": "street"
+  },
+  "v2|26th Street near Mission Street|San Francisco|CA": {
+    "lat": 37.74902,
+    "lon": -122.417864,
+    "precision": "street"
+  },
+  "v2|West Northwest Highway at Dallas North Tollway|Dallas|TX": {
+    "lat": 32.855488,
+    "lon": -96.865986,
+    "precision": "road"
+  },
+  "v2|Piedmont Road Northeast near Squire Place Northeast|Atlanta|GA": {
+    "lat": 33.818581,
+    "lon": -84.367186,
+    "precision": "road"
+  },
+  "v2|alley between Westwood Drive and White Avenue|Nashville|TN": {
+    "lat": 36.129468,
+    "lon": -86.775381,
+    "precision": "road"
+  },
+  "v2|1st Street near Tehama Street|San Francisco|CA": {
+    "lat": 37.775379,
+    "lon": -122.41164,
+    "precision": "street"
+  },
+  "v2|Northwest 17th Street near Northwest 3rd Avenue|Miami|FL": {
+    "lat": 25.791851,
+    "lon": -80.199974,
+    "precision": "street"
+  },
+  "v2|parking lot at 1100 E Lemon St|Tempe|AZ": {
+    "lat": 33.416828,
+    "lon": -111.921475,
+    "precision": "street"
+  },
+  "v2|parking lot at 2371 Rice Boulevard|Houston|TX": {
+    "lat": 29.717261,
+    "lon": -95.414788,
+    "precision": "street"
+  },
+  "v2|Venice Boulevard at Culver Boulevard|Los Angeles|CA": {
+    "lat": 34.027616,
+    "lon": -118.389946,
+    "precision": "street"
+  },
+  "v2|Latimer Street Northwest near Luckie Street Northwest|Atlanta|GA": {
+    "lat": 33.762231,
+    "lon": -84.396035,
+    "precision": "road"
+  },
+  "v2|East Broadway Road near South Terrace Road|Tempe|AZ": {
+    "lat": 33.407474,
+    "lon": -111.976022,
+    "precision": "road"
+  },
+  "v2|North Highland Avenue Northeast at Saint Augustine Place Northeast|Atlanta|GA": {
+    "lat": 33.790883,
+    "lon": -84.355431,
+    "precision": "road"
+  },
+  "v2|19th Avenue near Sloat Boulevard|San Francisco|CA": {
+    "lat": 37.734198,
+    "lon": -122.475248,
+    "precision": "street"
+  },
+  "v2|Commonwealth Drive near North Stemmons Freeway|Dallas|TX": {
+    "lat": 32.809469,
+    "lon": -96.865295,
+    "precision": "road"
+  },
+  "v2|parking lot on Westheimer Road|Houston|TX": {
+    "lat": 29.736393,
+    "lon": -95.595138,
+    "precision": "street"
+  },
+  "v2|East Oltorf Street near N. Interstate 35 Frontage Road|Austin|TX": {
+    "lat": 30.233739,
+    "lon": -97.741121,
+    "precision": "road"
+  },
+  "v2|Springdale Road near Webberville Road|Austin|TX": {
+    "lat": 30.330398,
+    "lon": -97.654283,
+    "precision": "road"
+  },
+  "v2|parking lot on East Lemon Street near South Terrace Road|Tempe|AZ": {
+    "lat": 33.416113,
+    "lon": -111.934935,
+    "precision": "road"
+  },
+  "v2|parking lot in an alley between South Kilkea Drive and South La Jolla Avenue|Los Angeles|CA": {
+    "lat": 34.068645,
+    "lon": -118.367458,
+    "precision": "road"
+  },
+  "v2|parking lot in an alley between South Kilkea Drive and South La Jolla Avenue|Phoenix|AZ": null,
+  "v2|parking garage entrance on Mason Street near North Point Street|San Francisco|CA": {
+    "lat": 37.803934,
+    "lon": -122.434353,
+    "precision": "road"
+  },
+  "v2|East Rio Salado Parkway at the intersection with a parking lot driveway near South Mill Avenue|Tempe|AZ": {
+    "lat": 33.346005,
+    "lon": -111.93717,
+    "precision": "road"
+  },
+  "v2|parking lot on McFarlane Road near Grand Avenue|Miami|FL": {
+    "lat": 25.726926,
+    "lon": -80.240935,
+    "precision": "road"
+  },
+  "v2|parking lot on 19th Avenue near Quintara Street|San Francisco|CA": {
+    "lat": 37.748508,
+    "lon": -122.475876,
+    "precision": "street"
+  },
+  "v2|North First Street near Headquarters Drive|San Jose|CA": {
+    "lat": 37.379475,
+    "lon": -121.923018,
+    "precision": "road"
+  },
+  "v2|Driscoll Street at Peden Street|Houston|TX": {
+    "lat": 29.736416,
+    "lon": -95.406254,
+    "precision": "road"
+  },
+  "v2|Thomas Road at North 18th Place|Phoenix|AZ": {
+    "lat": 33.480381,
+    "lon": -112.085812,
+    "precision": "road"
+  },
+  "v2|the entrance to a parking lot on West Hyde Park Boulevard near Vesta Street|Inglewood|CA": {
+    "lat": 33.967737,
+    "lon": -118.370112,
+    "precision": "road"
+  },
+  "v2|Southwest 2nd Avenue near Southwest 9th Street|Miami|FL": {
+    "lat": 25.765006,
+    "lon": -80.197475,
+    "precision": "street"
+  },
+  "v2|Fillmore Street near Grove Street|San Francisco|CA": {
+    "lat": 37.776876,
+    "lon": -122.431512,
+    "precision": "street"
+  },
+  "v2|Northwest 21st Street near Northwest 8th Avenue|Miami|FL": {
+    "lat": 25.79564,
+    "lon": -80.225367,
+    "precision": "road"
+  },
+  "v2|parking lot on Comsouth Drive near East Ben White Boulevard|Austin|TX": {
+    "lat": 30.211558,
+    "lon": -97.720029,
+    "precision": "road"
+  },
+  "v2|parking lot on East Frank Lloyd Wright Boulevard near East Paradise Lane|Scottsdale|AZ": {
+    "lat": 33.637274,
+    "lon": -111.920874,
+    "precision": "road"
+  },
+  "v2|Haight Street near Cole Street|San Francisco|CA": {
+    "lat": 37.769289,
+    "lon": -122.450751,
+    "precision": "street"
+  },
+  "v2|South 48th Street near West Westcourt Way|Phoenix|AZ": {
+    "lat": 33.445593,
+    "lon": -111.97845,
+    "precision": "road"
+  },
+  "v2|Polk Street near Geary Street|San Francisco|CA": {
+    "lat": 37.786368,
+    "lon": -122.419849,
+    "precision": "road"
+  },
+  "v2|Geneva Avenue near Bannock Street|San Francisco|CA": {
+    "lat": 37.7162,
+    "lon": -122.440699,
+    "precision": "road"
+  },
+  "v2|Central Expressway at Moffett Boulevard|Mountain View|CA": {
+    "lat": 37.392367,
+    "lon": -122.069645,
+    "precision": "road"
+  },
+  "v2|Coral Road near Wisconsin Street|San Francisco|CA": {
+    "lat": 37.753836,
+    "lon": -122.399069,
+    "precision": "road"
+  },
+  "v2|West Olympic Boulevard at Menlo Avenue|Los Angeles|CA": {
+    "lat": 34.058379,
+    "lon": -118.412112,
+    "precision": "road"
+  },
+  "v2|17th Street at Alabama Street|San Francisco|CA": {
+    "lat": 37.761919,
+    "lon": -122.444779,
+    "precision": "road"
+  },
+  "v2|West Boulevard at West 54th Street|Los Angeles|CA": {
+    "lat": 34.037259,
+    "lon": -118.338719,
+    "precision": "road"
+  },
+  "v2|Bush Street near Steiner Street|San Francisco|CA": {
+    "lat": 37.790846,
+    "lon": -122.403439,
+    "precision": "road"
+  },
+  "v2|Parsons Street Southwest at Joseph Echols Lowery Boulevard Southwest|Atlanta|GA": {
+    "lat": 33.750844,
+    "lon": -84.415166,
+    "precision": "road"
+  },
+  "v2|Fern Street at Franklin Street|San Francisco|CA": {
+    "lat": 37.787808,
+    "lon": -122.423571,
+    "precision": "road"
+  },
+  "v2|East 15th Street near Pike Powers Plaza|Austin|TX": {
+    "lat": 30.276418,
+    "lon": -97.737511,
+    "precision": "road"
+  },
+  "v2|6th Street near Ahern Way|San Francisco|CA": {
+    "lat": 37.776506,
+    "lon": -122.403679,
+    "precision": "street"
+  },
+  "v2|W. 8th Avenue near Delaware Street|Denver|CO": {
+    "lat": 39.729325,
+    "lon": -105.016233,
+    "precision": "road"
+  },
+  "v2|South Central Avenue near East Jefferson Street|Phoenix|AZ": {
+    "lat": 33.34691,
+    "lon": -112.085428,
+    "precision": "road"
+  },
+  "v2|Wilshire Boulevard near Euclid Court|Santa Monica|CA": {
+    "lat": 34.03692,
+    "lon": -118.476437,
+    "precision": "road"
+  },
+  "v2|6th Street near Folsom Street|San Francisco|CA": {
+    "lat": 37.778776,
+    "lon": -122.40523,
+    "precision": "street"
+  },
+  "v2|parking lot driveway off of Charleston Road near Landings Drive|Mountain View|CA": {
+    "lat": 37.420837,
+    "lon": -122.087358,
+    "precision": "road"
+  },
+  "v2|entrance of a parking lot on Northwest 11th Court near Northwest 21st Street|Miami|FL": {
+    "lat": 25.79564,
+    "lon": -80.225367,
+    "precision": "road"
+  },
+  "v2|Arlington Avenue Southwest near Larosa Terrace Southwest|Atlanta|GA": {
+    "lat": 33.724403,
+    "lon": -84.424888,
+    "precision": "road"
+  },
+  "v2|Alemany Boulevard at Theresa Street|San Francisco|CA": {
+    "lat": 37.737461,
+    "lon": -122.407204,
+    "precision": "road"
+  },
+  "v2|South El Camino Real at East 28th Avenue|San Mateo|CA": {
+    "lat": 37.539202,
+    "lon": -122.299981,
+    "precision": "road"
+  },
+  "v2|Northwest 36th Street near Northwest 10th Avenue|Miami|FL": {
+    "lat": 25.810032,
+    "lon": -80.211334,
+    "precision": "street"
+  },
+  "v2|East Van Buren Street near North 18th Street|Phoenix|AZ": {
+    "lat": 33.451298,
+    "lon": -112.012138,
+    "precision": "road"
+  },
+  "v2|Beverly Boulevard near North Lucerne Boulevard|Los Angeles|CA": {
+    "lat": 34.076267,
+    "lon": -118.304935,
+    "precision": "road"
+  },
+  "v2|9th Street Northeast near Charles Allen Drive Northeast|Atlanta|GA": {
+    "lat": 33.780562,
+    "lon": -84.375231,
+    "precision": "road"
+  },
+  "v2|Alabama Street near 20th Street|San Francisco|CA": {
+    "lat": 37.750499,
+    "lon": -122.410776,
+    "precision": "street"
+  },
+  "v2|parking lot on Burton Drive near East Oltorf Street|Austin|TX": {
+    "lat": 30.232491,
+    "lon": -97.732477,
+    "precision": "road"
+  },
+  "v2|Interstate 95 near exit 7|Miami|FL": {
+    "lat": 25.834664,
+    "lon": -80.121033,
+    "precision": "road"
+  },
+  "v2|Virgil Avenue at Beverly Boulevard|Los Angeles|CA": {
+    "lat": 33.894726,
+    "lon": -118.129406,
+    "precision": "road"
+  },
+  "v2|East Baseline Road near South Dorsey Lane|Tempe|AZ": {
+    "lat": 33.378319,
+    "lon": -111.920852,
+    "precision": "road"
+  },
+  "v2|North San Vicente Boulevard near Wilshire Boulevard|Beverly Hills|CA": {
+    "lat": 34.069221,
+    "lon": -118.375377,
+    "precision": "road"
+  },
+  "v2|Alexandria Avenue near Beverly Boulevard|Los Angeles|CA": {
+    "lat": 33.81574,
+    "lon": -118.296324,
+    "precision": "road"
+  },
+  "v2|Interstate 405 exit 55C offramp at Wilshire Boulevard|Los Angeles|CA": {
+    "lat": 34.056248,
+    "lon": -118.272102,
+    "precision": "road"
+  },
+  "v2|parking lot on Domain Drive near Esperanza Crossing|Austin|TX": {
+    "lat": 30.404236,
+    "lon": -97.723487,
+    "precision": "road"
+  },
+  "v2|Panay Way near Dell Alley|Marina del Rey|CA": {
+    "lat": 33.978994,
+    "lon": -118.455597,
+    "precision": "road"
+  },
+  "v2|Montopolis Drive near Grove Boulevard|Austin|TX": {
+    "lat": 30.210406,
+    "lon": -97.71356,
+    "precision": "road"
+  },
+  "v2|11th Street at Wilshire Boulevard|Santa Monica|CA": {
+    "lat": 34.021103,
+    "lon": -118.487747,
+    "precision": "road"
+  },
+  "v2|the entrance of a parking lot on Northwest 11th Court near Northwest 21st Street|Miami|FL": {
+    "lat": 25.79564,
+    "lon": -80.225367,
+    "precision": "road"
+  },
+  "v2|entrance to a parking lot on Taft Street near Westheimer Road|Houston|TX": {
+    "lat": 29.736393,
+    "lon": -95.595138,
+    "precision": "road"
+  },
+  "v2|the entrance of a parking lot on Patterson Street near Cornish Street|Houston|TX": {
+    "lat": 29.778353,
+    "lon": -95.420168,
+    "precision": "road"
+  },
+  "v2|Northeast 78th Street near Biscayne Boulevard|Miami|FL": {
+    "lat": 25.847351,
+    "lon": -80.178063,
+    "precision": "road"
+  },
+  "v2|northwestbound U.S. Route 101 onramp near Willow Road|Menlo Park|CA": {
+    "lat": 37.452197,
+    "lon": -122.16779,
+    "precision": "road"
+  },
+  "v2|Huntington Avenue near Sneath Lane|San Bruno|CA": {
+    "lat": 37.640692,
+    "lon": -122.419233,
+    "precision": "street"
+  },
+  "v2|El Cajon Boulevard near Kansas Street|San Diego|CA": {
+    "lat": 32.760803,
+    "lon": -117.068344,
+    "precision": "road"
+  },
+  "v2|South Broadway at West 17th Street|Los Angeles|CA": {
+    "lat": 33.965607,
+    "lon": -118.27836,
+    "precision": "road"
+  },
+  "v2|East Olympic Boulevard near South Alameda Street|Los Angeles|CA": {
+    "lat": 34.030863,
+    "lon": -118.242779,
+    "precision": "road"
+  },
+  "v2|parking space on Arizona Canal Trail near East Camelback Road|Phoenix|AZ": {
+    "lat": 33.509898,
+    "lon": -112.005551,
+    "precision": "road"
+  },
+  "v2|North Avenue Northeast near West Peachtree Street Northwest|Atlanta|GA": {
+    "lat": 33.771302,
+    "lon": -84.387094,
+    "precision": "road"
+  },
+  "v2|South 1st Street near Ramble Lane|Austin|TX": {
+    "lat": 30.226541,
+    "lon": -97.769453,
+    "precision": "road"
+  },
+  "v2|South Lindon Lane near West 3rd Street|Tempe|AZ": {
+    "lat": 33.428208,
+    "lon": -111.964618,
+    "precision": "road"
+  },
+  "v2|Hauser Boulevard near West Olympic Boulevard|Los Angeles|CA": {
+    "lat": 34.057497,
+    "lon": -118.353263,
+    "precision": "street"
+  },
+  "v2|Redondo Boulevard near West Pico Boulevard|Los Angeles|CA": {
+    "lat": 34.048076,
+    "lon": -118.349057,
+    "precision": "street"
+  },
+  "v2|Northwest 21st Street near Northwest 11th Court|Miami|FL": {
+    "lat": 25.79564,
+    "lon": -80.225367,
+    "precision": "road"
+  },
+  "v2|East 7th Street at Brazos Street|Austin|TX": {
+    "lat": 30.251645,
+    "lon": -97.695168,
+    "precision": "road"
+  },
+  "v2|parking lot entrance on Mildred Shute Avenue near 4th Avenue South|Nashville|TN": {
+    "lat": 36.134116,
+    "lon": -86.758932,
+    "precision": "road"
+  },
+  "v2|Steiner Street near Golden Gate Avenue|San Francisco|CA": {
+    "lat": 37.79642,
+    "lon": -122.437058,
+    "precision": "road"
+  },
+  "v2|Texas Street at Landis Street|San Diego|CA": {
+    "lat": 32.761478,
+    "lon": -117.138816,
+    "precision": "road"
+  },
+  "v2|Virginia Avenue near Lundys Lane|San Francisco|CA": {
+    "lat": 37.742374,
+    "lon": -122.419631,
+    "precision": "road"
+  },
+  "v2|Payton Gin Road at Parkfield Drive|Austin|TX": {
+    "lat": 30.365555,
+    "lon": -97.717632,
+    "precision": "road"
+  },
+  "v2|4th Street near Loma Drive|Los Angeles|CA": {
+    "lat": 34.059561,
+    "lon": -118.265881,
+    "precision": "street"
+  },
+  "v2|Potrero Avenue near Cesar Chavez Street|San Francisco|CA": {
+    "lat": 37.761161,
+    "lon": -122.407068,
+    "precision": "road"
+  },
+  "v2|South Union Avenue at West Pico Boulevard|Los Angeles|CA": {
+    "lat": 34.04057,
+    "lon": -118.279823,
+    "precision": "road"
+  },
+  "v2|South 1st Street near Barton Springs Road|Austin|TX": {
+    "lat": 30.226541,
+    "lon": -97.769453,
+    "precision": "road"
+  },
+  "v2|Woodbine Street near Glendon Avenue|Los Angeles|CA": {
+    "lat": 34.011229,
+    "lon": -118.441783,
+    "precision": "road"
+  },
+  "v2|southeastbound U.S. Route 101 onramp near Harbor Boulevard|San Carlos|CA": null,
+  "v2|North Lamar Boulevard at West 25th Street|Austin|TX": {
+    "lat": 30.266319,
+    "lon": -97.75637,
+    "precision": "road"
+  },
+  "v2|Northwest 12th Avenue near Northwest 7th Street|Miami|FL": {
+    "lat": 25.780177,
+    "lon": -80.21397,
+    "precision": "street"
+  },
+  "v2|North Formosa Avenue near Fountain Avenue|Los Angeles|CA": {
+    "lat": 34.088069,
+    "lon": -118.346237,
+    "precision": "road"
+  },
+  "v2|Vine Street at Selma Avenue|Los Angeles|CA": {
+    "lat": 34.091739,
+    "lon": -118.326629,
+    "precision": "road"
+  },
+  "v2|Northside Drive Northwest near North Avenue Northwest|Atlanta|GA": {
+    "lat": 33.848026,
+    "lon": -84.407268,
+    "precision": "road"
+  },
+  "v2|East 7th Street near Gladys Avenue|Los Angeles|CA": {
+    "lat": 34.036904,
+    "lon": -118.241388,
+    "precision": "road"
+  },
+  "v2|State Street Northwest at North Avenue Northwest|Atlanta|GA": {
+    "lat": 33.789134,
+    "lon": -84.39872,
+    "precision": "road"
+  },
+  "v2|North 1st Street near Spring Street|Nashville|TN": {
+    "lat": 36.171588,
+    "lon": -86.773567,
+    "precision": "road"
+  },
+  "v2|Taylor Street near Market Street|San Francisco|CA": {
+    "lat": 37.782381,
+    "lon": -122.410168,
+    "precision": "street"
+  },
+  "v2|Pine Street near Larkin Street|San Francisco|CA": {
+    "lat": 37.788013,
+    "lon": -122.43326,
+    "precision": "road"
+  },
+  "v2|South Holt Avenue near Guthrie Avenue|Los Angeles|CA": {
+    "lat": 34.037744,
+    "lon": -118.381868,
+    "precision": "road"
+  },
+  "v2|West 8th Street near South Hill Street|Los Angeles|CA": {
+    "lat": 34.044035,
+    "lon": -118.255138,
+    "precision": "road"
+  },
+  "v2|Melrose Avenue near Cullen Avenue|Dallas|TX": {
+    "lat": 32.815341,
+    "lon": -96.776093,
+    "precision": "road"
+  },
+  "v2|East 30th Street near Drury Lane|Austin|TX": {
+    "lat": 30.293597,
+    "lon": -97.736585,
+    "precision": "road"
+  },
+  "v2|Lennox Boulevard near South Burin Avenue|Inglewood|CA": {
+    "lat": 33.938192,
+    "lon": -118.347142,
+    "precision": "road"
+  },
+  "v2|South 6th Street near Dew Street|Nashville|TN": {
+    "lat": 36.165788,
+    "lon": -86.758844,
+    "precision": "road"
+  },
+  "v2|Mississippi Avenue near Sawtelle Boulevard|Los Angeles|CA": {
+    "lat": 34.037314,
+    "lon": -118.446238,
+    "precision": "road"
+  },
+  "v2|parking lot on North Dobson Road near West Rockwell Drive|Chandler|AZ": {
+    "lat": 33.355453,
+    "lon": -111.876525,
+    "precision": "road"
+  },
+  "v2|Northwest 2nd Avenue at Northwest 10th Street|Miami|FL": {
+    "lat": 25.783757,
+    "lon": -80.19816,
+    "precision": "street"
+  },
+  "v2|Rutherford Lane at Cameron Road|Austin|TX": {
+    "lat": 30.336986,
+    "lon": -97.682562,
+    "precision": "road"
+  },
+  "v2|parking lot exit on 28th Street near Ocean Park Boulevard|Santa Monica|CA": {
+    "lat": 34.02215,
+    "lon": -118.450288,
+    "precision": "road"
+  },
+  "v2|Santa Monica Boulevard near Virgil Avenue|Los Angeles|CA": {
+    "lat": 34.058208,
+    "lon": -118.422582,
+    "precision": "road"
+  },
+  "v2|West 7th Street near South Mill Avenue|Tempe|AZ": {
+    "lat": 33.423241,
+    "lon": -111.949754,
+    "precision": "road"
+  },
+  "v2|East Indian Bend Road at North Rocking Road|Scottsdale|AZ": {
+    "lat": 33.538396,
+    "lon": -111.901006,
+    "precision": "road"
+  },
+  "v2|Moreland Avenue Northeast near Blue Ridge Avenue Northeast|Atlanta|GA": {
+    "lat": 33.755535,
+    "lon": -84.34922,
+    "precision": "road"
+  },
+  "v2|1st Street near Clementina Street|San Francisco|CA": {
+    "lat": 37.774987,
+    "lon": -122.411171,
+    "precision": "street"
+  },
+  "v2|North Kingsley Drive near Rosewood Avenue|Los Angeles|CA": {
+    "lat": 34.096621,
+    "lon": -118.303167,
+    "precision": "road"
+  },
+  "v2|East Fremont Street near South 46th Street|Phoenix|AZ": {
+    "lat": 33.382414,
+    "lon": -111.97949,
+    "precision": "road"
+  },
+  "v2|West Olympic Boulevard at Sunbury Street|Los Angeles|CA": {
+    "lat": 34.058379,
+    "lon": -118.412112,
+    "precision": "road"
+  },
+  "v2|South Park Street at 2nd Street|San Francisco|CA": {
+    "lat": 37.783808,
+    "lon": -122.394534,
+    "precision": "road"
+  },
+  "v2|Riverside Drive near Fortland Drive|Nashville|TN": {
+    "lat": 36.204957,
+    "lon": -86.724427,
+    "precision": "road"
+  },
+  "v2|Fountain Avenue near North Normandie Avenue|Los Angeles|CA": {
+    "lat": 34.095126,
+    "lon": -118.300442,
+    "precision": "street"
+  },
+  "v2|West Marietta Street Northwest near Marietta Boulevard Northwest|Atlanta|GA": {
+    "lat": 33.78179,
+    "lon": -84.416481,
+    "precision": "road"
+  },
+  "v2|Venice Boulevard near South Sherbourne Drive|Los Angeles|CA": {
+    "lat": 34.044202,
+    "lon": -118.357991,
+    "precision": "road"
+  },
+  "v2|parking lot driveway loop on West Paces Ferry Road Northwest near Andrews Court Northwest|Atlanta|GA": {
+    "lat": 33.84324,
+    "lon": -84.388911,
+    "precision": "road"
+  },
+  "v2|Market Street near Valencia Street|San Francisco|CA": {
+    "lat": 37.766668,
+    "lon": -122.421916,
+    "precision": "street"
+  },
+  "v2|Comal Street near East 7th Street|Austin|TX": {
+    "lat": 30.263764,
+    "lon": -97.725882,
+    "precision": "street"
+  },
+  "v2|14th Street near Woodward Street|San Francisco|CA": {
+    "lat": 37.769111,
+    "lon": -122.420876,
+    "precision": "street"
+  },
+  "v2|Market Street at Franklin Street|San Francisco|CA": {
+    "lat": 37.800686,
+    "lon": -122.42598,
+    "precision": "street"
+  },
+  "v2|South Indiana Street near Noakes Street|Los Angeles|CA": {
+    "lat": 34.017702,
+    "lon": -118.192246,
+    "precision": "road"
+  },
+  "v2|La Cienega Boulevard near Sunset Boulevard|West Hollywood|CA": {
+    "lat": 34.093396,
+    "lon": -118.377268,
+    "precision": "street"
+  },
+  "v2|West Grove Parkway at South Priest Drive|Tempe|AZ": {
+    "lat": 33.354833,
+    "lon": -111.946281,
+    "precision": "road"
+  },
+  "v2|Western Avenue near Council Street|Los Angeles|CA": {
+    "lat": 34.036633,
+    "lon": -118.309003,
+    "precision": "road"
+  },
+  "v2|East Saint Elmo Road near Gregg Ward Lane|Austin|TX": {
+    "lat": 30.209946,
+    "lon": -97.746843,
+    "precision": "road"
+  },
+  "v2|Lincoln Street near East 13th Avenue|Denver|CO": {
+    "lat": 39.736633,
+    "lon": -104.986037,
+    "precision": "street"
+  },
+  "v2|Northwest 113th Street near Northwest 7th Avenue|Miami|FL": {
+    "lat": 25.878695,
+    "lon": -80.210224,
+    "precision": "street"
+  },
+  "v2|Interstate 10 near exit 1B for 20th Street|Santa Monica|CA": null,
+  "v2|Northwest North River Drive near Northwest 1st Street|Miami|FL": {
+    "lat": 25.7819,
+    "lon": -80.21091,
+    "precision": "road"
+  },
+  "v2|Harrison Street near 17th Street|San Francisco|CA": {
+    "lat": 37.745799,
+    "lon": -122.411528,
+    "precision": "road"
+  },
+  "v2|entrance to a parking lot on Spalding Drive near Wilshire Boulevard|Beverly Hills|CA": {
+    "lat": 34.067053,
+    "lon": -118.412041,
+    "precision": "road"
+  },
+  "v2|West Inman Avenue near South Boulevard|Tampa|FL": {
+    "lat": 27.935734,
+    "lon": -82.505027,
+    "precision": "road"
+  },
+  "v2|East Roosevelt Street near North 7th Street|Phoenix|AZ": {
+    "lat": 33.458537,
+    "lon": -112.015701,
+    "precision": "road"
+  },
+  "v2|Southbound Oregon Expressway onramp near Alma Street|Palo Alto|CA": {
+    "lat": 37.411545,
+    "lon": -122.113281,
+    "precision": "road"
+  },
+  "v2|East 14th Street near Griffith Avenue|Los Angeles|CA": {
+    "lat": 34.029294,
+    "lon": -118.248639,
+    "precision": "road"
+  },
+  "v2|Menchaca Road at Barton Skyway|Austin|TX": {
+    "lat": 30.202473,
+    "lon": -97.806962,
+    "precision": "road"
+  },
+  "v2|North 50th Street at East Hillsborough Avenue|Tampa|FL": {
+    "lat": 28.067365,
+    "lon": -82.401872,
+    "precision": "road"
+  },
+  "v2|North 16th Street near East Clarendon Avenue|Phoenix|AZ": {
+    "lat": 33.638119,
+    "lon": -112.048256,
+    "precision": "road"
+  },
+  "v2|West 10th Street at West Avenue|Austin|TX": {
+    "lat": 30.280294,
+    "lon": -97.762554,
+    "precision": "road"
+  },
+  "v2|Fulton Street Southwest near Capitol Avenue Southeast|Atlanta|GA": {
+    "lat": 33.742104,
+    "lon": -84.401314,
+    "precision": "road"
+  },
+  "v2|Ibis Cove near West Gate Boulevard|Austin|TX": {
+    "lat": 30.199309,
+    "lon": -97.825585,
+    "precision": "road"
+  },
+  "v2|North Nebraska Avenue near East Zack Street|Tampa|FL": {
+    "lat": 28.00686,
+    "lon": -82.45131,
+    "precision": "road"
+  },
+  "v2|San Gabriel Street near West 23rd Street|Austin|TX": {
+    "lat": 30.298625,
+    "lon": -97.747264,
+    "precision": "road"
+  },
+  "v2|Golden Gate Avenue near Market Street|San Francisco|CA": {
+    "lat": 37.777041,
+    "lon": -122.451851,
+    "precision": "road"
+  },
+  "v2|East University Drive at South Rural Road|Tempe|AZ": {
+    "lat": 33.421822,
+    "lon": -111.978271,
+    "precision": "road"
+  },
+  "v2|Normandie Avenue near Browning Boulevard|Los Angeles|CA": {
+    "lat": 33.878192,
+    "lon": -118.299812,
+    "precision": "road"
+  },
+  "v2|parking garage on Ash Avenue near West University Drive|Tempe|AZ": {
+    "lat": 33.42197,
+    "lon": -111.975816,
+    "precision": "road"
+  },
+  "v2|San Juan Avenue near Mission Street|San Francisco|CA": {
+    "lat": 37.725765,
+    "lon": -122.439248,
+    "precision": "road"
+  },
+  "v2|Inaglen Way near Southridge Avenue|Los Angeles|CA": {
+    "lat": 33.996254,
+    "lon": -118.349746,
+    "precision": "road"
+  },
+  "v2|23rd Street near Arizona Avenue|Santa Monica|CA": {
+    "lat": 34.037173,
+    "lon": -118.472787,
+    "precision": "street"
+  },
+  "v2|Greenwood Avenue at Telegraph Road|Montebello|CA": {
+    "lat": 34.006489,
+    "lon": -118.113186,
+    "precision": "road"
+  },
+  "v2|North Venetian Way at Northeast 13th Place|Miami Beach|FL": null,
+  "v2|South Hope Street near West 8th Street|Los Angeles|CA": {
+    "lat": 34.027533,
+    "lon": -118.273338,
+    "precision": "road"
+  },
+  "v2|Brackenridge Street near East Monroe Street|Austin|TX": {
+    "lat": 30.243522,
+    "lon": -97.749475,
+    "precision": "road"
+  },
+  "v2|University Avenue at Florida Street|San Diego|CA": {
+    "lat": 32.748507,
+    "lon": -117.134479,
+    "precision": "road"
+  },
+  "v2|West Wetherbee Road at South Orange Blossom Trail|Orlando|FL": {
+    "lat": 28.534435,
+    "lon": -81.397119,
+    "precision": "road"
+  },
+  "v2|Cesar Chavez Street near Dolores Street|San Francisco|CA": {
+    "lat": 37.747641,
+    "lon": -122.428168,
+    "precision": "road"
+  },
+  "v2|Interstate 280 onramp for southbound U.S. Route 101|San Francisco|CA": null,
+  "v2|48th Street near East Osborn Road|Phoenix|AZ": {
+    "lat": 33.490799,
+    "lon": -111.978126,
+    "precision": "road"
+  },
+  "v2|Columbus Avenue near Lombard Street|San Francisco|CA": {
+    "lat": 37.802555,
+    "lon": -122.413618,
+    "precision": "street"
+  },
+  "v2|Northeast 14th Street near Biscayne Boulevard|Miami|FL": {
+    "lat": 25.788184,
+    "lon": -80.189613,
+    "precision": "street"
+  },
+  "v3|Alemany Boulevard near Mt. Vernon Avenue|San Francisco|CA|94112": {
+    "lat": 37.719018,
+    "lon": -122.450017,
+    "precision": "road"
+  },
+  "v3|Valencia Street near McCoppin Street|San Francisco|CA|94103": {
+    "lat": 37.766136,
+    "lon": -122.422026,
+    "precision": "road"
+  },
+  "v3|31 Bush Street, near Sansome Street|San Francisco|CA|94104": {
+    "lat": 37.79123,
+    "lon": -122.399281,
+    "precision": "road"
+  },
+  "v3|Sepulveda Boulevard at National Boulevard|Los Angeles|CA|90064": {
+    "lat": 34.027479,
+    "lon": -118.428126,
+    "precision": "street"
+  },
+  "v3|Euclid Avenue near Arguello Boulevard|San Francisco|CA|94118": {
+    "lat": 37.783648,
+    "lon": -122.458959,
+    "precision": "street"
+  },
+  "v3|Vine Hill Drive near Onion Crossing Drive|Austin|TX|78744": {
+    "lat": 30.173119,
+    "lon": -97.746752,
+    "precision": "road"
+  },
+  "v3|1st Avenue near W. Van Buren Street|Phoenix|AZ|85003": {
+    "lat": 33.4513,
+    "lon": -112.075602,
+    "precision": "street"
+  },
+  "v3|Alma Street near Green Meadow Way|Palo Alto|CA|94306": {
+    "lat": 37.411545,
+    "lon": -122.113281,
+    "precision": "road"
+  },
+  "v3|Sunset Boulevard near N. Wetherly Drive|West Hollywood|CA|90069": {
+    "lat": 34.091162,
+    "lon": -118.382578,
+    "precision": "road"
+  },
+  "v3|West Saint Johns Avenue at Easy Wind Drive|Austin|TX|78752": {
+    "lat": 30.343774,
+    "lon": -97.718063,
+    "precision": "road"
+  },
+  "v3|21st Street near Alabama Street|San Francisco|CA|94110": {
+    "lat": 37.756453,
+    "lon": -122.426891,
+    "precision": "road"
+  },
+  "v3|Green Street near Grant Avenue|San Francisco|CA|94133": {
+    "lat": 37.799834,
+    "lon": -122.407516,
+    "precision": "street"
+  },
+  "v3|the entrance to a parking lot at 1195 Borregas Avenue|Sunnyvale|CA|94089": {
+    "lat": 37.407705,
+    "lon": -122.020303,
+    "precision": "road"
+  },
+  "v3|parking lot at 6214 Cameron Road|Austin|TX|78723": {
+    "lat": 30.320504,
+    "lon": -97.696809,
+    "precision": "street"
+  },
+  "v3|Fillmore Street near Laussat Street|San Francisco|CA|94117": {
+    "lat": 37.776311,
+    "lon": -122.431314,
+    "precision": "road"
+  },
+  "v3|West University Drive at South 52nd Street|Tempe|AZ|85281": {
+    "lat": 33.421603,
+    "lon": -111.969692,
+    "precision": "street"
+  },
+  "v3|Collins Avenue near 10th Street|Miami Beach|FL|33139": {
+    "lat": 25.78035,
+    "lon": -80.131748,
+    "precision": "road"
+  },
+  "v3|West 30th Street at Normandie Avenue|Los Angeles|CA|90007": {
+    "lat": 34.02562,
+    "lon": -118.279299,
+    "precision": "road"
+  },
+  "v3|Thomas Road near North 24th Place|Phoenix|AZ|85016": {
+    "lat": 33.537379,
+    "lon": -112.029742,
+    "precision": "road"
+  },
+  "v3|Seaport Boulevard near the northeastbound U.S. Route 101 on-ramp|Redwood City|CA|94063": {
+    "lat": 37.510774,
+    "lon": -122.200182,
+    "precision": "road"
+  },
+  "v3|South Park View Street near West 7th Street|Los Angeles|CA|90057": {
+    "lat": 34.055629,
+    "lon": -118.281461,
+    "precision": "road"
+  },
+  "v3|Mateo Street near Palmetto Street|Los Angeles|CA|90013": {
+    "lat": 34.040239,
+    "lon": -118.231842,
+    "precision": "road"
+  },
+  "v3|parking lot at 8539 Sunset Boulevard|West Hollywood|CA|90069": {
+    "lat": 34.093725,
+    "lon": -118.378068,
+    "precision": "street"
+  },
+  "v3|Piedmont Road Northeast near Garson Drive Northeast and Adina Drive Northeast|Atlanta|GA|30324": {
+    "lat": 33.819903,
+    "lon": -84.367431,
+    "precision": "road"
+  },
+  "v3|Drumm Street at Washington Street|San Francisco|CA|94111": {
+    "lat": 37.794144,
+    "lon": -122.396449,
+    "precision": "road"
+  },
+  "v3|Polaris Avenue near West Sunset Road|Las Vegas|NV|89118": {
+    "lat": 36.086028,
+    "lon": -115.185607,
+    "precision": "road"
+  },
+  "v3|North Goldwater Boulevard near Fashion Square Drive|Scottsdale|AZ|85251": {
+    "lat": 33.491028,
+    "lon": -111.930197,
+    "precision": "road"
+  },
+  "v3|East 12th Street near South I-35 Frontage Road|Austin|TX|78701": {
+    "lat": 30.272589,
+    "lon": -97.727291,
+    "precision": "road"
+  },
+  "v3|Polk Street at Turk Street|San Francisco|CA|94102": {
+    "lat": 37.782202,
+    "lon": -122.419407,
+    "precision": "street"
+  },
+  "v3|West 30th Street near Cedar Street|Austin|TX|78705": {
+    "lat": 30.29583,
+    "lon": -97.740686,
+    "precision": "road"
+  },
+  "v3|South 1st Street at West Riverside Drive|Austin|TX|78704": {
+    "lat": 30.236745,
+    "lon": -97.763046,
+    "precision": "road"
+  },
+  "v3|Cullen Lane near West Slaughter Lane|Austin|TX|78748": {
+    "lat": 30.165285,
+    "lon": -97.791292,
+    "precision": "road"
+  },
+  "v3|Brazos Street at West 3rd Street|Austin|TX|78701": {
+    "lat": 30.278802,
+    "lon": -97.737337,
+    "precision": "road"
+  },
+  "v3|Melrose Avenue near Highland Avenue|Los Angeles|CA|90038": {
+    "lat": 34.083494,
+    "lon": -118.325071,
+    "precision": "road"
+  },
+  "v3|25th Avenue near California Street|San Francisco|CA|94121": {
+    "lat": 37.783778,
+    "lon": -122.484928,
+    "precision": "street"
+  },
+  "v3|Bosworth Street at Chilton Avenue|San Francisco|CA|94131": {
+    "lat": 37.732999,
+    "lon": -122.432177,
+    "precision": "road"
+  },
+  "v3|Napoleon Street near Evans Avenue|San Francisco|CA|94124": {
+    "lat": 37.746979,
+    "lon": -122.395307,
+    "precision": "street"
+  },
+  "v3|San Jacinto Boulevard near West 3rd Street|Austin|TX|78701": {
+    "lat": 30.279453,
+    "lon": -97.735912,
+    "precision": "road"
+  },
+  "v3|3rd Avenue North at Union Street|Nashville|TN|37201": {
+    "lat": 36.168229,
+    "lon": -86.780294,
+    "precision": "road"
+  },
+  "v3|parking lot at 11570 S. Orange Blossom Trail|Orlando|FL|32837": {
+    "lat": 28.398414,
+    "lon": -81.405937,
+    "precision": "street"
+  },
+  "v3|Geary Boulevard at Steiner Street|San Francisco|CA|94115": {
+    "lat": 37.784321,
+    "lon": -122.433757,
+    "precision": "road"
+  },
+  "v3|4th Avenue North near Union Street|Nashville|TN|37219": {
+    "lat": 36.1628,
+    "lon": -86.78502,
+    "precision": "road"
+  },
+  "v3|Jessie Street near 3rd Street|San Francisco|CA|94105": {
+    "lat": 37.787291,
+    "lon": -122.401818,
+    "precision": "road"
+  },
+  "v3|21st Street near Capp Street|San Francisco|CA|94110": {
+    "lat": 37.756453,
+    "lon": -122.426891,
+    "precision": "road"
+  },
+  "v3|Rhode Island Street near 18th Street|San Francisco|CA|94107": {
+    "lat": 37.761984,
+    "lon": -122.402426,
+    "precision": "street"
+  },
+  "v3|Northwest 42nd Street near Northwest 5th Avenue|Miami|FL|33127": {
+    "lat": 25.815019,
+    "lon": -80.197557,
+    "precision": "road"
+  },
+  "v3|Davis Street near Lee Street|Houston|TX|77004": {
+    "lat": 29.738199,
+    "lon": -95.391625,
+    "precision": "road"
+  },
+  "v3|East Broadway Road near South 23rd Street|Phoenix|AZ|85040": {
+    "lat": 33.407299,
+    "lon": -111.991262,
+    "precision": "road"
+  },
+  "v3|South Rural Road near East Elliot Road|Tempe|AZ|85284": {
+    "lat": 33.341659,
+    "lon": -111.928453,
+    "precision": "road"
+  },
+  "v3|passenger loading zone at 108 1st Avenue South|Nashville|TN|37201": {
+    "lat": 36.162057,
+    "lon": -86.77373,
+    "precision": "road"
+  },
+  "v3|7th Street near Mission Bay Drive|San Francisco|CA|94107": {
+    "lat": 37.769537,
+    "lon": -122.39837,
+    "precision": "road"
+  },
+  "v3|Marietta Boulevard Northwest near West Marietta Street Northwest|Atlanta|GA|30318": {
+    "lat": 33.773144,
+    "lon": -84.425401,
+    "precision": "road"
+  },
+  "v3|Oak Street near Masonic Avenue|San Francisco|CA|94117": {
+    "lat": 37.771821,
+    "lon": -122.445808,
+    "precision": "street"
+  },
+  "v3|Cheshire Bridge Road Northeast at the T-intersection with Manchester Street Northeast|Atlanta|GA|30324": {
+    "lat": 33.8184,
+    "lon": -84.35818,
+    "precision": "zip"
+  },
+  "v3|Norman Berry Drive at Lester Street|Atlanta|GA|30344": {
+    "lat": 33.67664,
+    "lon": -84.4616,
+    "precision": "zip"
+  },
+  "v3|Clay Street at Larkin Street|San Francisco|CA|94109": {
+    "lat": 37.792519,
+    "lon": -122.419567,
+    "precision": "street"
+  },
+  "v3|Scott Street near Alhambra Street and Francisco Street|San Francisco|CA|94123": {
+    "lat": 37.802058,
+    "lon": -122.441574,
+    "precision": "road"
+  },
+  "v3|Sutter Street near Mason Street|San Francisco|CA|94102": {
+    "lat": 37.787448,
+    "lon": -122.422649,
+    "precision": "road"
+  },
+  "v3|Noe Street near Market Street|San Francisco|CA|94114": {
+    "lat": 37.764621,
+    "lon": -122.432617,
+    "precision": "street"
+  },
+  "v3|Fremont Street near Natoma Street|San Francisco|CA|94105": {
+    "lat": 37.789464,
+    "lon": -122.39544,
+    "precision": "road"
+  },
+  "v3|the passenger loading zone at the Golden Gate Bridge Plaza near Shoreline Highway|San Francisco|CA|94129": {
+    "lat": 37.79734,
+    "lon": -122.46447,
+    "precision": "zip"
+  },
+  "v3|Taylor Street near South Good Latimer Expressway|Dallas|TX|75226": {
+    "lat": 32.781234,
+    "lon": -96.783096,
+    "precision": "road"
+  },
+  "v3|Venice Boulevard near Toberman St.|Los Angeles|CA|90015": {
+    "lat": 34.03591,
+    "lon": -118.28055,
+    "precision": "road"
+  },
+  "v3|Evans Avenue near Marin Street|San Francisco|CA|94124": {
+    "lat": 37.741892,
+    "lon": -122.38633,
+    "precision": "road"
+  },
+  "v3|Horner Street near La Cienega Boulevard|Los Angeles|CA|90035": {
+    "lat": 34.051536,
+    "lon": -118.385333,
+    "precision": "road"
+  },
+  "v3|South Centinela Avenue near Jefferson Boulevard|Culver City|CA|90230": {
+    "lat": 33.981194,
+    "lon": -118.394994,
+    "precision": "road"
+  },
+  "v3|parking lot at 3000 Bridgepointe Parkway|San Mateo|CA|94404": {
+    "lat": 37.5611,
+    "lon": -122.280009,
+    "precision": "street"
+  },
+  "v3|North Doheny Drive near Burton Way|Beverly Hills|CA|90211": {
+    "lat": 34.069753,
+    "lon": -118.38972,
+    "precision": "road"
+  },
+  "v3|Oregon Expressway near Waverley Street|Palo Alto|CA|94301": {
+    "lat": 37.442081,
+    "lon": -122.126574,
+    "precision": "road"
+  },
+  "v3|Van Ness Avenue near Jackson Street|San Francisco|CA|94109": {
+    "lat": 37.794095,
+    "lon": -122.42315,
+    "precision": "street"
+  },
+  "v3|Sunset Boulevard at Virgil Avenue|Los Angeles|CA|90027": {
+    "lat": 34.1276,
+    "lon": -118.29638,
+    "precision": "zip"
+  },
+  "v3|Stanford Avenue at East 10th Street|Los Angeles|CA|90021": {
+    "lat": 34.027278,
+    "lon": -118.255204,
+    "precision": "road"
+  },
+  "v3|North Spaulding Avenue near Melrose Avenue|Los Angeles|CA|90036": {
+    "lat": 34.083442,
+    "lon": -118.343786,
+    "precision": "road"
+  },
+  "v3|Austin Avenue Northeast near Euclid Avenue Northeast|Atlanta|GA|30307": {
+    "lat": 33.761904,
+    "lon": -84.34968,
+    "precision": "road"
+  },
+  "v3|parking lot at 2201 East Ben White Boulevard|Austin|TX|78744": {
+    "lat": 30.215395,
+    "lon": -97.742361,
+    "precision": "street"
+  },
+  "v3|Cedar Springs Road near Manor Way|Dallas|TX|75235": {
+    "lat": 32.826847,
+    "lon": -96.840252,
+    "precision": "road"
+  },
+  "v3|West Washington Boulevard at Oak Street|Los Angeles|CA|90015": {
+    "lat": 34.039001,
+    "lon": -118.282226,
+    "precision": "road"
+  },
+  "v3|Winklebleck Street near California Street|Redwood City|CA|94063": {
+    "lat": 37.48558,
+    "lon": -122.233609,
+    "precision": "road"
+  },
+  "v3|Hayden Road near East Garfield Street|Scottsdale|AZ|85257": {
+    "lat": 33.456506,
+    "lon": -111.907226,
+    "precision": "road"
+  },
+  "v3|Ellis Street at Taylor Street|San Francisco|CA|94102": {
+    "lat": 37.78512,
+    "lon": -122.411478,
+    "precision": "street"
+  },
+  "v3|6th Street near Jessie Street|San Francisco|CA|94103": {
+    "lat": 37.776249,
+    "lon": -122.415944,
+    "precision": "street"
+  },
+  "v3|Marine Parkway near Island Parkway|Redwood City|CA|94065": {
+    "lat": 37.541071,
+    "lon": -122.248011,
+    "precision": "road"
+  },
+  "v3|North Doheny Drive at Dorrington Avenue|Los Angeles|CA|90048": {
+    "lat": 34.069753,
+    "lon": -118.38972,
+    "precision": "road"
+  },
+  "v3|East Lincoln Drive near North 32nd Street|Phoenix|AZ|85016": {
+    "lat": 33.530962,
+    "lon": -112.025104,
+    "precision": "road"
+  },
+  "v3|Wycliff Avenue at Lemmon Avenue|Dallas|TX|75219": {
+    "lat": 32.816829,
+    "lon": -96.811527,
+    "precision": "street"
+  },
+  "v3|Bush Street near Polk Street|San Francisco|CA|94109": {
+    "lat": 37.78833,
+    "lon": -122.421856,
+    "precision": "street"
+  },
+  "v3|South Munger Boulevard near Lindsley Avenue|Dallas|TX|75223": {
+    "lat": 32.791194,
+    "lon": -96.75634,
+    "precision": "road"
+  },
+  "v3|Battery Street near Clay Street|San Francisco|CA|94111": {
+    "lat": 37.795004,
+    "lon": -122.399972,
+    "precision": "street"
+  },
+  "v3|parking lot at 1047 South Terrace Road|Tempe|AZ|85281": {
+    "lat": 33.417206,
+    "lon": -111.922766,
+    "precision": "street"
+  },
+  "v3|John Lewis Freedom Parkway Northeast near Ralph McGill Boulevard Northeast|Atlanta|GA|30306": {
+    "lat": 33.770026,
+    "lon": -84.349031,
+    "precision": "road"
+  },
+  "v3|9th Street Northwest near Howell Mill Road|Atlanta|GA|30318": {
+    "lat": 33.780568,
+    "lon": -84.404698,
+    "precision": "road"
+  },
+  "v3|Maple Avenue near Lucas Dr|Dallas|TX|75219": {
+    "lat": 32.817566,
+    "lon": -96.831939,
+    "precision": "road"
+  },
+  "v3|Fell Street at Divisadero Street|San Francisco|CA|94117": {
+    "lat": 37.773358,
+    "lon": -122.443073,
+    "precision": "road"
+  },
+  "v3|Sunset Boulevard near Cahuenga Boulevard|Los Angeles|CA|90028": {
+    "lat": 34.097988,
+    "lon": -118.330115,
+    "precision": "road"
+  },
+  "v3|7th Street near Townsend Street|San Francisco|CA|94103": {
+    "lat": 37.771669,
+    "lon": -122.401992,
+    "precision": "street"
+  },
+  "v3|W. 8th Street at S. Spring Street|Los Angeles|CA|90014": {
+    "lat": 34.044035,
+    "lon": -118.255138,
+    "precision": "road"
+  },
+  "v3|East Elwood Street at South 16th Street|Phoenix|AZ|85040": {
+    "lat": 33.414321,
+    "lon": -112.023362,
+    "precision": "road"
+  },
+  "v3|Pacific Boulevard at East 39th Avenue|San Mateo|CA|94403": {
+    "lat": 37.530279,
+    "lon": -122.28781,
+    "precision": "road"
+  },
+  "v3|6th Street near Howard Street|San Francisco|CA|94103": {
+    "lat": 37.7637,
+    "lon": -122.417361,
+    "precision": "street"
+  },
+  "v3|26th Street near Mission Street|San Francisco|CA|94110": {
+    "lat": 37.74902,
+    "lon": -122.417864,
+    "precision": "street"
+  },
+  "v3|West Northwest Highway at Dallas North Tollway|Dallas|TX|75209": {
+    "lat": 32.837019,
+    "lon": -96.815,
+    "precision": "road"
+  },
+  "v3|Piedmont Road Northeast near Squire Place Northeast|Atlanta|GA|30324": {
+    "lat": 33.819903,
+    "lon": -84.367431,
+    "precision": "road"
+  },
+  "v3|alley between Westwood Drive and White Avenue|Nashville|TN|37204": {
+    "lat": 36.129468,
+    "lon": -86.775381,
+    "precision": "road"
+  },
+  "v3|1st Street near Tehama Street|San Francisco|CA|94105": {
+    "lat": 37.788133,
+    "lon": -122.395516,
+    "precision": "road"
+  },
+  "v3|Northwest 17th Street near Northwest 3rd Avenue|Miami|FL|33136": {
+    "lat": 25.791851,
+    "lon": -80.199974,
+    "precision": "street"
+  },
+  "v3|parking lot at 1100 E Lemon St|Tempe|AZ|85281": {
+    "lat": 33.416828,
+    "lon": -111.921475,
+    "precision": "street"
+  },
+  "v3|parking lot at 2371 Rice Boulevard|Houston|TX|77005": {
+    "lat": 29.717261,
+    "lon": -95.414788,
+    "precision": "street"
+  },
+  "v3|Venice Boulevard at Culver Boulevard|Los Angeles|CA|90034": {
+    "lat": 34.027616,
+    "lon": -118.389946,
+    "precision": "street"
+  },
+  "v3|Latimer Street Northwest near Luckie Street Northwest|Atlanta|GA|30313": {
+    "lat": 33.762231,
+    "lon": -84.396035,
+    "precision": "road"
+  },
+  "v3|East Broadway Road near South Terrace Road|Tempe|AZ|85282": {
+    "lat": 33.408579,
+    "lon": -111.973731,
+    "precision": "road"
+  },
+  "v3|North Highland Avenue Northeast at Saint Augustine Place Northeast|Atlanta|GA|30306": {
+    "lat": 33.790883,
+    "lon": -84.355431,
+    "precision": "road"
+  },
+  "v3|19th Avenue near Sloat Boulevard|San Francisco|CA|94132": {
+    "lat": 37.734198,
+    "lon": -122.475248,
+    "precision": "street"
+  },
+  "v3|Commonwealth Drive near North Stemmons Freeway|Dallas|TX|75247": {
+    "lat": 32.808384,
+    "lon": -96.865894,
+    "precision": "road"
+  },
+  "v3|parking lot on Westheimer Road|Houston|TX|77006": {
+    "lat": 29.74086,
+    "lon": -95.3913,
+    "precision": "zip"
+  },
+  "v3|East Oltorf Street near N. Interstate 35 Frontage Road|Austin|TX|78741": {
+    "lat": 30.226567,
+    "lon": -97.725867,
+    "precision": "road"
+  },
+  "v3|Springdale Road near Webberville Road|Austin|TX|78721": {
+    "lat": 30.27272,
+    "lon": -97.69096,
+    "precision": "road"
+  },
+  "v3|parking lot on East Lemon Street near South Terrace Road|Tempe|AZ|85281": {
+    "lat": 33.416113,
+    "lon": -111.934935,
+    "precision": "road"
+  },
+  "v3|parking lot in an alley between South Kilkea Drive and South La Jolla Avenue|Los Angeles|CA|90048": {
+    "lat": 34.068645,
+    "lon": -118.367458,
+    "precision": "road"
+  },
+  "v3|parking lot in an alley between South Kilkea Drive and South La Jolla Avenue|Phoenix|AZ|90048": {
+    "lat": 34.07288,
+    "lon": -118.37265,
+    "precision": "zip"
+  },
+  "v3|parking garage entrance on Mason Street near North Point Street|San Francisco|CA|94133": {
+    "lat": 37.806965,
+    "lon": -122.410583,
+    "precision": "road"
+  },
+  "v3|East Rio Salado Parkway at the intersection with a parking lot driveway near South Mill Avenue|Tempe|AZ|85281": {
+    "lat": 33.407717,
+    "lon": -111.939879,
+    "precision": "road"
+  },
+  "v3|parking lot on McFarlane Road near Grand Avenue|Miami|FL|33133": {
+    "lat": 25.726926,
+    "lon": -80.240935,
+    "precision": "road"
+  },
+  "v3|parking lot on 19th Avenue near Quintara Street|San Francisco|CA|94116": {
+    "lat": 37.748508,
+    "lon": -122.475876,
+    "precision": "street"
+  },
+  "v3|North First Street near Headquarters Drive|San Jose|CA|95134": {
+    "lat": 37.41787,
+    "lon": -121.95105,
+    "precision": "road"
+  },
+  "v3|Driscoll Street at Peden Street|Houston|TX|77019": {
+    "lat": 29.750264,
+    "lon": -95.406375,
+    "precision": "road"
+  },
+  "v3|Thomas Road at North 18th Place|Phoenix|AZ|85006": {
+    "lat": 33.480992,
+    "lon": -112.042113,
+    "precision": "road"
+  },
+  "v3|the entrance to a parking lot on West Hyde Park Boulevard near Vesta Street|Inglewood|CA|90302": {
+    "lat": 33.967737,
+    "lon": -118.370112,
+    "precision": "road"
+  },
+  "v3|Southwest 2nd Avenue near Southwest 9th Street|Miami|FL|33130": {
+    "lat": 25.765006,
+    "lon": -80.197475,
+    "precision": "street"
+  },
+  "v3|Fillmore Street near Grove Street|San Francisco|CA|94117": {
+    "lat": 37.776876,
+    "lon": -122.431512,
+    "precision": "street"
+  },
+  "v3|Northwest 21st Street near Northwest 8th Avenue|Miami|FL|33127": {
+    "lat": 25.796559,
+    "lon": -80.209096,
+    "precision": "road"
+  },
+  "v3|parking lot on Comsouth Drive near East Ben White Boulevard|Austin|TX|78744": {
+    "lat": 30.211558,
+    "lon": -97.720029,
+    "precision": "road"
+  },
+  "v3|parking lot on East Frank Lloyd Wright Boulevard near East Paradise Lane|Scottsdale|AZ|85260": {
+    "lat": 33.629738,
+    "lon": -111.891908,
+    "precision": "road"
+  },
+  "v3|Haight Street near Cole Street|San Francisco|CA|94117": {
+    "lat": 37.769289,
+    "lon": -122.450751,
+    "precision": "street"
+  },
+  "v3|South 48th Street near West Westcourt Way|Phoenix|AZ|85040": {
+    "lat": 33.40557,
+    "lon": -112.02549,
+    "precision": "zip"
+  },
+  "v3|Polk Street near Geary Street|San Francisco|CA|94109": {
+    "lat": 37.788931,
+    "lon": -122.420368,
+    "precision": "road"
+  },
+  "v3|Geneva Avenue near Bannock Street|San Francisco|CA|94112": {
+    "lat": 37.708435,
+    "lon": -122.420515,
+    "precision": "road"
+  },
+  "v3|Central Expressway at Moffett Boulevard|Mountain View|CA|94043": {
+    "lat": 37.392367,
+    "lon": -122.069645,
+    "precision": "road"
+  },
+  "v3|Coral Road near Wisconsin Street|San Francisco|CA|94107": {
+    "lat": 37.753836,
+    "lon": -122.399069,
+    "precision": "road"
+  },
+  "v3|West Olympic Boulevard at Menlo Avenue|Los Angeles|CA|90006": {
+    "lat": 34.051266,
+    "lon": -118.278839,
+    "precision": "road"
+  },
+  "v3|17th Street at Alabama Street|San Francisco|CA|94110": {
+    "lat": 37.747695,
+    "lon": -122.410509,
+    "precision": "road"
+  },
+  "v3|West Boulevard at West 54th Street|Los Angeles|CA|90043": {
+    "lat": 33.985248,
+    "lon": -118.335216,
+    "precision": "road"
+  },
+  "v3|Bush Street near Steiner Street|San Francisco|CA|94115": {
+    "lat": 37.79642,
+    "lon": -122.437058,
+    "precision": "road"
+  },
+  "v3|Parsons Street Southwest at Joseph Echols Lowery Boulevard Southwest|Atlanta|GA|30314": {
+    "lat": 33.750844,
+    "lon": -84.415166,
+    "precision": "road"
+  },
+  "v3|Fern Street at Franklin Street|San Francisco|CA|94109": {
+    "lat": 37.787808,
+    "lon": -122.423571,
+    "precision": "road"
+  },
+  "v3|East 15th Street near Pike Powers Plaza|Austin|TX|78701": {
+    "lat": 30.276911,
+    "lon": -97.73927,
+    "precision": "road"
+  },
+  "v3|6th Street near Ahern Way|San Francisco|CA|94103": {
+    "lat": 37.776506,
+    "lon": -122.403679,
+    "precision": "street"
+  },
+  "v3|W. 8th Avenue near Delaware Street|Denver|CO|80204": {
+    "lat": 39.729315,
+    "lon": -105.025486,
+    "precision": "road"
+  },
+  "v3|South Central Avenue near East Jefferson Street|Phoenix|AZ|85003": {
+    "lat": 33.439232,
+    "lon": -112.073904,
+    "precision": "road"
+  },
+  "v3|Wilshire Boulevard near Euclid Court|Santa Monica|CA|90403": {
+    "lat": 34.036669,
+    "lon": -118.501355,
+    "precision": "road"
+  },
+  "v3|6th Street near Folsom Street|San Francisco|CA|94107": {
+    "lat": 37.75855,
+    "lon": -122.39954,
+    "precision": "zip"
+  },
+  "v3|parking lot driveway off of Charleston Road near Landings Drive|Mountain View|CA|94043": {
+    "lat": 37.420831,
+    "lon": -122.087283,
+    "precision": "road"
+  },
+  "v3|entrance of a parking lot on Northwest 11th Court near Northwest 21st Street|Miami|FL|33127": {
+    "lat": 25.81353,
+    "lon": -80.20436,
+    "precision": "zip"
+  },
+  "v3|Arlington Avenue Southwest near Larosa Terrace Southwest|Atlanta|GA|30310": {
+    "lat": 33.724403,
+    "lon": -84.424888,
+    "precision": "road"
+  },
+  "v3|Alemany Boulevard at Theresa Street|San Francisco|CA|94112": {
+    "lat": 37.728218,
+    "lon": -122.43342,
+    "precision": "road"
+  },
+  "v3|South El Camino Real at East 28th Avenue|San Mateo|CA|94403": {
+    "lat": 37.548104,
+    "lon": -122.309515,
+    "precision": "road"
+  },
+  "v3|Northwest 36th Street near Northwest 10th Avenue|Miami|FL|33127": {
+    "lat": 25.810032,
+    "lon": -80.211334,
+    "precision": "street"
+  },
+  "v3|East Van Buren Street near North 18th Street|Phoenix|AZ|85006": {
+    "lat": 33.452659,
+    "lon": -112.043378,
+    "precision": "road"
+  },
+  "v3|Beverly Boulevard near North Lucerne Boulevard|Los Angeles|CA|90004": {
+    "lat": 34.076157,
+    "lon": -118.333232,
+    "precision": "road"
+  },
+  "v3|9th Street Northeast near Charles Allen Drive Northeast|Atlanta|GA|30309": {
+    "lat": 33.780562,
+    "lon": -84.375231,
+    "precision": "road"
+  },
+  "v3|Alabama Street near 20th Street|San Francisco|CA|94110": {
+    "lat": 37.750499,
+    "lon": -122.410776,
+    "precision": "street"
+  },
+  "v3|parking lot on Burton Drive near East Oltorf Street|Austin|TX|78741": {
+    "lat": 30.235901,
+    "lon": -97.728518,
+    "precision": "road"
+  },
+  "v3|Interstate 95 near exit 7|Miami|FL|33150": {
+    "lat": 25.85219,
+    "lon": -80.20717,
+    "precision": "zip"
+  },
+  "v3|Virgil Avenue at Beverly Boulevard|Los Angeles|CA|90004": {
+    "lat": 34.076157,
+    "lon": -118.333232,
+    "precision": "road"
+  },
+  "v3|East Baseline Road near South Dorsey Lane|Tempe|AZ|85283": {
+    "lat": 33.378362,
+    "lon": -111.895165,
+    "precision": "road"
+  },
+  "v3|North San Vicente Boulevard near Wilshire Boulevard|Beverly Hills|CA|90211": {
+    "lat": 34.069221,
+    "lon": -118.375377,
+    "precision": "road"
+  },
+  "v3|Alexandria Avenue near Beverly Boulevard|Los Angeles|CA|90004": {
+    "lat": 34.075811,
+    "lon": -118.298348,
+    "precision": "road"
+  },
+  "v3|Interstate 405 exit 55C offramp at Wilshire Boulevard|Los Angeles|CA|90024": {
+    "lat": 34.060409,
+    "lon": -118.43774,
+    "precision": "road"
+  },
+  "v3|parking lot on Domain Drive near Esperanza Crossing|Austin|TX|78758": {
+    "lat": 30.392327,
+    "lon": -97.725578,
+    "precision": "road"
+  },
+  "v3|Panay Way near Dell Alley|Marina del Rey|CA|90292": {
+    "lat": 33.978994,
+    "lon": -118.455597,
+    "precision": "road"
+  },
+  "v3|Montopolis Drive near Grove Boulevard|Austin|TX|78741": {
+    "lat": 30.241717,
+    "lon": -97.692484,
+    "precision": "road"
+  },
+  "v3|11th Street at Wilshire Boulevard|Santa Monica|CA|90401": {
+    "lat": 34.02254,
+    "lon": -118.489434,
+    "precision": "road"
+  },
+  "v3|Harrison Street at Hawthorne Street|San Francisco|CA|94107": {
+    "lat": 37.771824,
+    "lon": -122.410988,
+    "precision": "road"
+  },
+  "v3|the entrance of a parking lot on Northwest 11th Court near Northwest 21st Street|Miami|FL|33127": {
+    "lat": 25.81353,
+    "lon": -80.20436,
+    "precision": "zip"
+  },
+  "v3|entrance to a parking lot on Taft Street near Westheimer Road|Houston|TX|77006": {
+    "lat": 29.74086,
+    "lon": -95.3913,
+    "precision": "zip"
+  },
+  "v3|the entrance of a parking lot on Patterson Street near Cornish Street|Houston|TX|77007": {
+    "lat": 29.778353,
+    "lon": -95.420168,
+    "precision": "road"
+  },
+  "v3|Northeast 78th Street near Biscayne Boulevard|Miami|FL|33138": {
+    "lat": 25.847039,
+    "lon": -80.185481,
+    "precision": "road"
+  },
+  "v3|northwestbound U.S. Route 101 onramp near Willow Road|Menlo Park|CA|94025": {
+    "lat": 37.452299,
+    "lon": -122.167499,
+    "precision": "road"
+  },
+  "v3|Huntington Avenue near Sneath Lane|San Bruno|CA|94066": {
+    "lat": 37.640692,
+    "lon": -122.419233,
+    "precision": "street"
+  },
+  "v3|El Cajon Boulevard near Kansas Street|San Diego|CA|92104": {
+    "lat": 32.755381,
+    "lon": -117.133435,
+    "precision": "road"
+  },
+  "v3|South Broadway at West 17th Street|Los Angeles|CA|90015": {
+    "lat": 34.033512,
+    "lon": -118.264298,
+    "precision": "road"
+  },
+  "v3|East Olympic Boulevard near South Alameda Street|Los Angeles|CA|90021": {
+    "lat": 34.03396,
+    "lon": -118.246511,
+    "precision": "road"
+  },
+  "v3|parking space on Arizona Canal Trail near East Camelback Road|Phoenix|AZ|85018": {
+    "lat": 33.509898,
+    "lon": -112.005551,
+    "precision": "road"
+  },
+  "v3|North Avenue Northeast near West Peachtree Street Northwest|Atlanta|GA|30308": {
+    "lat": 33.771302,
+    "lon": -84.387094,
+    "precision": "road"
+  },
+  "v3|South 1st Street near Ramble Lane|Austin|TX|78745": {
+    "lat": 30.209485,
+    "lon": -97.77411,
+    "precision": "road"
+  },
+  "v3|South Lindon Lane near West 3rd Street|Tempe|AZ|85281": {
+    "lat": 33.428208,
+    "lon": -111.964618,
+    "precision": "road"
+  },
+  "v3|Hauser Boulevard near West Olympic Boulevard|Los Angeles|CA|90019": {
+    "lat": 34.057497,
+    "lon": -118.353263,
+    "precision": "street"
+  },
+  "v3|Redondo Boulevard near West Pico Boulevard|Los Angeles|CA|90019": {
+    "lat": 34.048076,
+    "lon": -118.349057,
+    "precision": "street"
+  },
+  "v3|Northwest 21st Street near Northwest 11th Court|Miami|FL|33127": {
+    "lat": 25.815463,
+    "lon": -80.214579,
+    "precision": "road"
+  },
+  "v3|East 7th Street at Brazos Street|Austin|TX|78701": {
+    "lat": 30.278802,
+    "lon": -97.737337,
+    "precision": "road"
+  },
+  "v3|parking lot entrance on Mildred Shute Avenue near 4th Avenue South|Nashville|TN|37210": {
+    "lat": 36.134116,
+    "lon": -86.758932,
+    "precision": "road"
+  },
+  "v3|Steiner Street near Golden Gate Avenue|San Francisco|CA|94115": {
+    "lat": 37.79642,
+    "lon": -122.437058,
+    "precision": "road"
+  },
+  "v3|Texas Street at Landis Street|San Diego|CA|92104": {
+    "lat": 32.758384,
+    "lon": -117.13888,
+    "precision": "road"
+  },
+  "v3|Virginia Avenue near Lundys Lane|San Francisco|CA|94110": {
+    "lat": 37.742374,
+    "lon": -122.419631,
+    "precision": "road"
+  },
+  "v3|Payton Gin Road at Parkfield Drive|Austin|TX|78758": {
+    "lat": 30.365555,
+    "lon": -97.717632,
+    "precision": "road"
+  },
+  "v3|4th Street near Loma Drive|Los Angeles|CA|90017": {
+    "lat": 34.059561,
+    "lon": -118.265881,
+    "precision": "street"
+  },
+  "v3|Potrero Avenue near Cesar Chavez Street|San Francisco|CA|94110": {
+    "lat": 37.752134,
+    "lon": -122.406214,
+    "precision": "road"
+  },
+  "v3|South Union Avenue at West Pico Boulevard|Los Angeles|CA|90015": {
+    "lat": 34.04057,
+    "lon": -118.279823,
+    "precision": "road"
+  },
+  "v3|South 1st Street near Barton Springs Road|Austin|TX|78704": {
+    "lat": 30.236745,
+    "lon": -97.763046,
+    "precision": "road"
+  },
+  "v3|Woodbine Street near Glendon Avenue|Los Angeles|CA|90034": {
+    "lat": 34.028224,
+    "lon": -118.41882,
+    "precision": "road"
+  },
+  "v3|southeastbound U.S. Route 101 onramp near Harbor Boulevard|San Carlos|CA|94070": {
+    "lat": 37.49647,
+    "lon": -122.27256,
+    "precision": "zip"
+  },
+  "v3|North Lamar Boulevard at West 25th Street|Austin|TX|78705": {
+    "lat": 30.306572,
+    "lon": -97.742215,
+    "precision": "road"
+  },
+  "v3|Northwest 12th Avenue near Northwest 7th Street|Miami|FL|33136": {
+    "lat": 25.780177,
+    "lon": -80.21397,
+    "precision": "street"
+  },
+  "v3|North Formosa Avenue near Fountain Avenue|Los Angeles|CA|90046": {
+    "lat": 34.088069,
+    "lon": -118.346237,
+    "precision": "road"
+  },
+  "v3|Vine Street at Selma Avenue|Los Angeles|CA|90028": {
+    "lat": 34.091739,
+    "lon": -118.326629,
+    "precision": "road"
+  },
+  "v3|Northside Drive Northwest near North Avenue Northwest|Atlanta|GA|30318": {
+    "lat": 33.790106,
+    "lon": -84.407833,
+    "precision": "road"
+  },
+  "v3|East 7th Street near Gladys Avenue|Los Angeles|CA|90021": {
+    "lat": 34.034735,
+    "lon": -118.234837,
+    "precision": "road"
+  },
+  "v3|State Street Northwest at North Avenue Northwest|Atlanta|GA|30313": {
+    "lat": 33.771254,
+    "lon": -84.389237,
+    "precision": "road"
+  },
+  "v3|North 1st Street near Spring Street|Nashville|TN|37213": {
+    "lat": 36.171588,
+    "lon": -86.773567,
+    "precision": "road"
+  },
+  "v3|Taylor Street near Market Street|San Francisco|CA|94102": {
+    "lat": 37.782381,
+    "lon": -122.410168,
+    "precision": "street"
+  },
+  "v3|Pine Street near Larkin Street|San Francisco|CA|94109": {
+    "lat": 37.788296,
+    "lon": -122.431006,
+    "precision": "road"
+  },
+  "v3|South Holt Avenue near Guthrie Avenue|Los Angeles|CA|90034": {
+    "lat": 34.041319,
+    "lon": -118.382157,
+    "precision": "road"
+  },
+  "v3|West 8th Street near South Hill Street|Los Angeles|CA|90014": {
+    "lat": 34.044035,
+    "lon": -118.255138,
+    "precision": "road"
+  },
+  "v3|Melrose Avenue near Cullen Avenue|Dallas|TX|75206": {
+    "lat": 32.815341,
+    "lon": -96.776093,
+    "precision": "road"
+  },
+  "v3|East 30th Street near Drury Lane|Austin|TX|78722": {
+    "lat": 30.286058,
+    "lon": -97.721357,
+    "precision": "road"
+  },
+  "v3|Lennox Boulevard near South Burin Avenue|Inglewood|CA|90304": {
+    "lat": 33.938192,
+    "lon": -118.347142,
+    "precision": "road"
+  },
+  "v3|South 6th Street near Dew Street|Nashville|TN|37206": {
+    "lat": 36.165788,
+    "lon": -86.758844,
+    "precision": "road"
+  },
+  "v3|Mississippi Avenue near Sawtelle Boulevard|Los Angeles|CA|90025": {
+    "lat": 34.033278,
+    "lon": -118.452969,
+    "precision": "road"
+  },
+  "v3|parking lot on North Dobson Road near West Rockwell Drive|Chandler|AZ|85224": {
+    "lat": 33.355453,
+    "lon": -111.876525,
+    "precision": "road"
+  },
+  "v3|Northwest 2nd Avenue at Northwest 10th Street|Miami|FL|33136": {
+    "lat": 25.783757,
+    "lon": -80.19816,
+    "precision": "street"
+  },
+  "v3|Rutherford Lane at Cameron Road|Austin|TX|78752": {
+    "lat": 30.340681,
+    "lon": -97.690342,
+    "precision": "road"
+  },
+  "v3|parking lot exit on 28th Street near Ocean Park Boulevard|Santa Monica|CA|90405": {
+    "lat": 34.020059,
+    "lon": -118.453875,
+    "precision": "road"
+  },
+  "v3|Santa Monica Boulevard near Virgil Avenue|Los Angeles|CA|90029": {
+    "lat": 34.095361,
+    "lon": -118.286595,
+    "precision": "road"
+  },
+  "v3|West 7th Street near South Mill Avenue|Tempe|AZ|85281": {
+    "lat": 33.423241,
+    "lon": -111.949754,
+    "precision": "road"
+  },
+  "v3|East Indian Bend Road at North Rocking Road|Scottsdale|AZ|85250": {
+    "lat": 33.53837,
+    "lon": -111.91389,
+    "precision": "road"
+  },
+  "v3|Moreland Avenue Northeast near Blue Ridge Avenue Northeast|Atlanta|GA|30306": {
+    "lat": 33.772443,
+    "lon": -84.355382,
+    "precision": "road"
+  },
+  "v3|1st Street near Clementina Street|San Francisco|CA|94105": {
+    "lat": 37.786276,
+    "lon": -122.396863,
+    "precision": "street"
+  },
+  "v3|North Kingsley Drive near Rosewood Avenue|Los Angeles|CA|90004": {
+    "lat": 34.07501,
+    "lon": -118.30295,
+    "precision": "road"
+  },
+  "v3|East Fremont Street near South 46th Street|Phoenix|AZ|85042": {
+    "lat": 33.35554,
+    "lon": -112.05224,
+    "precision": "zip"
+  },
+  "v3|West Olympic Boulevard at Sunbury Street|Los Angeles|CA|90015": {
+    "lat": 34.051266,
+    "lon": -118.278839,
+    "precision": "road"
+  },
+  "v3|South Park Street at 2nd Street|San Francisco|CA|94107": {
+    "lat": 37.75855,
+    "lon": -122.39954,
+    "precision": "zip"
+  },
+  "v3|Riverside Drive near Fortland Drive|Nashville|TN|37206": {
+    "lat": 36.190653,
+    "lon": -86.726008,
+    "precision": "road"
+  },
+  "v3|Fountain Avenue near North Normandie Avenue|Los Angeles|CA|90029": {
+    "lat": 34.095126,
+    "lon": -118.300442,
+    "precision": "street"
+  },
+  "v3|West Marietta Street Northwest near Marietta Boulevard Northwest|Atlanta|GA|30318": {
+    "lat": 33.786311,
+    "lon": -84.432656,
+    "precision": "road"
+  },
+  "v3|Venice Boulevard near South Sherbourne Drive|Los Angeles|CA|90034": {
+    "lat": 34.03058,
+    "lon": -118.39961,
+    "precision": "zip"
+  },
+  "v3|parking lot driveway loop on West Paces Ferry Road Northwest near Andrews Court Northwest|Atlanta|GA|30305": {
+    "lat": 33.84324,
+    "lon": -84.388911,
+    "precision": "road"
+  },
+  "v3|Market Street near Valencia Street|San Francisco|CA|94103": {
+    "lat": 37.766668,
+    "lon": -122.421916,
+    "precision": "street"
+  },
+  "v3|Comal Street near East 7th Street|Austin|TX|78702": {
+    "lat": 30.263764,
+    "lon": -97.725882,
+    "precision": "street"
+  },
+  "v3|14th Street near Woodward Street|San Francisco|CA|94103": {
+    "lat": 37.769111,
+    "lon": -122.420876,
+    "precision": "street"
+  },
+  "v3|Market Street at Franklin Street|San Francisco|CA|94102": {
+    "lat": 37.788695,
+    "lon": -122.423547,
+    "precision": "street"
+  },
+  "v3|South Indiana Street near Noakes Street|Los Angeles|CA|90023": {
+    "lat": 34.034234,
+    "lon": -118.192396,
+    "precision": "road"
+  },
+  "v3|La Cienega Boulevard near Sunset Boulevard|West Hollywood|CA|90069": {
+    "lat": 34.093396,
+    "lon": -118.377268,
+    "precision": "street"
+  },
+  "v3|West Grove Parkway at South Priest Drive|Tempe|AZ|85283": {
+    "lat": 33.353043,
+    "lon": -111.959545,
+    "precision": "road"
+  },
+  "v3|Western Avenue near Council Street|Los Angeles|CA|90004": {
+    "lat": 34.09109,
+    "lon": -118.309204,
+    "precision": "road"
+  },
+  "v3|East Saint Elmo Road near Gregg Ward Lane|Austin|TX|78744": {
+    "lat": 30.209255,
+    "lon": -97.745384,
+    "precision": "road"
+  },
+  "v3|Lincoln Street near East 13th Avenue|Denver|CO|80203": {
+    "lat": 39.736633,
+    "lon": -104.986037,
+    "precision": "street"
+  },
+  "v3|Northwest 113th Street near Northwest 7th Avenue|Miami|FL|33168": {
+    "lat": 25.878695,
+    "lon": -80.210224,
+    "precision": "street"
+  },
+  "v3|Interstate 10 near exit 1B for 20th Street|Santa Monica|CA|90404": {
+    "lat": 34.02665,
+    "lon": -118.47383,
+    "precision": "zip"
+  },
+  "v3|Northwest North River Drive near Northwest 1st Street|Miami|FL|33128": {
+    "lat": 25.774597,
+    "lon": -80.211225,
+    "precision": "road"
+  },
+  "v3|Harrison Street near 17th Street|San Francisco|CA|94110": {
+    "lat": 37.745799,
+    "lon": -122.411528,
+    "precision": "road"
+  },
+  "v3|entrance to a parking lot on Spalding Drive near Wilshire Boulevard|Beverly Hills|CA|90212": {
+    "lat": 34.067141,
+    "lon": -118.411433,
+    "precision": "road"
+  },
+  "v3|West Inman Avenue near South Boulevard|Tampa|FL|33606": {
+    "lat": 27.939977,
+    "lon": -82.468597,
+    "precision": "road"
+  },
+  "v3|East Roosevelt Street near North 7th Street|Phoenix|AZ|85006": {
+    "lat": 33.46523,
+    "lon": -112.04877,
+    "precision": "zip"
+  },
+  "v3|Southbound Oregon Expressway onramp near Alma Street|Palo Alto|CA|94301": {
+    "lat": 37.444811,
+    "lon": -122.166159,
+    "precision": "road"
+  },
+  "v3|East 14th Street near Griffith Avenue|Los Angeles|CA|90021": {
+    "lat": 34.023693,
+    "lon": -118.234008,
+    "precision": "road"
+  },
+  "v3|Menchaca Road at Barton Skyway|Austin|TX|78704": {
+    "lat": 30.24203,
+    "lon": -97.782092,
+    "precision": "road"
+  },
+  "v3|North 50th Street at East Hillsborough Avenue|Tampa|FL|33610": {
+    "lat": 27.996019,
+    "lon": -82.403408,
+    "precision": "road"
+  },
+  "v3|North 16th Street near East Clarendon Avenue|Phoenix|AZ|85016": {
+    "lat": 33.480585,
+    "lon": -112.047648,
+    "precision": "road"
+  },
+  "v3|West 10th Street at West Avenue|Austin|TX|78701": {
+    "lat": 30.270004,
+    "lon": -97.750696,
+    "precision": "road"
+  },
+  "v3|Fulton Street Southwest near Capitol Avenue Southeast|Atlanta|GA|30312": {
+    "lat": 33.742104,
+    "lon": -84.401314,
+    "precision": "road"
+  },
+  "v3|Ibis Cove near West Gate Boulevard|Austin|TX|78745": {
+    "lat": 30.199309,
+    "lon": -97.825585,
+    "precision": "road"
+  },
+  "v3|North Nebraska Avenue near East Zack Street|Tampa|FL|33602": {
+    "lat": 27.954193,
+    "lon": -82.451236,
+    "precision": "road"
+  },
+  "v3|San Gabriel Street near West 23rd Street|Austin|TX|78705": {
+    "lat": 30.298338,
+    "lon": -97.747438,
+    "precision": "road"
+  },
+  "v3|Golden Gate Avenue near Market Street|San Francisco|CA|94102": {
+    "lat": 37.781518,
+    "lon": -122.416646,
+    "precision": "road"
+  },
+  "v3|Normandie Avenue near Browning Boulevard|Los Angeles|CA|90037": {
+    "lat": 34.005687,
+    "lon": -118.300175,
+    "precision": "road"
+  },
+  "v3|parking garage on Ash Avenue near West University Drive|Tempe|AZ|85281": {
+    "lat": 33.421938,
+    "lon": -111.975111,
+    "precision": "road"
+  },
+  "v3|San Juan Avenue near Mission Street|San Francisco|CA|94112": {
+    "lat": 37.725765,
+    "lon": -122.439248,
+    "precision": "road"
+  },
+  "v3|Inaglen Way near Southridge Avenue|Los Angeles|CA|90043": {
+    "lat": 33.996254,
+    "lon": -118.349746,
+    "precision": "road"
+  },
+  "v3|23rd Street near Arizona Avenue|Santa Monica|CA|90404": {
+    "lat": 34.037173,
+    "lon": -118.472787,
+    "precision": "street"
+  },
+  "v3|Greenwood Avenue at Telegraph Road|Montebello|CA|90640": {
+    "lat": 34.009023,
+    "lon": -118.11241,
+    "precision": "road"
+  },
+  "v3|North Venetian Way at Northeast 13th Place|Miami Beach|FL|33139": {
+    "lat": 25.77939,
+    "lon": -80.15157,
+    "precision": "zip"
+  },
+  "v3|South Hope Street near West 8th Street|Los Angeles|CA|90017": {
+    "lat": 34.047269,
+    "lon": -118.258366,
+    "precision": "road"
+  },
+  "v3|Brackenridge Street near East Monroe Street|Austin|TX|78704": {
+    "lat": 30.243522,
+    "lon": -97.749475,
+    "precision": "road"
+  },
+  "v3|University Avenue at Florida Street|San Diego|CA|92104": {
+    "lat": 32.748542,
+    "lon": -117.149992,
+    "precision": "road"
+  },
+  "v3|West Wetherbee Road at South Orange Blossom Trail|Orlando|FL|32837": {
+    "lat": 28.38224,
+    "lon": -81.41446,
+    "precision": "zip"
+  },
+  "v3|Cesar Chavez Street near Dolores Street|San Francisco|CA|94131": {
+    "lat": 37.747641,
+    "lon": -122.428168,
+    "precision": "road"
+  },
+  "v3|Interstate 280 onramp for southbound U.S. Route 101|San Francisco|CA|94124": {
+    "lat": 37.72899,
+    "lon": -122.38132,
+    "precision": "zip"
+  },
+  "v3|48th Street near East Osborn Road|Phoenix|AZ|85018": {
+    "lat": 33.51978,
+    "lon": -111.99359,
+    "precision": "zip"
+  },
+  "v3|Columbus Avenue near Lombard Street|San Francisco|CA|94133": {
+    "lat": 37.802555,
+    "lon": -122.413618,
+    "precision": "street"
+  },
+  "v3|Northeast 14th Street near Biscayne Boulevard|Miami|FL|33132": {
+    "lat": 25.77659,
+    "lon": -80.17324,
+    "precision": "zip"
+  },
+  "__rev__25.7269,-80.2409": "33133",
+  "__rev__25.7650,-80.1975": "33131",
+  "__rev__25.7746,-80.2112": "33128",
+  "__rev__25.7802,-80.2140": "33128",
+  "__rev__25.7803,-80.1317": "33139",
+  "__rev__25.7838,-80.1982": "33136",
+  "__rev__25.7919,-80.2000": "33127",
+  "__rev__25.7966,-80.2091": "33127",
+  "__rev__25.8100,-80.2113": "33127",
+  "__rev__25.8150,-80.1976": "33127",
+  "__rev__25.8155,-80.2146": "33127",
+  "__rev__25.8470,-80.1855": "33138",
+  "__rev__25.8787,-80.2102": "33168",
+  "__rev__27.9400,-82.4686": "33606",
+  "__rev__27.9542,-82.4512": "33605",
+  "__rev__27.9960,-82.4034": "33610",
+  "__rev__28.3984,-81.4059": "32837",
+  "__rev__29.7173,-95.4148": "77005",
+  "__rev__29.7382,-95.3916": "77006",
+  "__rev__29.7503,-95.4064": "77019",
+  "__rev__29.7784,-95.4202": "77007",
+  "__rev__30.1653,-97.7913": "78748",
+  "__rev__30.1731,-97.7468": "78744",
+  "__rev__30.1993,-97.8256": "78745",
+  "__rev__30.2093,-97.7454": "78744",
+  "__rev__30.2095,-97.7741": "78745",
+  "__rev__30.2116,-97.7200": "78744",
+  "__rev__30.2154,-97.7424": "78741",
+  "__rev__30.2266,-97.7259": "78741",
+  "__rev__30.2359,-97.7285": "78741",
+  "__rev__30.2417,-97.6925": "78742",
+  "__rev__30.2420,-97.7821": "78704",
+  "__rev__30.2435,-97.7495": "78704",
+  "__rev__30.2638,-97.7259": "78702",
+  "__rev__30.2700,-97.7507": "78701",
+  "__rev__30.2726,-97.7273": "78702",
+  "__rev__30.2727,-97.6910": "78721",
+  "__rev__30.2769,-97.7393": "78701",
+  "__rev__30.2788,-97.7373": "78701",
+  "__rev__30.2795,-97.7359": "78701",
+  "__rev__30.2861,-97.7214": "78722",
+  "__rev__30.2958,-97.7407": "78705",
+  "__rev__30.2983,-97.7474": "78705",
+  "__rev__30.3066,-97.7422": "78756",
+  "__rev__30.3205,-97.6968": "78723",
+  "__rev__30.3407,-97.6903": "78752",
+  "__rev__30.3438,-97.7181": "78757",
+  "__rev__30.3656,-97.7176": "78757",
+  "__rev__30.3923,-97.7256": "78758",
+  "__rev__32.7485,-117.1500": "92103",
+  "__rev__32.7554,-117.1334": "92104",
+  "__rev__32.7584,-117.1389": "92116",
+  "__rev__32.7812,-96.7831": "75226",
+  "__rev__32.7912,-96.7563": "75223",
+  "__rev__32.8084,-96.8659": "75247",
+  "__rev__32.8153,-96.7761": "75206",
+  "__rev__32.8168,-96.8115": "75209",
+  "__rev__32.8176,-96.8319": "75219",
+  "__rev__32.8268,-96.8403": "75235",
+  "__rev__32.8370,-96.8150": "75209",
+  "__rev__33.3417,-111.9285": "85284",
+  "__rev__33.3530,-111.9595": "85283",
+  "__rev__33.3784,-111.8952": "85283",
+  "__rev__33.3926,-111.9091": "85287",
+  "__rev__33.4073,-111.9913": "85040",
+  "__rev__33.4077,-111.9399": "85281",
+  "__rev__33.4086,-111.9737": "85282",
+  "__rev__33.4143,-112.0234": "85040",
+  "__rev__33.4161,-111.9349": "85281",
+  "__rev__33.4168,-111.9215": "85281",
+  "__rev__33.4172,-111.9228": "85281",
+  "__rev__33.4216,-111.9697": "85005",
+  "__rev__33.4219,-111.9751": "85281",
+  "__rev__33.4282,-111.9646": "85281",
+  "__rev__33.4513,-112.0756": "85003",
+  "__rev__33.4527,-112.0434": "85006",
+  "__rev__33.4565,-111.9072": "85257",
+  "__rev__33.4806,-112.0476": "82158",
+  "__rev__33.4810,-112.0421": "85016",
+  "__rev__33.4910,-111.9302": "85251",
+  "__rev__33.5099,-112.0056": "85018",
+  "__rev__33.5310,-112.0251": "85016",
+  "__rev__33.5374,-112.0297": "85016",
+  "__rev__33.5384,-111.9139": "85253",
+  "__rev__33.7244,-84.4249": "30310",
+  "__rev__33.7421,-84.4013": "30312",
+  "__rev__33.7508,-84.4152": "30314",
+  "__rev__33.7619,-84.3497": "30307",
+  "__rev__33.7622,-84.3960": "30313",
+  "__rev__33.7700,-84.3490": "30307",
+  "__rev__33.7713,-84.3871": "30332",
+  "__rev__33.7724,-84.3554": "30306",
+  "__rev__33.7731,-84.4254": "30318",
+  "__rev__33.7806,-84.3752": "30309",
+  "__rev__33.7806,-84.4047": "30318",
+  "__rev__33.7863,-84.4327": "30318",
+  "__rev__33.7909,-84.3554": "30306",
+  "__rev__33.8199,-84.3674": "30324",
+  "__rev__33.8432,-84.3889": "30305",
+  "__rev__33.9382,-118.3471": "90304",
+  "__rev__33.9677,-118.3701": "90301",
+  "__rev__33.9790,-118.4556": "90292",
+  "__rev__33.9812,-118.3950": "90045",
+  "__rev__33.9852,-118.3352": "90302",
+  "__rev__33.9963,-118.3497": "90043",
+  "__rev__34.0057,-118.3002": "90037",
+  "__rev__34.0090,-118.1124": "90640",
+  "__rev__34.0201,-118.4539": "90405",
+  "__rev__34.0225,-118.4894": "90401",
+  "__rev__34.0237,-118.2340": "90021",
+  "__rev__34.0256,-118.2793": "90007",
+  "__rev__34.0273,-118.2552": "90021",
+  "__rev__34.0275,-118.4281": "90025",
+  "__rev__34.0282,-118.4188": "90034",
+  "__rev__34.0333,-118.4530": "90025",
+  "__rev__34.0335,-118.2643": "90015",
+  "__rev__34.0340,-118.2465": "90021",
+  "__rev__34.0342,-118.1924": "90063",
+  "__rev__34.0347,-118.2348": "90021",
+  "__rev__34.0359,-118.2806": "90007",
+  "__rev__34.0372,-118.4728": "90404",
+  "__rev__34.0402,-118.2318": "90013",
+  "__rev__34.0406,-118.2798": "90015",
+  "__rev__34.0413,-118.3822": "90034",
+  "__rev__34.0440,-118.2551": "90014",
+  "__rev__34.0473,-118.2584": "90017",
+  "__rev__34.0481,-118.3491": "90019",
+  "__rev__34.0515,-118.3853": "90035",
+  "__rev__34.0556,-118.2815": "90057",
+  "__rev__34.0575,-118.3533": "90064",
+  "__rev__34.0596,-118.2659": "90017",
+  "__rev__34.0604,-118.4377": "90024",
+  "__rev__34.0686,-118.3675": "90048",
+  "__rev__34.0692,-118.3754": "90048",
+  "__rev__34.0698,-118.3897": "90211",
+  "__rev__34.0750,-118.3029": "90004",
+  "__rev__34.0758,-118.2983": "90004",
+  "__rev__34.0834,-118.3438": "90046",
+  "__rev__34.0835,-118.3251": "90038",
+  "__rev__34.0881,-118.3462": "90046",
+  "__rev__34.0917,-118.3266": "90038",
+  "__rev__34.0934,-118.3773": "90069",
+  "__rev__34.0937,-118.3781": "90069",
+  "__rev__34.0951,-118.3004": "90029",
+  "__rev__34.0954,-118.2866": "90029",
+  "__rev__34.0980,-118.3301": "90028",
+  "__rev__36.0860,-115.1856": "89158",
+  "__rev__36.1295,-86.7754": "37204",
+  "__rev__36.1341,-86.7589": "37210",
+  "__rev__36.1621,-86.7737": "37201",
+  "__rev__36.1628,-86.7850": "37203",
+  "__rev__36.1658,-86.7588": "37206",
+  "__rev__36.1682,-86.7803": "37208",
+  "__rev__36.1716,-86.7736": "37207",
+  "__rev__36.1907,-86.7260": "37206",
+  "__rev__37.3924,-122.0696": "94041",
+  "__rev__37.4077,-122.0203": "94089",
+  "__rev__37.4115,-122.1133": "94306",
+  "__rev__37.4179,-121.9510": "95134",
+  "__rev__37.4208,-122.0873": "94043",
+  "__rev__37.4421,-122.1266": "94303",
+  "__rev__37.4448,-122.1662": "94301",
+  "__rev__37.4523,-122.1675": "94301",
+  "__rev__37.4856,-122.2336": "94063",
+  "__rev__37.5108,-122.2002": "94063",
+  "__rev__37.5303,-122.2878": "94403",
+  "__rev__37.5411,-122.2480": "94065",
+  "__rev__37.5481,-122.3095": "94403",
+  "__rev__37.5611,-122.2800": "94404",
+  "__rev__37.6407,-122.4192": "94066",
+  "__rev__37.7084,-122.4205": "94134",
+  "__rev__37.7190,-122.4500": "94112",
+  "__rev__37.7258,-122.4392": "94112",
+  "__rev__37.7282,-122.4334": "94112",
+  "__rev__37.7330,-122.4322": "94112",
+  "__rev__37.7342,-122.4752": "94312",
+  "__rev__37.7419,-122.3863": "94124",
+  "__rev__37.7424,-122.4196": "94110",
+  "__rev__37.7458,-122.4115": "94110",
+  "__rev__37.7470,-122.3953": "94124",
+  "__rev__37.7476,-122.4282": "94110",
+  "__rev__37.7477,-122.4105": "94110",
+  "__rev__37.7485,-122.4759": "94116",
+  "__rev__37.7490,-122.4179": "94110",
+  "__rev__37.7505,-122.4108": "94110",
+  "__rev__37.7521,-122.4062": "94110",
+  "__rev__37.7538,-122.3991": "94107",
+  "__rev__37.7620,-122.4024": "94107",
+  "__rev__37.7637,-122.4174": "94143",
+  "__rev__37.7661,-122.4220": "94143",
+  "__rev__37.7691,-122.4209": "94143",
+  "__rev__37.7693,-122.4508": "94117",
+  "__rev__37.7695,-122.3984": "94107",
+  "__rev__37.7717,-122.4020": "94107",
+  "__rev__37.7718,-122.4110": "94103",
+  "__rev__37.7734,-122.4431": "94177",
+  "__rev__37.7765,-122.4037": "94103",
+  "__rev__37.7769,-122.4315": "95115",
+  "__rev__37.7815,-122.4166": "94102",
+  "__rev__37.7822,-122.4194": "94102",
+  "__rev__37.7824,-122.4102": "94102",
+  "__rev__37.7836,-122.4590": "94118",
+  "__rev__37.7838,-122.4849": "94121",
+  "__rev__37.7843,-122.4338": "95115",
+  "__rev__37.7863,-122.3969": "94105",
+  "__rev__37.7874,-122.4226": "94164",
+  "__rev__37.7878,-122.4236": "94109",
+  "__rev__37.7881,-122.3955": "94105",
+  "__rev__37.7883,-122.4310": "95115",
+  "__rev__37.7883,-122.4219": "94164",
+  "__rev__37.7887,-122.4235": "94164",
+  "__rev__37.7889,-122.4204": "94164",
+  "__rev__37.7895,-122.3954": "94105",
+  "__rev__37.7912,-122.3993": "94104",
+  "__rev__37.7925,-122.4196": "94109",
+  "__rev__37.7941,-122.4232": "90214",
+  "__rev__37.7941,-122.3964": "94111",
+  "__rev__37.7950,-122.4000": "94111",
+  "__rev__37.7998,-122.4075": "94133",
+  "__rev__37.8021,-122.4416": "94123",
+  "__rev__37.8026,-122.4136": "94133",
+  "__rev__37.8070,-122.4106": "94133",
+  "__rev__39.7293,-105.0255": "80204",
+  "__rev__39.7366,-104.9860": "80264"
 }

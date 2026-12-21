@@ -67,21 +67,21 @@
     {
       "id": 16,
       "report_id": "30270-16023",
-      "lat": 37.782671,
-      "lon": -122.412532,
+      "lat": 37.789464,
+      "lon": -122.39544,
       "city": "San Francisco",
-      "date": "July 2026",
+      "date": "July 28, 2026",
       "time": "12:20",
       "crash_party": "Vehicle (Bus)",
       "severity": "Moderate W/ Hospitalization",
-      "crash_type": "Pending classification",
-      "address": "San Francisco (exact location pending Waymo data)",
+      "crash_type": "V2V Lateral",
+      "address": "Fremont Street near Natoma Street",
       "narrative": "On July [REDACTED], 2026 at 12:20 PM PDT a Waymo Autonomous Vehicle (\"Waymo AV\") operating in San Francisco, California was in a collision involving a bus on [REDACTED] near [REDACTED].\n\nThe Waymo AV was traveling northwestbound in the rightmost lane on [REDACTED]. As the Waymo AV approached a queue of traffic ahead for a red light at the intersection with [REDACTED], the Waymo AV activated its left turn signal and slowed to a stop in-lane in preparation for a lane change to the adjacent left lane. The Waymo AV initiated the lane change to the left adjacent lane in front of a bus stopped facing northwestbound in that lane, and slowed to a stop in front of and to the right of the bus, partially in the rightmost lane and partially in the adjacent left lane. As the light turned green and traffic ahead advanced, the bus proceeded forward and the front right side of the bus made contact with the left side of the stationary Waymo AV. At the time of the impact, the Waymo AV's Level 4 ADS was engaged in autonomous mode. The Waymo AV sustained damage. The driver of the bus was transported from the scene to a hospital for medical treatment with unknown injuries.\n\nWaymo is reporting this crash under Request No. 1 of Standing General Order 2021-01 because an individual involved was transported from the scene to a hospital for medical treatment. Waymo may supplement or correct its reporting with additional information as it may become available.",
-      "is_estimated_location": true,
-      "in_hub": false
+      "is_estimated_location": false,
+      "in_hub": true
     },
     {
-      "id": 22,
+      "id": 25,
       "report_id": "30270-6579",
       "lat": 37.771975,
       "lon": -122.413839,
@@ -97,7 +97,7 @@
       "in_hub": true
     },
     {
-      "id": 24,
+      "id": 27,
       "report_id": "30270-7959",
       "lat": 37.751261,
       "lon": -122.436426,
@@ -113,7 +113,7 @@
       "in_hub": true
     },
     {
-      "id": 25,
+      "id": 28,
       "report_id": "30270-8968",
       "lat": 37.775328,
       "lon": -122.427762,
@@ -129,7 +129,7 @@
       "in_hub": true
     },
     {
-      "id": 28,
+      "id": 31,
       "report_id": "30270-9724",
       "lat": 37.777313,
       "lon": -122.40429,
@@ -145,7 +145,7 @@
       "in_hub": true
     },
     {
-      "id": 30,
+      "id": 33,
       "report_id": "30270-9987",
       "lat": 37.775392,
       "lon": -122.406155,
@@ -154,7 +154,7 @@
       "time": "12:10",
       "crash_party": "Cyclist",
       "severity": "Moderate",
-      "crash_type": "Cyclist",
+      "crash_type": "Secondary Crash",
       "address": "7th Street & Stevenson Street",
       "narrative": "Other than an update to the highest injury severity alleged from \"minor\" to \"moderate\" and an update to reflect that property damage did result from the collision, the content of this report is unchanged from the initial report submitted on February [REDACTED], 2025 [REDACTED, MAY CONTAIN CONFIDENTIAL BUSINESS INFORMATION]. \nOn February [REDACTED], 2025 at 12:10 PM PT two Waymo Autonomous Vehicles (\"Waymo AVs\") operating in San Francisco, CA were involved in a collision involving a cyclist on [REDACTED].\nThe first Waymo AV was parked at the northwest-bound curb on [REDACTED]for passenger dropoff. A second Waymo AV (2024 Jaguar I-PACE SADHW2S17R1[REDACTED], 38,609 miles) was also parked for a separate passenger dropoff, located adjacent to the first Waymo AV with the bicycle lane of northwest-bound [REDACTED] between the two Waymo AVs. A bicyclist was traveling northwest-bound on [REDACTED] and approaching the two Waymo AVs from the rear. As the cyclist was passing between the two Waymo AVs, the rear driver side passenger of the first Waymo AV opened the door of the first Waymo AV into the cyclist. The cyclist then fell into the passenger side of the second Waymo AV. At the time of the impact, both Waymo AVs' Level 4 ADS were engaged in autonomous mode. Neither Waymo AV sustained damage. The cyclist was able to move out of the roadway independently and was then transported from the scene in an ambulance. \nWaymo is reporting this crash under Request No. 1 of Standing General Order 2021-01 because an individual involved was transported from the scene to a hospital for medical treatment. Waymo may supplement or correct its reporting with additional information as it may become available.",
       "is_estimated_location": false,
@@ -357,136 +357,136 @@
     {
       "id": 13,
       "report_id": "30270-15830",
-      "lat": 25.785375,
-      "lon": -80.128679,
+      "lat": 25.78035,
+      "lon": -80.131748,
       "city": "Miami",
-      "date": "July 2026",
+      "date": "July 14, 2026",
       "time": "20:56",
       "crash_party": "Cyclist",
       "severity": "Serious W/ Hospitalization",
-      "crash_type": "Pending classification",
-      "address": "Miami Beach (exact location pending Waymo data)",
+      "crash_type": "Secondary Crash",
+      "address": "Collins Avenue near 10th Street",
       "narrative": "On July [REDACTED], 2026 at 8:56 PM ET a Waymo Autonomous Vehicle (\"Waymo AV\") operating in Miami Beach, Florida was in a collision involving a bicycle on [REDACTED] near [REDACTED].\n\nThe Waymo AV was traveling northbound on [REDACTED] at a low rate of speed, yielding to a pedestrian walking southbound along the east curb in the parking lane. A passenger car, initially stopped facing southeast in the parking lane along the west curb of [REDACTED], proceeded to enter the roadway in their lane of travel, and the Waymo AV slowed to a stop. The passenger car then initiated a U-turn, and the front left side of the passenger car made contact with a cyclist traveling southbound in the left lane on [REDACTED]. The cyclist and bicycle fell to the ground and the bicycle was propelled forward towards the Waymo AV, making contact with the front of the stationary Waymo AV. At the time of the impact, the Waymo AV's Level 4 ADS was engaged in autonomous mode. No damages were reported. The cyclist was transported from the scene to a hospital for medical treatment with serious injuries. \n\nWaymo is reporting this crash under Request No. 1 of Standing General Order 2021-01 because an individual was transported from the scene to a hospital for medical treatment. Waymo may supplement or correct its reporting with additional information as it may become available.",
-      "is_estimated_location": true,
-      "in_hub": false
+      "is_estimated_location": false,
+      "in_hub": true
     },
     {
       "id": 14,
       "report_id": "30270-15896",
-      "lat": 36.161422,
-      "lon": -115.142331,
+      "lat": 36.086028,
+      "lon": -115.185607,
       "city": "Las Vegas",
-      "date": "July 2026",
+      "date": "July 18, 2026",
       "time": "09:40",
       "crash_party": "Vehicle (SUV)",
       "severity": "Serious W/ Hospitalization",
-      "crash_type": "Pending classification",
-      "address": "Las Vegas (exact location pending Waymo data)",
+      "crash_type": "V2V F2R",
+      "address": "Polaris Avenue near West Sunset Road",
       "narrative": "On July [REDACTED], 2026 at 9:40 AM PDT, a Waymo Autonomous Vehicle (\"Waymo AV\") operating in Las Vegas, Nevada, was in a collision involving an SUV on [REDACTED] near [REDACTED].\n\nThe Waymo AV was traveling southbound on [REDACTED] with its right turn signal activated and slowing to yield for a stop sign at the intersection with [REDACTED]. As the Waymo AV was slowing, an SUV traveling southbound on [REDACTED] began to maneuver to the right as it approached the Waymo AV from the rear and the front left side of the SUV made contact with the rear right side of the Waymo AV. The SUV then proceeded to the right and the front of the SUV made contact with a utility pole on the west curb of [REDACTED], at which point the SUV  traveled backwards towards the Waymo AV, and the rear left side of the SUV made secondary contact with the right side of the stationary Waymo AV. At the time of the impacts, the Waymo AV's Level 4 ADS was engaged in autonomous mode. Both vehicles sustained damage. The driver of the SUV was transported from the scene to a hospital for medical treatment with serious injuries, and the passenger of the SUV was transported from the scene to a hospital for medical treatment with unknown injuries.\n\nWaymo is reporting this crash under Request No. 1 of Standing General Order 2021-01 because an individual involved was transported from the scene to a hospital for medical treatment. Waymo may supplement or correct its reporting with additional information as it may become available.",
-      "is_estimated_location": true,
-      "in_hub": false
+      "is_estimated_location": false,
+      "in_hub": true
     },
     {
       "id": 15,
       "report_id": "30270-15996",
-      "lat": 33.746776,
-      "lon": -84.399392,
+      "lat": 33.8184,
+      "lon": -84.35818,
       "city": "Atlanta",
-      "date": "July 2026",
+      "date": "July 26, 2026",
       "time": "20:55",
       "crash_party": "Vehicle (SUV)",
       "severity": "Moderate W/ Hospitalization",
-      "crash_type": "Pending classification",
-      "address": "Atlanta (exact location pending Waymo data)",
+      "crash_type": "V2V F2R",
+      "address": "Cheshire Bridge Road Northeast at the T-intersection with Manchester Street Northeast",
       "narrative": "On July [REDACTED], 2026 at 8:55 PM EDT, a Waymo Autonomous Vehicle (\"Waymo AV\") operating in Atlanta, Georgia, was in a collision involving an SUV on [REDACTED] at the T-intersection with [REDACTED].\n\nThe Waymo AV was traveling northeastbound in the left lane on [REDACTED], with its left turn signal activated in preparation for an unprotected left turn onto [REDACTED], when it slowed to a stop in-lane at the T-intersection with [REDACTED] to yield to oncoming southwestbound traffic. While the Waymo AV was stopped, an SUV traveling northeastbound on [REDACTED] in the left lane approached the Waymo AV from behind, and the front of the SUV made contact with the rear of the stationary Waymo AV. The collision resulted in a fire. At the time of the impact, the Waymo AV's Level 4 ADS was engaged in autonomous mode. The driver of the SUV and a  passenger in the SUV were transported from the scene to a hospital for medical treatment with unknown injuries. Both vehicles sustained damage.\n\nWaymo is reporting this crash under Request No. 1 of Standing General Order 2021-01 because an individual involved was transported from the scene to a hospital for medical treatment. Waymo may supplement or correct its reporting with additional information as it may become available.",
       "is_estimated_location": true,
-      "in_hub": false
+      "in_hub": true
     },
     {
       "id": 16,
       "report_id": "30270-16023",
-      "lat": 37.782671,
-      "lon": -122.412532,
+      "lat": 37.789464,
+      "lon": -122.39544,
       "city": "San Francisco",
-      "date": "July 2026",
+      "date": "July 28, 2026",
       "time": "12:20",
       "crash_party": "Vehicle (Bus)",
       "severity": "Moderate W/ Hospitalization",
-      "crash_type": "Pending classification",
-      "address": "San Francisco (exact location pending Waymo data)",
+      "crash_type": "V2V Lateral",
+      "address": "Fremont Street near Natoma Street",
       "narrative": "On July [REDACTED], 2026 at 12:20 PM PDT a Waymo Autonomous Vehicle (\"Waymo AV\") operating in San Francisco, California was in a collision involving a bus on [REDACTED] near [REDACTED].\n\nThe Waymo AV was traveling northwestbound in the rightmost lane on [REDACTED]. As the Waymo AV approached a queue of traffic ahead for a red light at the intersection with [REDACTED], the Waymo AV activated its left turn signal and slowed to a stop in-lane in preparation for a lane change to the adjacent left lane. The Waymo AV initiated the lane change to the left adjacent lane in front of a bus stopped facing northwestbound in that lane, and slowed to a stop in front of and to the right of the bus, partially in the rightmost lane and partially in the adjacent left lane. As the light turned green and traffic ahead advanced, the bus proceeded forward and the front right side of the bus made contact with the left side of the stationary Waymo AV. At the time of the impact, the Waymo AV's Level 4 ADS was engaged in autonomous mode. The Waymo AV sustained damage. The driver of the bus was transported from the scene to a hospital for medical treatment with unknown injuries.\n\nWaymo is reporting this crash under Request No. 1 of Standing General Order 2021-01 because an individual involved was transported from the scene to a hospital for medical treatment. Waymo may supplement or correct its reporting with additional information as it may become available.",
-      "is_estimated_location": true,
-      "in_hub": false
+      "is_estimated_location": false,
+      "in_hub": true
     },
     {
       "id": 17,
       "report_id": "30270-16028",
-      "lat": 34.054166,
-      "lon": -118.250733,
+      "lat": 34.03591,
+      "lon": -118.28055,
       "city": "Los Angeles",
-      "date": "July 2026",
+      "date": "July 26, 2026",
       "time": "5:41",
       "crash_party": "Vehicle (Passenger Car)",
       "severity": "Serious W/ Hospitalization",
-      "crash_type": "Pending classification",
-      "address": "Los Angeles (exact location pending Waymo data)",
+      "crash_type": "Secondary Crash",
+      "address": "Venice Boulevard near Toberman St.",
       "narrative": "On July [REDACTED], 2026 at 5:41 AM PDT a Waymo Autonomous Vehicle (\"Waymo AC\") operating in Los Angeles, California was involved in a collision involving a passenger car on [REDACTED] near [REDACTED]. \n\nThe Waymo AV was traveling southeastbound in the second from the right lane on [REDACTED] when a passenger car traveling northwestbound on [REDACTED] made contact with a pedestrian walking in the northwestbound lane of [REDACTED]. After this initial contact, the passenger car continued to proceed forward and maneuvered to the left, crossing the double yellow lines into the Waymo AV's lane of travel, and the front of the passenger car made contact with the front left of the Waymo AV. At the time of the impact, the Waymo AV's Level 4 ADS was engaged in autonomous mode. The passenger car and Waymo AV sustained damage. One rider of the Waymo AV alleged a moderate injury and was transported from the scene to a hospital for medical treatment. A second rider of the Waymo AV alleged a minor injury and was not transported to a hospital. The pedestrian struck by the passenger car sustained a serious injury and was transported from the scene to a hospital for medical treatment. \n\nWaymo is reporting this crash under Request No. 1 of Standing General Order 2021-01 because an individual involved was transported from the scene to a hospital for medical treatment. Waymo may supplement or correct its reporting with additional information as it may become available.",
-      "is_estimated_location": true,
-      "in_hub": false
+      "is_estimated_location": false,
+      "in_hub": true
     },
     {
       "id": 18,
       "report_id": "30270-16196",
-      "lat": 32.781758,
-      "lon": -96.793431,
+      "lat": 32.817566,
+      "lon": -96.831939,
       "city": "Dallas",
-      "date": "August 2026",
+      "date": "August 7, 2026",
       "time": "23:31",
       "crash_party": "Pedestrian",
       "severity": "Fatality",
-      "crash_type": "Pending classification",
-      "address": "Dallas (exact location pending Waymo data)",
+      "crash_type": "Secondary Crash",
+      "address": "Maple Avenue near Lucas Dr",
       "narrative": "On August [REDACTED], 2026 at 11:31 PM CDT a Waymo Autonomous Vehicle (\"Waymo AV\") operating in Dallas, Texas was in a collision involving a pedestrian and an SUV on [REDACTED] near [REDACTED]. \n\nThe Waymo AV was traveling northwestbound in the second lane from the right curb on [REDACTED] when it began slowing to yield to a pedestrian walking in the roadway ahead, within the southeastbound lanes of traffic. As the Waymo AV was slowing, an SUV traveling southeastbound in the second lane from the right curb struck the pedestrian, sending the pedestrian towards the Waymo AV. After contacting the ground, the pedestrian made contact with the rear left of the Waymo AV. At the time of the impact, the Waymo AV's Level 4 ADS was engaged in autonomous mode. The pedestrian involved in the collision sustained a fatal injury. \n\nWaymo is reporting this crash under Request No. 1 of Standing General Order 2021-01 because of a fatality. Waymo may supplement or correct its reporting with additional information as it may become available.",
-      "is_estimated_location": true,
-      "in_hub": false
+      "is_estimated_location": false,
+      "in_hub": true
     },
     {
       "id": 19,
       "report_id": "30270-16670",
-      "lat": 34.053667,
-      "lon": -118.242138,
+      "lat": 34.03396,
+      "lon": -118.246511,
       "city": "Los Angeles",
-      "date": "September 2026",
+      "date": "September 13, 2026",
       "time": "22:07",
       "crash_party": "Vehicle (SUV)",
       "severity": "Serious W/ Hospitalization",
-      "crash_type": "Pending classification",
-      "address": "Los Angeles (exact location pending Waymo data)",
+      "crash_type": "V2V Head-on",
+      "address": "East Olympic Boulevard near South Alameda Street",
       "narrative": "On September [REDACTED], 2026 at 10:07 PM PDT a Waymo Autonomous Vehicle (\"Waymo AV\") operating in Los Angeles, California was in a collision involving an SUV on [REDACTED] near [REDACTED].\n\nThe Waymo AV was traveling southeastbound in the right lane on [REDACTED] when an SUV traveling, at a high rate of speed, northwestbound in the rightmost lane of northwestbound [REDACTED], entered the intersection with [REDACTED] and crossed the intersection westbound across three lanes of traffic towards the Waymo AV. The Waymo AV began to slow to yield to the SUV as the SUV continued forward against the proper direction of traffic, and the front of the SUV made contact with the front of the Waymo AV. The Waymo AV was pushed backward, and the rear of the Waymo AV made contact with a streetlight on the south curb of [REDACTED]. At the time of the impact, the Waymo AV's Level 4 ADS was engaged in autonomous mode. Both vehicles and the streetlight sustained damage. The driver of the SUV was transported from the scene to a hospital for medical treatment with alleged serious injuries.\n\nWaymo is reporting this crash under Request No. 1 of Standing General Order 2021-01 because  an individual involved was transported from the scene to a hospital for medical treatment. Waymo may supplement or correct its reporting with additional information as it may become available.",
-      "is_estimated_location": true,
-      "in_hub": false
+      "is_estimated_location": false,
+      "in_hub": true
     },
     {
       "id": 20,
       "report_id": "30270-16816",
-      "lat": 33.757972,
-      "lon": -84.38555,
+      "lat": 33.771254,
+      "lon": -84.389237,
       "city": "Atlanta",
-      "date": "September 2026",
+      "date": "September 4, 2026",
       "time": "03:46",
       "crash_party": "Vehicle (Passenger Car)",
       "severity": "Moderate W/O Hospitalization",
-      "crash_type": "Pending classification",
-      "address": "Atlanta (exact location pending Waymo data)",
+      "crash_type": "V2V F2R",
+      "address": "State Street Northwest at North Avenue Northwest",
       "narrative": "On September [REDACTED], 2026 at 3:46 AM EDT a Waymo Autonomous Vehicle a (\"Waymo AV\") operating in Atlanta, Georgia was in a collision involving a passenger car on [REDACTED] at [REDACTED].\n\nThe Waymo AV was stopped facing south in the dedicated left turn lane on [REDACTED] for a red light at the intersection with [REDACTED]. While the Waymo AV was stopped, a passenger car traveling southbound on [REDACTED] maneuvered left into the dedicated left turn lane and approached the Waymo AV from behind, and the front of the passenger car made contact with the rear of the stationary Waymo AV. At the time of the impact, the Waymo AV's Level 4 ADS was engaged in autonomous mode. The Waymo AV sustained damage. A passenger in the Waymo AV alleged moderate injury.\n\nWaymo is reporting this crash under Request No. 2 of Standing General Order 2021-01. Waymo may supplement or correct its reporting with additional information as it may become available.",
-      "is_estimated_location": true,
-      "in_hub": false
+      "is_estimated_location": false,
+      "in_hub": true
     },
     {
       "id": 21,
       "report_id": "30270-17066",
-      "lat": 33.759238,
-      "lon": -84.393472,
+      "lat": 33.744823,
+      "lon": -84.397632,
       "city": "Atlanta",
       "date": "October 2026",
       "time": "06:19",
@@ -500,6 +500,54 @@
     },
     {
       "id": 22,
+      "report_id": "30270-17173",
+      "lat": 36.159736,
+      "lon": -115.15799,
+      "city": "Las Vegas",
+      "date": "October 2026",
+      "time": "17:11",
+      "crash_party": "Vehicle (Passenger Car)",
+      "severity": "Moderate W/ Hospitalization",
+      "crash_type": "Pending classification",
+      "address": "Las Vegas (exact location pending Waymo data)",
+      "narrative": "On October [REDACTED], 2026, at 5:11 PM PDT, a Waymo Autonomous Vehicle a (\"Waymo AV\") operating in Las Vegas, Nevada was in a collision involving a passenger car on [REDACTED] at [REDACTED].\n\nThe Waymo AV was stopped facing east on [REDACTED] at the intersection with [REDACTED], with its left turn signal activated in preparation for an unprotected left turn on [REDACTED], and yielding to southbound traffic on [REDACTED]. The Waymo AV proceeded forward into the intersection and began slowing within the median to yield to a passenger car traveling southbound on [REDACTED] and approaching the intersection. At the same time, a second passenger car, initially stopped facing east on [REDACTED] at the intersection with [REDACTED], proceeded forward into the intersection and initiated a left turn onto [REDACTED]. As the second passenger car was turning left, the first passenger car maneuvered to the left as it continued forward, and the front of the first passenger car made contact with the front left side of the second passenger car. The first passenger car was pushed southwestbound towards the Waymo AV, and the Waymo AV slowed to a stop to yield to the first passenger car, and the front left side of the first passenger car made contact with the front right side of the stationary Waymo AV. At the time of the impact, the Waymo AV's Level 4 ADS was engaged in autonomous mode. All three vehicles sustained damage. An individual involved was transported to a hospital by an ambulance with alleged moderate injury.  \n\nWaymo is reporting this crash under Request No. 1 of Standing General Order 2021-01 because an individual involved was transported from the scene to a hospital for medical treatment. Waymo may supplement or correct its reporting with additional information as it may become available",
+      "is_estimated_location": true,
+      "in_hub": false
+    },
+    {
+      "id": 23,
+      "report_id": "30270-17479",
+      "lat": 33.435453,
+      "lon": -111.932432,
+      "city": "Phoenix",
+      "date": "October 2026",
+      "time": "10:03",
+      "crash_party": "Vehicle (Pickup Truck)",
+      "severity": "Moderate W/O Hospitalization",
+      "crash_type": "Pending classification",
+      "address": "Tempe (exact location pending Waymo data)",
+      "narrative": "On October [REDACTED], 2026 at 10:03 AM MST, a Waymo Autonomous Vehicle (\"Waymo AV\") operating in Tempe, Arizona was in a collision involving a pickup truck on [REDACTED] near [REDACTED].\n\nThe Waymo AV was traveling southbound on [REDACTED] when it began slowing to yield to standing water located along the west curb of the roadway. As the Waymo AV slowed to a stop in-lane, a pickup truck traveling southbound, in the same lane, maneuvered to the right as it approached the Waymo AV from behind, and the front left side of the pickup truck made contact with the rear right side of the stationary Waymo AV. At the time of the impact, the Waymo AV's Level 4 ADS was engaged in autonomous mode. Both vehicles sustained damage. The passenger in the Waymo AV alleged moderate injury.\n\nWaymo is reporting this crash under Request No. 1 of Standing General Order 2021-01 because a vehicle involved was towed away. Waymo may supplement or correct its reporting with additional information as it may become available.",
+      "is_estimated_location": true,
+      "in_hub": false
+    },
+    {
+      "id": 24,
+      "report_id": "30270-17524",
+      "lat": 34.044538,
+      "lon": -118.235083,
+      "city": "Los Angeles",
+      "date": "October 2026",
+      "time": "08:40",
+      "crash_party": "Vehicle (Van)",
+      "severity": "Serious W/ Hospitalization",
+      "crash_type": "Pending classification",
+      "address": "Los Angeles (exact location pending Waymo data)",
+      "narrative": "On October [REDACTED], 2026 at 8:40 AM PDT, a Waymo Autonomous Vehicle a (\"Waymo AV\") operating in Los Angeles, California was in a collision involving a van on [REDACTED] at [REDACTED].\n\nThe Waymo AV was traveling eastbound in the rightmost lane on [REDACTED] and slowed to a stop for a red light at the intersection with [REDACTED]. While the Waymo AV was stopped, a van traveling at a high rate of speed in the same lane approached the Waymo AV from behind, and the front right side of the van made contact with at least two stationary vehicles, including the rear left side of the Waymo AV. At the time of the impact, the Waymo AV's Level 4 ADS was engaged in autonomous mode. Multiple vehicles sustained damage. The passenger in the Waymo AV was not belted at the time of the collision, and was transported from the scene to a hospital by an ambulance with alleged serious injuries.\n\nWaymo is reporting this crash under Request No. 1 of Standing General Order 2021-01 because an individual involved was transported from the scene to a hospital for medical treatment. Waymo may supplement or correct its reporting with additional information as it may become available.",
+      "is_estimated_location": true,
+      "in_hub": false
+    },
+    {
+      "id": 25,
       "report_id": "30270-6579",
       "lat": 37.771975,
       "lon": -122.413839,
@@ -515,7 +563,7 @@
       "in_hub": true
     },
     {
-      "id": 23,
+      "id": 26,
       "report_id": "30270-7733",
       "lat": 33.40914,
       "lon": -111.972736,
@@ -531,7 +579,7 @@
       "in_hub": true
     },
     {
-      "id": 24,
+      "id": 27,
       "report_id": "30270-7959",
       "lat": 37.751261,
       "lon": -122.436426,
@@ -547,7 +595,7 @@
       "in_hub": true
     },
     {
-      "id": 25,
+      "id": 28,
       "report_id": "30270-8968",
       "lat": 37.775328,
       "lon": -122.427762,
@@ -563,7 +611,7 @@
       "in_hub": true
     },
     {
-      "id": 26,
+      "id": 29,
       "report_id": "30270-9081",
       "lat": 33.524274,
       "lon": -112.100773,
@@ -579,7 +627,7 @@
       "in_hub": true
     },
     {
-      "id": 27,
+      "id": 30,
       "report_id": "30270-9634",
       "lat": 33.404887,
       "lon": -111.995399,
@@ -595,7 +643,7 @@
       "in_hub": true
     },
     {
-      "id": 28,
+      "id": 31,
       "report_id": "30270-9724",
       "lat": 37.777313,
       "lon": -122.40429,
@@ -611,7 +659,7 @@
       "in_hub": true
     },
     {
-      "id": 29,
+      "id": 32,
       "report_id": "30270-9860",
       "lat": 34.033012,
       "lon": -118.268106,
@@ -627,7 +675,7 @@
       "in_hub": true
     },
     {
-      "id": 30,
+      "id": 33,
       "report_id": "30270-9987",
       "lat": 37.775392,
       "lon": -122.406155,
@@ -636,14 +684,14 @@
       "time": "12:10",
       "crash_party": "Cyclist",
       "severity": "Moderate",
-      "crash_type": "Cyclist",
+      "crash_type": "Secondary Crash",
       "address": "7th Street & Stevenson Street",
       "narrative": "Other than an update to the highest injury severity alleged from \"minor\" to \"moderate\" and an update to reflect that property damage did result from the collision, the content of this report is unchanged from the initial report submitted on February [REDACTED], 2025 [REDACTED, MAY CONTAIN CONFIDENTIAL BUSINESS INFORMATION]. \nOn February [REDACTED], 2025 at 12:10 PM PT two Waymo Autonomous Vehicles (\"Waymo AVs\") operating in San Francisco, CA were involved in a collision involving a cyclist on [REDACTED].\nThe first Waymo AV was parked at the northwest-bound curb on [REDACTED]for passenger dropoff. A second Waymo AV (2024 Jaguar I-PACE SADHW2S17R1[REDACTED], 38,609 miles) was also parked for a separate passenger dropoff, located adjacent to the first Waymo AV with the bicycle lane of northwest-bound [REDACTED] between the two Waymo AVs. A bicyclist was traveling northwest-bound on [REDACTED] and approaching the two Waymo AVs from the rear. As the cyclist was passing between the two Waymo AVs, the rear driver side passenger of the first Waymo AV opened the door of the first Waymo AV into the cyclist. The cyclist then fell into the passenger side of the second Waymo AV. At the time of the impact, both Waymo AVs' Level 4 ADS were engaged in autonomous mode. Neither Waymo AV sustained damage. The cyclist was able to move out of the roadway independently and was then transported from the scene in an ambulance. \nWaymo is reporting this crash under Request No. 1 of Standing General Order 2021-01 because an individual involved was transported from the scene to a hospital for medical treatment. Waymo may supplement or correct its reporting with additional information as it may become available.",
       "is_estimated_location": false,
       "in_hub": true
     },
     {
-      "id": 31,
+      "id": 34,
       "report_id": "30270-9992",
       "lat": 33.4951,
       "lon": -111.994872,
@@ -668,12 +716,12 @@
     "Phoenix": {
       "lat": 33.4484,
       "lon": -112.074,
-      "count": 9
+      "count": 10
     },
     "Los Angeles": {
       "lat": 34.0522,
       "lon": -118.2437,
-      "count": 4
+      "count": 5
     },
     "Atlanta": {
       "lat": 33.749,
@@ -693,8 +741,8 @@
     "Las Vegas": {
       "lat": 36.1699,
       "lon": -115.1398,
-      "count": 1
+      "count": 2
     }
   },
-  "total_serious": 31
+  "total_serious": 34
 }

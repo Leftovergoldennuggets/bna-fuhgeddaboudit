@@ -1,24 +1,24 @@
 {
   "meta": {
-    "generated_at": "2026-12-15T07:15:08.439432",
+    "generated_at": "2026-12-21T19:38:35.797053",
     "pipeline_version": "2.0",
-    "total_rows_in_merged": 2559,
+    "total_rows_in_merged": 2726,
     "date_range_start": 202009,
-    "date_range_end": 202610,
-    "federal_data_through": 202610,
-    "federal_data_through_label": "October 2026",
-    "hub_data_through": 202606,
-    "hub_data_through_label": "June 2026",
-    "latest_submission_month": 202610,
-    "federal_complete_through": 202608,
-    "federal_complete_through_label": "August 2026",
+    "date_range_end": 202611,
+    "federal_data_through": 202611,
+    "federal_data_through_label": "November 2026",
+    "hub_data_through": 202609,
+    "hub_data_through_label": "September 2026",
+    "latest_submission_month": 202611,
+    "federal_complete_through": 202609,
+    "federal_complete_through_label": "September 2026",
     "sgo_amendment_3_date": "2025-06-16"
   },
   "overview": {
-    "total_crashes": 2280,
-    "supervised_crashes": 279,
-    "total_all_operations": 2559,
-    "preliminary_count": 310,
+    "total_crashes": 2430,
+    "supervised_crashes": 296,
+    "total_all_operations": 2726,
+    "preliminary_count": 168,
     "cities_count": 15,
     "public_metros_count": 15,
     "cities_list": [
@@ -38,79 +38,85 @@
       "San Francisco",
       "Tampa"
     ],
-    "total_with_time_data": 2278
+    "total_with_time_data": 2428
   },
   "city_breakdown": {
     "San Francisco": {
       "code": "SAN_FRANCISCO",
-      "count": 912,
-      "percentage": 40.0,
+      "count": 952,
+      "percentage": 39.2,
       "status": "public"
     },
     "Los Angeles": {
       "code": "LOS_ANGELES",
-      "count": 506,
-      "percentage": 22.2,
+      "count": 545,
+      "percentage": 22.4,
       "status": "public"
     },
     "Phoenix": {
       "code": "PHOENIX",
-      "count": 487,
-      "percentage": 21.4,
+      "count": 501,
+      "percentage": 20.6,
       "status": "public"
     },
     "Austin": {
       "code": "AUSTIN",
-      "count": 195,
-      "percentage": 8.6,
+      "count": 211,
+      "percentage": 8.7,
       "status": "public"
     },
     "Atlanta": {
       "code": "ATLANTA",
-      "count": 86,
-      "percentage": 3.8,
+      "count": 99,
+      "percentage": 4.1,
       "status": "public"
     },
     "Miami": {
       "code": "MIAMI",
-      "count": 31,
-      "percentage": 1.4,
-      "status": "public"
-    },
-    "Houston": {
-      "code": "HOUSTON",
-      "count": 15,
-      "percentage": 0.7,
+      "count": 39,
+      "percentage": 1.6,
       "status": "public"
     },
     "Dallas": {
       "code": "DALLAS",
-      "count": 14,
-      "percentage": 0.6,
+      "count": 18,
+      "percentage": 0.7,
+      "status": "public"
+    },
+    "Houston": {
+      "code": "HOUSTON",
+      "count": 17,
+      "percentage": 0.7,
       "status": "public"
     },
     "Nashville": {
       "code": "NASHVILLE",
-      "count": 12,
-      "percentage": 0.5,
+      "count": 15,
+      "percentage": 0.6,
       "status": "public"
     },
     "Orlando": {
       "code": "ORLANDO",
-      "count": 8,
-      "percentage": 0.4,
+      "count": 13,
+      "percentage": 0.5,
+      "status": "public"
+    },
+    "San Diego": {
+      "code": "SAN_DIEGO",
+      "count": 6,
+      "percentage": 0.2,
+      "status": "public"
+    },
+    "Las Vegas": {
+      "code": "LAS_VEGAS",
+      "count": 5,
+      "percentage": 0.2,
       "status": "public"
     },
     "San Antonio": {
       "code": "SAN_ANTONIO",
       "count": 4,
       "percentage": 0.2,
-      "status": "public"
-    },
-    "San Diego": {
-      "code": "SAN_DIEGO",
-      "count": 3,
-      "percentage": 0.1,
       "status": "public"
     },
     "Tampa": {
@@ -124,18 +130,6 @@
       "count": 2,
       "percentage": 0.1,
       "status": "public"
-    },
-    "Las Vegas": {
-      "code": "LAS_VEGAS",
-      "count": 1,
-      "percentage": 0.0,
-      "status": "public"
-    },
-    "Other": {
-      "code": "OTHER",
-      "count": 1,
-      "percentage": 0.0,
-      "status": "other"
     }
   },
   "cities": {
@@ -148,7 +142,7 @@
       "public_since": "2023",
       "launched": "2023-08",
       "testing": null,
-      "count": 912
+      "count": 952
     },
     "PHOENIX": {
       "name": "Phoenix",
@@ -159,7 +153,7 @@
       "public_since": "2020",
       "launched": "2020-10",
       "testing": null,
-      "count": 487
+      "count": 501
     },
     "LOS_ANGELES": {
       "name": "Los Angeles",
@@ -170,7 +164,7 @@
       "public_since": "2024",
       "launched": "2024-03",
       "testing": null,
-      "count": 506
+      "count": 545
     },
     "AUSTIN": {
       "name": "Austin",
@@ -181,7 +175,7 @@
       "public_since": "2025",
       "launched": "2025-03",
       "testing": null,
-      "count": 195
+      "count": 211
     },
     "ATLANTA": {
       "name": "Atlanta",
@@ -192,7 +186,7 @@
       "public_since": "2025",
       "launched": "2025-06",
       "testing": null,
-      "count": 86
+      "count": 99
     },
     "MIAMI": {
       "name": "Miami",
@@ -203,7 +197,7 @@
       "public_since": "2026",
       "launched": "2026-01",
       "testing": null,
-      "count": 31
+      "count": 39
     },
     "ORLANDO": {
       "name": "Orlando",
@@ -214,7 +208,7 @@
       "public_since": "2026",
       "launched": "2026-02",
       "testing": null,
-      "count": 8
+      "count": 13
     },
     "DALLAS": {
       "name": "Dallas",
@@ -225,7 +219,7 @@
       "public_since": "2026",
       "launched": "2026-02",
       "testing": null,
-      "count": 14
+      "count": 18
     },
     "HOUSTON": {
       "name": "Houston",
@@ -236,7 +230,7 @@
       "public_since": "2026",
       "launched": "2026-02",
       "testing": null,
-      "count": 15
+      "count": 17
     },
     "SAN_ANTONIO": {
       "name": "San Antonio",
@@ -258,7 +252,7 @@
       "public_since": "2026",
       "launched": "2026-04",
       "testing": null,
-      "count": 12
+      "count": 15
     },
     "DENVER": {
       "name": "Denver",
@@ -280,7 +274,7 @@
       "public_since": "2026",
       "launched": "2026-09",
       "testing": null,
-      "count": 3
+      "count": 6
     },
     "TAMPA": {
       "name": "Tampa",
@@ -302,7 +296,7 @@
       "public_since": "2026",
       "launched": "2026-09",
       "testing": null,
-      "count": 1
+      "count": 5
     },
     "DETROIT": {
       "name": "Detroit",
@@ -402,32 +396,32 @@
   ],
   "severity": {
     "police_reported": {
-      "count": 403,
-      "known_base": 1970,
-      "percentage": 20.5
+      "count": 450,
+      "known_base": 2262,
+      "percentage": 19.9
     },
     "injury_reported": {
-      "count": 184,
-      "known_base": 1970,
-      "percentage": 9.3
+      "count": 218,
+      "known_base": 2262,
+      "percentage": 9.6
     },
     "airbag_any_vehicle": {
-      "count": 82,
-      "known_base": 1970,
-      "percentage": 4.2
+      "count": 102,
+      "known_base": 2262,
+      "percentage": 4.5
     },
     "airbag_ego_vehicle": {
-      "count": 13,
-      "known_base": 1970,
-      "percentage": 0.7
+      "count": 17,
+      "known_base": 2262,
+      "percentage": 0.8
     },
     "serious_injury": {
-      "count": 3,
-      "known_base": 1970,
+      "count": 4,
+      "known_base": 2262,
       "percentage": 0.2
     },
     "moderate_plus": {
-      "count": 31,
+      "count": 34,
       "percentage": 1.4
     },
     "fatality": {
@@ -441,53 +435,53 @@
   },
   "crash_types": {
     "V2V F2R": {
-      "count": 542,
+      "count": 621,
       "percentage": 27.5
     },
     "V2V Lateral": {
-      "count": 395,
-      "percentage": 20.1
+      "count": 444,
+      "percentage": 19.6
     },
     "V2V Backing": {
-      "count": 295,
-      "percentage": 15.0
+      "count": 333,
+      "percentage": 14.7
     },
     "V2V Head-on": {
-      "count": 182,
-      "percentage": 9.2
+      "count": 211,
+      "percentage": 9.3
     },
     "Single Vehicle": {
-      "count": 175,
+      "count": 202,
       "percentage": 8.9
     },
     "V2V Intersection": {
-      "count": 166,
-      "percentage": 8.4
+      "count": 193,
+      "percentage": 8.5
     },
     "All Others": {
-      "count": 98,
+      "count": 113,
       "percentage": 5.0
     },
     "Secondary Crash": {
-      "count": 62,
-      "percentage": 3.1
+      "count": 89,
+      "percentage": 3.9
     },
     "Motorcycle": {
-      "count": 25,
-      "percentage": 1.3
+      "count": 24,
+      "percentage": 1.1
     },
     "Cyclist": {
-      "count": 18,
-      "percentage": 0.9
+      "count": 19,
+      "percentage": 0.8
     },
     "Pedestrian": {
-      "count": 12,
+      "count": 13,
       "percentage": 0.6
     }
   },
   "crash_types_meta": {
-    "classified_count": 1970,
-    "unclassified_count": 310
+    "classified_count": 2262,
+    "unclassified_count": 168
   },
   "monthly_trend": {
     "202009": 1,
@@ -541,346 +535,352 @@
     "202606": 102,
     "202607": 87,
     "202608": 89,
-    "202609": 116,
-    "202610": 17
+    "202609": 117,
+    "202610": 137,
+    "202611": 29
   },
   "monthly_trend_meta": {
-    "complete_through": 202608,
+    "complete_through": 202609,
     "provisional_months": [
-      "202609",
-      "202610"
+      "202610",
+      "202611"
     ],
-    "provisional_count": 133
+    "provisional_count": 166
   },
   "time_periods": {
     "Early Morning": {
-      "count": 93,
+      "count": 99,
       "percentage": 4.1
     },
     "Morning Rush": {
-      "count": 297,
-      "percentage": 13.0
+      "count": 317,
+      "percentage": 13.1
     },
     "Late Morning": {
-      "count": 202,
-      "percentage": 8.9
+      "count": 214,
+      "percentage": 8.8
     },
     "Midday": {
-      "count": 261,
-      "percentage": 11.5
+      "count": 273,
+      "percentage": 11.2
     },
     "Afternoon": {
-      "count": 367,
-      "percentage": 16.1
+      "count": 395,
+      "percentage": 16.3
     },
     "Evening Rush": {
-      "count": 346,
-      "percentage": 15.2
+      "count": 372,
+      "percentage": 15.3
     },
     "Night": {
-      "count": 314,
-      "percentage": 13.8
+      "count": 332,
+      "percentage": 13.7
     },
     "Late Night": {
-      "count": 398,
+      "count": 426,
       "percentage": 17.5
     }
   },
   "temporal": {
-    "rush_hour_count": 643,
-    "rush_hour_percentage": 28.2,
-    "late_night_count": 398,
+    "rush_hour_count": 689,
+    "rush_hour_percentage": 28.4,
+    "late_night_count": 426,
     "late_night_percentage": 17.5,
-    "daytime_count": 1525,
+    "daytime_count": 1625,
     "daytime_percentage": 66.9,
-    "nighttime_count": 753,
+    "nighttime_count": 803,
     "nighttime_percentage": 33.1,
     "hourly_distribution": {
-      "0": 99,
-      "1": 75,
-      "2": 77,
-      "3": 33,
-      "4": 28,
-      "5": 41,
-      "6": 52,
-      "7": 86,
-      "8": 95,
-      "9": 116,
-      "10": 92,
-      "11": 110,
-      "12": 132,
-      "13": 129,
-      "14": 103,
-      "15": 138,
-      "16": 126,
-      "17": 126,
-      "18": 130,
-      "19": 90,
-      "20": 94,
-      "21": 105,
-      "22": 115,
-      "23": 86
+      "0": 102,
+      "1": 80,
+      "2": 84,
+      "3": 38,
+      "4": 30,
+      "5": 45,
+      "6": 54,
+      "7": 90,
+      "8": 103,
+      "9": 124,
+      "10": 100,
+      "11": 114,
+      "12": 134,
+      "13": 139,
+      "14": 110,
+      "15": 152,
+      "16": 133,
+      "17": 135,
+      "18": 139,
+      "19": 98,
+      "20": 104,
+      "21": 110,
+      "22": 118,
+      "23": 92
     },
-    "weekend_count": 574,
-    "weekday_count": 1394,
-    "weekend_percentage": 29.2,
+    "weekend_count": 654,
+    "weekday_count": 1605,
+    "weekend_percentage": 29.0,
     "peak_by_day": {
       "Monday": {
         "peak_hour": 18,
-        "total": 270
+        "total": 318
       },
       "Tuesday": {
         "peak_hour": 15,
-        "total": 245
+        "total": 284
       },
       "Wednesday": {
         "peak_hour": 9,
-        "total": 278
+        "total": 327
       },
       "Thursday": {
         "peak_hour": 16,
-        "total": 276
+        "total": 305
       },
       "Friday": {
-        "peak_hour": 18,
-        "total": 325
+        "peak_hour": 9,
+        "total": 371
       },
       "Saturday": {
-        "peak_hour": 22,
-        "total": 316
+        "peak_hour": 0,
+        "total": 361
       },
       "Sunday": {
         "peak_hour": 2,
-        "total": 258
+        "total": 293
       }
     }
   },
   "day_of_week": {
-    "Monday": 270,
-    "Tuesday": 245,
-    "Wednesday": 278,
-    "Thursday": 276,
-    "Friday": 325,
-    "Saturday": 316,
-    "Sunday": 258
+    "Monday": 318,
+    "Tuesday": 284,
+    "Wednesday": 327,
+    "Thursday": 305,
+    "Friday": 371,
+    "Saturday": 361,
+    "Sunday": 293
   },
   "city_peaks": {
     "San Francisco": {
       "peak_hour": 18,
       "peak_label": "6:00 PM",
-      "total_crashes": 912
+      "total_crashes": 952
     },
     "Phoenix": {
       "peak_hour": 15,
       "peak_label": "3:00 PM",
-      "total_crashes": 485
+      "total_crashes": 499
     },
     "Los Angeles": {
-      "peak_hour": 0,
-      "peak_label": "Midnight",
-      "total_crashes": 506
+      "peak_hour": 15,
+      "peak_label": "3:00 PM",
+      "total_crashes": 545
     },
     "Austin": {
       "peak_hour": 0,
       "peak_label": "Midnight",
-      "total_crashes": 195
+      "total_crashes": 211
     },
     "Atlanta": {
-      "peak_hour": 13,
-      "peak_label": "1:00 PM",
-      "total_crashes": 86
+      "peak_hour": 14,
+      "peak_label": "2:00 PM",
+      "total_crashes": 99
     },
     "Houston": {
       "peak_hour": 22,
       "peak_label": "10:00 PM",
-      "total_crashes": 15
+      "total_crashes": 17
+    },
+    "Orlando": {
+      "peak_hour": 13,
+      "peak_label": "1:00 PM",
+      "total_crashes": 13
     },
     "Nashville": {
       "peak_hour": 2,
       "peak_label": "2:00 AM",
-      "total_crashes": 12
+      "total_crashes": 15
     },
     "Dallas": {
-      "peak_hour": 11,
-      "peak_label": "11:00 AM",
-      "total_crashes": 14
+      "peak_hour": 1,
+      "peak_label": "1:00 AM",
+      "total_crashes": 18
     },
     "Miami": {
-      "peak_hour": 20,
-      "peak_label": "8:00 PM",
-      "total_crashes": 31
+      "peak_hour": 14,
+      "peak_label": "2:00 PM",
+      "total_crashes": 39
     }
   },
   "location_types": {
     "Street": {
-      "count": 1562,
-      "percentage": 68.5
+      "count": 1656,
+      "percentage": 68.1
     },
     "Intersection": {
-      "count": 489,
-      "percentage": 21.4
+      "count": 529,
+      "percentage": 21.8
     },
     "Parking lot": {
-      "count": 202,
-      "percentage": 8.9
+      "count": 212,
+      "percentage": 8.7
     },
     "Highway/freeway": {
-      "count": 15,
-      "percentage": 0.7
+      "count": 20,
+      "percentage": 0.8
     },
     "Traffic circle": {
-      "count": 6,
+      "count": 7,
       "percentage": 0.3
     },
     "Other/unknown": {
       "count": 6,
-      "percentage": 0.3
+      "percentage": 0.2
     }
   },
   "crash_circumstances": {
     "speed_distribution": {
       "0_mph": {
-        "count": 1391,
+        "count": 1482,
         "percentage": 61.1
       },
       "1_5_mph": {
-        "count": 343,
+        "count": 366,
         "percentage": 15.1
       },
       "6_15_mph": {
-        "count": 261,
-        "percentage": 11.5
+        "count": 273,
+        "percentage": 11.3
       },
       "16_25_mph": {
-        "count": 173,
-        "percentage": 7.6
+        "count": 190,
+        "percentage": 7.8
       },
       "26_35_mph": {
-        "count": 73,
+        "count": 77,
         "percentage": 3.2
       },
       "36_plus_mph": {
-        "count": 35,
-        "percentage": 1.5
+        "count": 38,
+        "percentage": 1.6
       }
     },
     "stationary": {
-      "count": 1379,
-      "known_base": 2277,
+      "count": 1470,
+      "known_base": 2427,
       "percentage": 60.6
     },
     "speed_stats": {
-      "total_with_speed_data": 2276,
+      "total_with_speed_data": 2426,
       "median_speed_mph": 0.0,
-      "mean_speed_mph": 4.7,
+      "mean_speed_mph": 4.8,
       "stopped_pct": 61.1,
       "under_5mph_pct": 76.2
     },
     "rear_end": {
-      "count": 542,
-      "waymo_struck_from_behind": 526,
-      "waymo_struck_from_behind_pct": 97.0,
+      "count": 621,
+      "waymo_struck_from_behind": 604,
+      "waymo_struck_from_behind_pct": 97.3,
       "waymo_front_contact": 10
     },
     "crash_type_plain": {
       "Rear-end collision": {
-        "count": 542,
+        "count": 621,
         "percentage": 27.5
       },
       "Side-impact collision": {
-        "count": 395,
-        "percentage": 20.1
+        "count": 444,
+        "percentage": 19.6
       },
       "Backing collision": {
-        "count": 295,
-        "percentage": 15.0
+        "count": 333,
+        "percentage": 14.7
       },
       "Head-on collision": {
-        "count": 182,
-        "percentage": 9.2
+        "count": 211,
+        "percentage": 9.3
       },
       "Single vehicle": {
-        "count": 175,
+        "count": 202,
         "percentage": 8.9
       },
       "Intersection collision": {
-        "count": 166,
-        "percentage": 8.4
+        "count": 193,
+        "percentage": 8.5
       },
       "Other": {
-        "count": 98,
+        "count": 113,
         "percentage": 5.0
       },
       "Secondary crash": {
-        "count": 62,
-        "percentage": 3.1
+        "count": 89,
+        "percentage": 3.9
       },
       "Motorcycle": {
-        "count": 25,
-        "percentage": 1.3
+        "count": 24,
+        "percentage": 1.1
       },
       "Cyclist": {
-        "count": 18,
-        "percentage": 0.9
+        "count": 19,
+        "percentage": 0.8
       },
       "Pedestrian": {
-        "count": 12,
+        "count": 13,
         "percentage": 0.6
       }
     },
     "vulnerable_road_users": {
-      "total": 62,
-      "percentage": 2.7,
-      "pedestrian": 13,
-      "cyclist": 21,
-      "motorcycle": 28
+      "total": 58,
+      "percentage": 2.4,
+      "pedestrian": 14,
+      "cyclist": 19,
+      "motorcycle": 25
     }
   },
   "city_mileage": {
     "San Francisco": {
       "miles_millions": 99.105,
-      "crashes_in_window": 817,
-      "crashes_per_million_miles": 8.2
+      "crashes_in_window": 907,
+      "crashes_per_million_miles": 9.2
     },
     "Phoenix": {
       "miles_millions": 102.126,
-      "crashes_in_window": 450,
-      "crashes_per_million_miles": 4.4
+      "crashes_in_window": 485,
+      "crashes_per_million_miles": 4.7
     },
     "Los Angeles": {
       "miles_millions": 82.461,
-      "crashes_in_window": 440,
-      "crashes_per_million_miles": 5.3
+      "crashes_in_window": 504,
+      "crashes_per_million_miles": 6.1
     },
     "Austin": {
       "miles_millions": 26.911,
-      "crashes_in_window": 162,
-      "crashes_per_million_miles": 6.0
+      "crashes_in_window": 193,
+      "crashes_per_million_miles": 7.2
     },
     "Atlanta": {
       "miles_millions": 12.013,
-      "crashes_in_window": 61,
-      "crashes_per_million_miles": 5.1
+      "crashes_in_window": 83,
+      "crashes_per_million_miles": 6.9
     },
     "Miami": {
       "miles_millions": 4.017,
-      "crashes_in_window": 13,
-      "crashes_per_million_miles": 3.2
+      "crashes_in_window": 31,
+      "crashes_per_million_miles": 7.7
     },
     "Orlando": {
       "miles_millions": 3.325,
-      "crashes_in_window": 6,
-      "crashes_per_million_miles": 1.8
+      "crashes_in_window": 8,
+      "crashes_per_million_miles": 2.4
     },
     "Dallas": {
       "miles_millions": 3.551,
-      "crashes_in_window": 6,
-      "crashes_per_million_miles": 1.7
+      "crashes_in_window": 14,
+      "crashes_per_million_miles": 3.9
     },
     "Houston": {
       "miles_millions": 1.957,
-      "crashes_in_window": 8,
-      "crashes_per_million_miles": 4.1
+      "crashes_in_window": 14,
+      "crashes_per_million_miles": 7.2
     },
     "San Antonio": {
       "miles_millions": 1.237,
@@ -889,27 +889,27 @@
     },
     "Nashville": {
       "miles_millions": 2.396,
-      "crashes_in_window": 4,
-      "crashes_per_million_miles": 1.7
+      "crashes_in_window": 12,
+      "crashes_per_million_miles": 5.0
     },
     "Denver": {
       "miles_millions": null,
-      "crashes_in_window": 0,
+      "crashes_in_window": 2,
       "crashes_per_million_miles": null
     },
     "San Diego": {
       "miles_millions": null,
-      "crashes_in_window": 0,
+      "crashes_in_window": 3,
       "crashes_per_million_miles": null
     },
     "Tampa": {
       "miles_millions": null,
-      "crashes_in_window": 0,
+      "crashes_in_window": 3,
       "crashes_per_million_miles": null
     },
     "Las Vegas": {
       "miles_millions": null,
-      "crashes_in_window": 0,
+      "crashes_in_window": 1,
       "crashes_per_million_miles": null
     },
     "Detroit": {
@@ -929,292 +929,466 @@
     }
   },
   "city_mileage_meta": {
-    "data_through": "June 2026",
-    "data_through_ym": 202606,
+    "data_through": "September 2026",
+    "data_through_ym": 202609,
     "source_url": "https://waymo.com/safety/impact/#downloads"
   },
   "benchmarks": {
     "overall": {
       "serious_injury": {
-        "waymo_count": 3,
-        "predicted_human_count": 57.9,
-        "waymo_rate_per_million": 0.011,
-        "human_rate_per_million": 0.213,
+        "waymo_count": 4,
+        "predicted_human_count": 76.4,
+        "waymo_rate_per_million": 0.012,
+        "human_rate_per_million": 0.225,
         "reduction_pct": 94.8,
-        "reduction_ci_low": 83.2,
-        "reduction_ci_high": 99.2
+        "reduction_ci_low": 85.2,
+        "reduction_ci_high": 98.8
       },
       "any_injury": {
-        "waymo_count": 183,
-        "predicted_human_count": 1023.9,
-        "waymo_rate_per_million": 0.674,
-        "human_rate_per_million": 3.774,
-        "reduction_pct": 82.1,
-        "reduction_ci_low": 78.9,
-        "reduction_ci_high": 85.0
+        "waymo_count": 215,
+        "predicted_human_count": 1354.8,
+        "waymo_rate_per_million": 0.634,
+        "human_rate_per_million": 3.995,
+        "reduction_pct": 84.1,
+        "reduction_ci_low": 81.5,
+        "reduction_ci_high": 86.5
       },
       "airbag": {
-        "waymo_count": 80,
-        "predicted_human_count": 438.3,
+        "waymo_count": 100,
+        "predicted_human_count": 601.2,
         "waymo_rate_per_million": 0.295,
-        "human_rate_per_million": 1.615,
-        "reduction_pct": 81.7,
-        "reduction_ci_low": 76.6,
-        "reduction_ci_high": 86.0
+        "human_rate_per_million": 1.773,
+        "reduction_pct": 83.4,
+        "reduction_ci_low": 79.2,
+        "reduction_ci_high": 86.9
       },
       "police": {
-        "waymo_count": 392,
-        "predicted_human_count": 1510.8,
-        "waymo_rate_per_million": 1.445,
-        "human_rate_per_million": 5.568,
-        "reduction_pct": 74.1,
-        "reduction_ci_low": 70.9,
-        "reduction_ci_high": 76.9
-      },
-      "fatal": {
-        "waymo_count": 2,
-        "predicted_human_count": 9.6,
-        "waymo_rate_per_million": 0.007,
-        "human_rate_per_million": 0.036,
-        "reduction_pct": 79.3,
-        "reduction_ci_low": 15.3,
-        "reduction_ci_high": 98.3
+        "waymo_count": 444,
+        "predicted_human_count": 2095.8,
+        "waymo_rate_per_million": 1.309,
+        "human_rate_per_million": 6.18,
+        "reduction_pct": 78.8,
+        "reduction_ci_low": 76.4,
+        "reduction_ci_high": 81.0
       }
     },
     "by_metro": {
       "San Francisco": {
         "serious_injury": {
           "waymo_count": 2,
-          "predicted_human_count": 32.2,
-          "waymo_rate_per_million": 0.024,
-          "human_rate_per_million": 0.391,
-          "reduction_pct": 93.8,
-          "reduction_ci_low": 74.6,
-          "reduction_ci_high": 99.5
+          "predicted_human_count": 40.8,
+          "waymo_rate_per_million": 0.02,
+          "human_rate_per_million": 0.412,
+          "reduction_pct": 95.1,
+          "reduction_ci_low": 80.0,
+          "reduction_ci_high": 99.6
         },
         "any_injury": {
-          "waymo_count": 55,
-          "predicted_human_count": 547.2,
-          "waymo_rate_per_million": 0.667,
-          "human_rate_per_million": 6.639,
-          "reduction_pct": 89.9,
-          "reduction_ci_low": 86.4,
-          "reduction_ci_high": 92.7
+          "waymo_count": 60,
+          "predicted_human_count": 694.9,
+          "waymo_rate_per_million": 0.605,
+          "human_rate_per_million": 7.012,
+          "reduction_pct": 91.4,
+          "reduction_ci_low": 88.5,
+          "reduction_ci_high": 93.7
         },
         "airbag": {
-          "waymo_count": 26,
-          "predicted_human_count": 158.2,
-          "waymo_rate_per_million": 0.315,
-          "human_rate_per_million": 1.919,
-          "reduction_pct": 83.6,
-          "reduction_ci_low": 74.7,
-          "reduction_ci_high": 90.0
+          "waymo_count": 27,
+          "predicted_human_count": 210.2,
+          "waymo_rate_per_million": 0.272,
+          "human_rate_per_million": 2.121,
+          "reduction_pct": 87.2,
+          "reduction_ci_low": 80.4,
+          "reduction_ci_high": 92.1
         },
         "police": {
-          "waymo_count": 119,
-          "predicted_human_count": 563.9,
-          "waymo_rate_per_million": 1.444,
-          "human_rate_per_million": 6.842,
-          "reduction_pct": 78.9,
-          "reduction_ci_low": 74.1,
-          "reduction_ci_high": 83.0
-        },
-        "fatal": {
-          "waymo_count": 1,
-          "predicted_human_count": 5.0,
-          "waymo_rate_per_million": 0.012,
-          "human_rate_per_million": 0.06,
-          "reduction_pct": 79.8,
-          "reduction_ci_low": -33.8,
-          "reduction_ci_high": 99.7
+          "waymo_count": 129,
+          "predicted_human_count": 721.1,
+          "waymo_rate_per_million": 1.302,
+          "human_rate_per_million": 7.276,
+          "reduction_pct": 82.1,
+          "reduction_ci_low": 78.2,
+          "reduction_ci_high": 85.5
         }
       },
       "Atlanta": {
         "serious_injury": {
           "waymo_count": 0,
-          "predicted_human_count": 2.0,
+          "predicted_human_count": 2.6,
           "waymo_rate_per_million": 0.0,
-          "human_rate_per_million": 0.229,
+          "human_rate_per_million": 0.218,
           "reduction_pct": 100.0,
-          "reduction_ci_low": -87.4,
+          "reduction_ci_low": -41.2,
           "reduction_ci_high": 100.0
         },
         "any_injury": {
-          "waymo_count": 7,
-          "predicted_human_count": 56.8,
-          "waymo_rate_per_million": 0.812,
-          "human_rate_per_million": 6.58,
-          "reduction_pct": 87.7,
-          "reduction_ci_low": 72.5,
-          "reduction_ci_high": 95.7
+          "waymo_count": 11,
+          "predicted_human_count": 77.9,
+          "waymo_rate_per_million": 0.916,
+          "human_rate_per_million": 6.487,
+          "reduction_pct": 85.9,
+          "reduction_ci_low": 73.0,
+          "reduction_ci_high": 93.7
         },
         "airbag": {
-          "waymo_count": 2,
-          "predicted_human_count": 24.4,
-          "waymo_rate_per_million": 0.232,
-          "human_rate_per_million": 2.831,
-          "reduction_pct": 91.8,
-          "reduction_ci_low": 66.7,
-          "reduction_ci_high": 99.3
+          "waymo_count": 4,
+          "predicted_human_count": 36.2,
+          "waymo_rate_per_million": 0.333,
+          "human_rate_per_million": 3.016,
+          "reduction_pct": 89.0,
+          "reduction_ci_low": 68.9,
+          "reduction_ci_high": 97.6
         },
         "police": {
-          "waymo_count": 17,
-          "predicted_human_count": 152.2,
-          "waymo_rate_per_million": 1.971,
-          "human_rate_per_million": 17.644,
-          "reduction_pct": 88.8,
-          "reduction_ci_low": 81.1,
-          "reduction_ci_high": 94.0
-        },
-        "fatal": {
+          "waymo_count": 19,
+          "predicted_human_count": 225.1,
+          "waymo_rate_per_million": 1.582,
+          "human_rate_per_million": 18.736,
+          "reduction_pct": 91.6,
+          "reduction_ci_low": 86.1,
+          "reduction_ci_high": 95.3
+        }
+      },
+      "San Antonio": {
+        "serious_injury": {
           "waymo_count": 0,
           "predicted_human_count": 0.2,
           "waymo_rate_per_million": 0.0,
-          "human_rate_per_million": 0.018,
+          "human_rate_per_million": 0.132,
           "reduction_pct": 100.0,
-          "reduction_ci_low": -2366.5,
+          "reduction_ci_low": -2161.6,
           "reduction_ci_high": 100.0
+        },
+        "any_injury": {
+          "waymo_count": 0,
+          "predicted_human_count": 4.9,
+          "waymo_rate_per_million": 0.0,
+          "human_rate_per_million": 3.957,
+          "reduction_pct": 100.0,
+          "reduction_ci_low": 24.7,
+          "reduction_ci_high": 100.0
+        },
+        "airbag": {
+          "waymo_count": 0,
+          "predicted_human_count": 3.5,
+          "waymo_rate_per_million": 0.0,
+          "human_rate_per_million": 2.866,
+          "reduction_pct": 100.0,
+          "reduction_ci_low": -4.0,
+          "reduction_ci_high": 100.0
+        },
+        "police": {
+          "waymo_count": 0,
+          "predicted_human_count": 13.5,
+          "waymo_rate_per_million": 0.0,
+          "human_rate_per_million": 10.896,
+          "reduction_pct": 100.0,
+          "reduction_ci_low": 72.6,
+          "reduction_ci_high": 100.0
+        }
+      },
+      "Dallas": {
+        "serious_injury": {
+          "waymo_count": 1,
+          "predicted_human_count": 0.6,
+          "waymo_rate_per_million": 0.282,
+          "human_rate_per_million": 0.161,
+          "reduction_pct": -74.8,
+          "reduction_ci_low": -1017.1,
+          "reduction_ci_high": 97.8
+        },
+        "any_injury": {
+          "waymo_count": 2,
+          "predicted_human_count": 11.6,
+          "waymo_rate_per_million": 0.563,
+          "human_rate_per_million": 3.265,
+          "reduction_pct": 82.7,
+          "reduction_ci_low": 29.9,
+          "reduction_ci_high": 98.6
+        },
+        "airbag": {
+          "waymo_count": 2,
+          "predicted_human_count": 8.6,
+          "waymo_rate_per_million": 0.563,
+          "human_rate_per_million": 2.427,
+          "reduction_pct": 76.8,
+          "reduction_ci_low": 5.7,
+          "reduction_ci_high": 98.1
+        },
+        "police": {
+          "waymo_count": 3,
+          "predicted_human_count": 24.9,
+          "waymo_rate_per_million": 0.845,
+          "human_rate_per_million": 7.021,
+          "reduction_pct": 88.0,
+          "reduction_ci_low": 60.9,
+          "reduction_ci_high": 98.1
+        }
+      },
+      "Nashville": {
+        "serious_injury": {
+          "waymo_count": 0,
+          "predicted_human_count": 0.7,
+          "waymo_rate_per_million": 0.0,
+          "human_rate_per_million": 0.305,
+          "reduction_pct": 100.0,
+          "reduction_ci_low": -405.1,
+          "reduction_ci_high": 100.0
+        },
+        "any_injury": {
+          "waymo_count": 1,
+          "predicted_human_count": 14.1,
+          "waymo_rate_per_million": 0.417,
+          "human_rate_per_million": 5.887,
+          "reduction_pct": 92.9,
+          "reduction_ci_low": 54.8,
+          "reduction_ci_high": 99.9
+        },
+        "airbag": {
+          "waymo_count": 0,
+          "predicted_human_count": 7.2,
+          "waymo_rate_per_million": 0.0,
+          "human_rate_per_million": 3.002,
+          "reduction_pct": 100.0,
+          "reduction_ci_low": 48.7,
+          "reduction_ci_high": 100.0
+        },
+        "police": {
+          "waymo_count": 2,
+          "predicted_human_count": 28.8,
+          "waymo_rate_per_million": 0.835,
+          "human_rate_per_million": 12.029,
+          "reduction_pct": 93.1,
+          "reduction_ci_low": 71.8,
+          "reduction_ci_high": 99.4
+        }
+      },
+      "Houston": {
+        "serious_injury": {
+          "waymo_count": 0,
+          "predicted_human_count": 0.4,
+          "waymo_rate_per_million": 0.0,
+          "human_rate_per_million": 0.194,
+          "reduction_pct": 100.0,
+          "reduction_ci_low": -870.8,
+          "reduction_ci_high": 100.0
+        },
+        "any_injury": {
+          "waymo_count": 0,
+          "predicted_human_count": 7.6,
+          "waymo_rate_per_million": 0.0,
+          "human_rate_per_million": 3.868,
+          "reduction_pct": 100.0,
+          "reduction_ci_low": 51.3,
+          "reduction_ci_high": 100.0
+        },
+        "airbag": {
+          "waymo_count": 0,
+          "predicted_human_count": 4.9,
+          "waymo_rate_per_million": 0.0,
+          "human_rate_per_million": 2.524,
+          "reduction_pct": 100.0,
+          "reduction_ci_low": 25.3,
+          "reduction_ci_high": 100.0
+        },
+        "police": {
+          "waymo_count": 1,
+          "predicted_human_count": 19.6,
+          "waymo_rate_per_million": 0.511,
+          "human_rate_per_million": 10.024,
+          "reduction_pct": 94.9,
+          "reduction_ci_low": 67.5,
+          "reduction_ci_high": 99.9
         }
       },
       "Los Angeles": {
         "serious_injury": {
           "waymo_count": 0,
-          "predicted_human_count": 10.5,
+          "predicted_human_count": 12.7,
           "waymo_rate_per_million": 0.0,
-          "human_rate_per_million": 0.156,
+          "human_rate_per_million": 0.154,
           "reduction_pct": 100.0,
-          "reduction_ci_low": 64.8,
+          "reduction_ci_low": 71.0,
           "reduction_ci_high": 100.0
         },
         "any_injury": {
-          "waymo_count": 58,
-          "predicted_human_count": 171.4,
-          "waymo_rate_per_million": 0.864,
-          "human_rate_per_million": 2.554,
-          "reduction_pct": 66.2,
-          "reduction_ci_low": 54.7,
-          "reduction_ci_high": 75.3
+          "waymo_count": 70,
+          "predicted_human_count": 196.0,
+          "waymo_rate_per_million": 0.849,
+          "human_rate_per_million": 2.377,
+          "reduction_pct": 64.3,
+          "reduction_ci_low": 53.5,
+          "reduction_ci_high": 73.2
         },
         "airbag": {
-          "waymo_count": 19,
-          "predicted_human_count": 84.9,
-          "waymo_rate_per_million": 0.283,
-          "human_rate_per_million": 1.266,
-          "reduction_pct": 77.6,
-          "reduction_ci_low": 63.1,
-          "reduction_ci_high": 87.5
+          "waymo_count": 27,
+          "predicted_human_count": 95.3,
+          "waymo_rate_per_million": 0.327,
+          "human_rate_per_million": 1.156,
+          "reduction_pct": 71.7,
+          "reduction_ci_low": 56.8,
+          "reduction_ci_high": 82.5
         },
         "police": {
-          "waymo_count": 80,
-          "predicted_human_count": 245.1,
-          "waymo_rate_per_million": 1.192,
-          "human_rate_per_million": 3.653,
-          "reduction_pct": 67.4,
+          "waymo_count": 88,
+          "predicted_human_count": 267.0,
+          "waymo_rate_per_million": 1.067,
+          "human_rate_per_million": 3.238,
+          "reduction_pct": 67.0,
           "reduction_ci_low": 58.2,
-          "reduction_ci_high": 75.0
-        },
-        "fatal": {
-          "waymo_count": 0,
-          "predicted_human_count": 1.6,
-          "waymo_rate_per_million": 0.0,
-          "human_rate_per_million": 0.025,
-          "reduction_pct": 100.0,
-          "reduction_ci_low": -124.3,
-          "reduction_ci_high": 100.0
+          "reduction_ci_high": 74.4
         }
       },
       "Phoenix": {
         "serious_injury": {
           "waymo_count": 1,
-          "predicted_human_count": 9.5,
-          "waymo_rate_per_million": 0.011,
-          "human_rate_per_million": 0.104,
-          "reduction_pct": 89.5,
-          "reduction_ci_low": 33.0,
+          "predicted_human_count": 12.7,
+          "waymo_rate_per_million": 0.01,
+          "human_rate_per_million": 0.124,
+          "reduction_pct": 92.1,
+          "reduction_ci_low": 49.7,
           "reduction_ci_high": 99.9
         },
         "any_injury": {
-          "waymo_count": 52,
-          "predicted_human_count": 180.0,
-          "waymo_rate_per_million": 0.564,
-          "human_rate_per_million": 1.954,
-          "reduction_pct": 71.1,
-          "reduction_ci_low": 60.7,
-          "reduction_ci_high": 79.3
+          "waymo_count": 55,
+          "predicted_human_count": 221.5,
+          "waymo_rate_per_million": 0.539,
+          "human_rate_per_million": 2.168,
+          "reduction_pct": 75.2,
+          "reduction_ci_low": 66.5,
+          "reduction_ci_high": 82.1
         },
         "airbag": {
-          "waymo_count": 28,
-          "predicted_human_count": 121.8,
+          "waymo_count": 31,
+          "predicted_human_count": 147.4,
           "waymo_rate_per_million": 0.304,
-          "human_rate_per_million": 1.323,
-          "reduction_pct": 77.0,
-          "reduction_ci_low": 65.2,
-          "reduction_ci_high": 85.6
+          "human_rate_per_million": 1.444,
+          "reduction_pct": 79.0,
+          "reduction_ci_low": 68.8,
+          "reduction_ci_high": 86.5
         },
         "police": {
-          "waymo_count": 151,
-          "predicted_human_count": 423.0,
-          "waymo_rate_per_million": 1.639,
-          "human_rate_per_million": 4.592,
-          "reduction_pct": 64.3,
-          "reduction_ci_low": 57.2,
-          "reduction_ci_high": 70.5
+          "waymo_count": 161,
+          "predicted_human_count": 497.9,
+          "waymo_rate_per_million": 1.576,
+          "human_rate_per_million": 4.875,
+          "reduction_pct": 67.7,
+          "reduction_ci_low": 61.5,
+          "reduction_ci_high": 73.1
+        }
+      },
+      "Miami": {
+        "serious_injury": {
+          "waymo_count": 0,
+          "predicted_human_count": 0.5,
+          "waymo_rate_per_million": 0.0,
+          "human_rate_per_million": 0.134,
+          "reduction_pct": 100.0,
+          "reduction_ci_low": -583.8,
+          "reduction_ci_high": 100.0
         },
-        "fatal": {
+        "any_injury": {
           "waymo_count": 1,
-          "predicted_human_count": 2.3,
-          "waymo_rate_per_million": 0.011,
-          "human_rate_per_million": 0.025,
-          "reduction_pct": 57.2,
-          "reduction_ci_low": -174.4,
-          "reduction_ci_high": 99.5
+          "predicted_human_count": 17.1,
+          "waymo_rate_per_million": 0.249,
+          "human_rate_per_million": 4.265,
+          "reduction_pct": 94.2,
+          "reduction_ci_low": 62.8,
+          "reduction_ci_high": 99.9
+        },
+        "airbag": {
+          "waymo_count": 1,
+          "predicted_human_count": 8.7,
+          "waymo_rate_per_million": 0.249,
+          "human_rate_per_million": 2.159,
+          "reduction_pct": 88.5,
+          "reduction_ci_low": 26.4,
+          "reduction_ci_high": 99.9
+        },
+        "police": {
+          "waymo_count": 10,
+          "predicted_human_count": 90.0,
+          "waymo_rate_per_million": 2.489,
+          "human_rate_per_million": 22.411,
+          "reduction_pct": 88.9,
+          "reduction_ci_low": 78.1,
+          "reduction_ci_high": 95.2
+        }
+      },
+      "Orlando": {
+        "serious_injury": {
+          "waymo_count": 0,
+          "predicted_human_count": 0.4,
+          "waymo_rate_per_million": 0.0,
+          "human_rate_per_million": 0.129,
+          "reduction_pct": 100.0,
+          "reduction_ci_low": -760.8,
+          "reduction_ci_high": 100.0
+        },
+        "any_injury": {
+          "waymo_count": 1,
+          "predicted_human_count": 9.4,
+          "waymo_rate_per_million": 0.301,
+          "human_rate_per_million": 2.822,
+          "reduction_pct": 89.3,
+          "reduction_ci_low": 32.0,
+          "reduction_ci_high": 99.9
+        },
+        "airbag": {
+          "waymo_count": 0,
+          "predicted_human_count": 4.4,
+          "waymo_rate_per_million": 0.0,
+          "human_rate_per_million": 1.328,
+          "reduction_pct": 100.0,
+          "reduction_ci_low": 16.5,
+          "reduction_ci_high": 100.0
+        },
+        "police": {
+          "waymo_count": 3,
+          "predicted_human_count": 20.5,
+          "waymo_rate_per_million": 0.902,
+          "human_rate_per_million": 6.177,
+          "reduction_pct": 85.4,
+          "reduction_ci_low": 52.6,
+          "reduction_ci_high": 97.7
         }
       },
       "Austin": {
         "serious_injury": {
           "waymo_count": 0,
-          "predicted_human_count": 3.7,
+          "predicted_human_count": 4.8,
           "waymo_rate_per_million": 0.0,
-          "human_rate_per_million": 0.175,
+          "human_rate_per_million": 0.177,
           "reduction_pct": 100.0,
-          "reduction_ci_low": -0.2,
+          "reduction_ci_low": 22.4,
           "reduction_ci_high": 100.0
         },
         "any_injury": {
-          "waymo_count": 11,
-          "predicted_human_count": 68.6,
-          "waymo_rate_per_million": 0.522,
-          "human_rate_per_million": 3.255,
-          "reduction_pct": 84.0,
-          "reduction_ci_low": 69.3,
-          "reduction_ci_high": 92.8
+          "waymo_count": 14,
+          "predicted_human_count": 99.7,
+          "waymo_rate_per_million": 0.52,
+          "human_rate_per_million": 3.707,
+          "reduction_pct": 86.0,
+          "reduction_ci_low": 74.9,
+          "reduction_ci_high": 93.0
         },
         "airbag": {
-          "waymo_count": 5,
-          "predicted_human_count": 48.9,
-          "waymo_rate_per_million": 0.237,
-          "human_rate_per_million": 2.323,
-          "reduction_pct": 89.8,
-          "reduction_ci_low": 73.9,
-          "reduction_ci_high": 97.2
+          "waymo_count": 8,
+          "predicted_human_count": 74.7,
+          "waymo_rate_per_million": 0.297,
+          "human_rate_per_million": 2.776,
+          "reduction_pct": 89.3,
+          "reduction_ci_low": 77.2,
+          "reduction_ci_high": 95.9
         },
         "police": {
-          "waymo_count": 25,
-          "predicted_human_count": 126.5,
-          "waymo_rate_per_million": 1.187,
-          "human_rate_per_million": 6.006,
-          "reduction_pct": 80.2,
-          "reduction_ci_low": 69.4,
-          "reduction_ci_high": 88.0
-        },
-        "fatal": {
-          "waymo_count": 0,
-          "predicted_human_count": 0.6,
-          "waymo_rate_per_million": 0.0,
-          "human_rate_per_million": 0.026,
-          "reduction_pct": 100.0,
-          "reduction_ci_low": -570.8,
-          "reduction_ci_high": 100.0
+          "waymo_count": 28,
+          "predicted_human_count": 187.4,
+          "waymo_rate_per_million": 1.04,
+          "human_rate_per_million": 6.962,
+          "reduction_pct": 85.1,
+          "reduction_ci_low": 77.4,
+          "reduction_ci_high": 90.7
         }
       }
     },
@@ -1222,506 +1396,405 @@
       "serious_injury": {
         "All Others": {
           "waymo_count": 0,
-          "predicted_human_count": 1.0,
+          "predicted_human_count": 1.3,
           "waymo_rate_per_million": 0.0,
           "human_rate_per_million": 0.004,
           "reduction_pct": 100.0,
-          "reduction_ci_low": -296.7,
+          "reduction_ci_low": -191.8,
           "reduction_ci_high": 100.0
         },
         "Cyclist": {
           "waymo_count": 0,
-          "predicted_human_count": 4.6,
+          "predicted_human_count": 6.0,
           "waymo_rate_per_million": 0.0,
-          "human_rate_per_million": 0.017,
+          "human_rate_per_million": 0.018,
           "reduction_pct": 100.0,
-          "reduction_ci_low": 20.0,
+          "reduction_ci_low": 37.7,
           "reduction_ci_high": 100.0
         },
         "Motorcycle": {
           "waymo_count": 1,
-          "predicted_human_count": 6.9,
-          "waymo_rate_per_million": 0.004,
+          "predicted_human_count": 8.9,
+          "waymo_rate_per_million": 0.003,
           "human_rate_per_million": 0.026,
-          "reduction_pct": 85.6,
-          "reduction_ci_low": 7.5,
-          "reduction_ci_high": 99.8
+          "reduction_pct": 88.8,
+          "reduction_ci_low": 28.0,
+          "reduction_ci_high": 99.9
         },
         "Pedestrian": {
           "waymo_count": 0,
-          "predicted_human_count": 14.1,
+          "predicted_human_count": 18.1,
           "waymo_rate_per_million": 0.0,
-          "human_rate_per_million": 0.052,
+          "human_rate_per_million": 0.053,
           "reduction_pct": 100.0,
-          "reduction_ci_low": 73.7,
+          "reduction_ci_low": 79.6,
           "reduction_ci_high": 100.0
         },
         "Secondary Crash": {
-          "waymo_count": 2,
-          "predicted_human_count": 4.1,
-          "waymo_rate_per_million": 0.008,
+          "waymo_count": 3,
+          "predicted_human_count": 5.5,
+          "waymo_rate_per_million": 0.009,
           "human_rate_per_million": 0.016,
-          "reduction_pct": 51.7,
-          "reduction_ci_low": -98.4,
-          "reduction_ci_high": 96.0
+          "reduction_pct": 45.0,
+          "reduction_ci_low": -80.6,
+          "reduction_ci_high": 91.4
         },
         "Single Vehicle": {
           "waymo_count": 0,
-          "predicted_human_count": 5.5,
+          "predicted_human_count": 7.4,
           "waymo_rate_per_million": 0.0,
-          "human_rate_per_million": 0.02,
+          "human_rate_per_million": 0.022,
           "reduction_pct": 100.0,
-          "reduction_ci_low": 32.7,
+          "reduction_ci_low": 49.8,
           "reduction_ci_high": 100.0
         },
         "V2V Backing": {
           "waymo_count": 0,
-          "predicted_human_count": 0.0,
+          "predicted_human_count": 0.1,
           "waymo_rate_per_million": 0.0,
           "human_rate_per_million": 0.0,
           "reduction_pct": 100.0,
-          "reduction_ci_low": -16763.4,
+          "reduction_ci_low": -11590.5,
           "reduction_ci_high": 100.0
         },
         "V2V F2R": {
           "waymo_count": 0,
-          "predicted_human_count": 3.1,
+          "predicted_human_count": 4.3,
           "waymo_rate_per_million": 0.0,
-          "human_rate_per_million": 0.012,
+          "human_rate_per_million": 0.013,
           "reduction_pct": 100.0,
-          "reduction_ci_low": -18.4,
+          "reduction_ci_low": 13.0,
           "reduction_ci_high": 100.0
         },
         "V2V Head-on": {
           "waymo_count": 0,
-          "predicted_human_count": 1.7,
+          "predicted_human_count": 2.5,
           "waymo_rate_per_million": 0.0,
-          "human_rate_per_million": 0.006,
+          "human_rate_per_million": 0.007,
           "reduction_pct": 100.0,
-          "reduction_ci_low": -116.2,
+          "reduction_ci_low": -52.6,
           "reduction_ci_high": 100.0
         },
         "V2V Intersection": {
           "waymo_count": 0,
-          "predicted_human_count": 14.9,
+          "predicted_human_count": 19.9,
           "waymo_rate_per_million": 0.0,
-          "human_rate_per_million": 0.055,
+          "human_rate_per_million": 0.059,
           "reduction_pct": 100.0,
-          "reduction_ci_low": 75.2,
+          "reduction_ci_low": 81.5,
           "reduction_ci_high": 100.0
         },
         "V2V Lateral": {
           "waymo_count": 0,
-          "predicted_human_count": 1.7,
+          "predicted_human_count": 2.3,
           "waymo_rate_per_million": 0.0,
-          "human_rate_per_million": 0.006,
+          "human_rate_per_million": 0.007,
           "reduction_pct": 100.0,
-          "reduction_ci_low": -120.0,
+          "reduction_ci_low": -66.1,
           "reduction_ci_high": 100.0
         }
       },
       "any_injury": {
         "All Others": {
           "waymo_count": 3,
-          "predicted_human_count": 20.0,
-          "waymo_rate_per_million": 0.011,
-          "human_rate_per_million": 0.074,
-          "reduction_pct": 85.0,
-          "reduction_ci_low": 51.3,
-          "reduction_ci_high": 97.6
+          "predicted_human_count": 26.5,
+          "waymo_rate_per_million": 0.009,
+          "human_rate_per_million": 0.078,
+          "reduction_pct": 88.7,
+          "reduction_ci_low": 63.1,
+          "reduction_ci_high": 98.2
         },
         "Cyclist": {
           "waymo_count": 9,
-          "predicted_human_count": 65.1,
-          "waymo_rate_per_million": 0.033,
-          "human_rate_per_million": 0.24,
-          "reduction_pct": 86.2,
-          "reduction_ci_low": 71.7,
-          "reduction_ci_high": 94.4
+          "predicted_human_count": 82.2,
+          "waymo_rate_per_million": 0.027,
+          "human_rate_per_million": 0.242,
+          "reduction_pct": 89.1,
+          "reduction_ci_low": 77.6,
+          "reduction_ci_high": 95.6
         },
         "Motorcycle": {
-          "waymo_count": 8,
-          "predicted_human_count": 43.5,
-          "waymo_rate_per_million": 0.029,
-          "human_rate_per_million": 0.16,
-          "reduction_pct": 81.6,
-          "reduction_ci_low": 60.8,
-          "reduction_ci_high": 93.1
+          "waymo_count": 4,
+          "predicted_human_count": 55.2,
+          "waymo_rate_per_million": 0.012,
+          "human_rate_per_million": 0.163,
+          "reduction_pct": 92.8,
+          "reduction_ci_low": 79.6,
+          "reduction_ci_high": 98.4
         },
         "Pedestrian": {
-          "waymo_count": 7,
-          "predicted_human_count": 93.4,
-          "waymo_rate_per_million": 0.026,
-          "human_rate_per_million": 0.344,
-          "reduction_pct": 92.5,
-          "reduction_ci_low": 83.3,
+          "waymo_count": 8,
+          "predicted_human_count": 118.5,
+          "waymo_rate_per_million": 0.024,
+          "human_rate_per_million": 0.35,
+          "reduction_pct": 93.3,
+          "reduction_ci_low": 85.6,
           "reduction_ci_high": 97.4
         },
         "Secondary Crash": {
-          "waymo_count": 23,
-          "predicted_human_count": 55.7,
-          "waymo_rate_per_million": 0.087,
-          "human_rate_per_million": 0.212,
-          "reduction_pct": 58.7,
-          "reduction_ci_low": 34.8,
-          "reduction_ci_high": 75.6
+          "waymo_count": 37,
+          "predicted_human_count": 74.2,
+          "waymo_rate_per_million": 0.111,
+          "human_rate_per_million": 0.223,
+          "reduction_pct": 50.1,
+          "reduction_ci_low": 28.2,
+          "reduction_ci_high": 66.7
         },
         "Single Vehicle": {
           "waymo_count": 2,
-          "predicted_human_count": 72.3,
-          "waymo_rate_per_million": 0.007,
-          "human_rate_per_million": 0.266,
-          "reduction_pct": 97.2,
-          "reduction_ci_low": 88.8,
+          "predicted_human_count": 96.0,
+          "waymo_rate_per_million": 0.006,
+          "human_rate_per_million": 0.283,
+          "reduction_pct": 97.9,
+          "reduction_ci_low": 91.5,
           "reduction_ci_high": 99.8
         },
         "V2V Backing": {
-          "waymo_count": 6,
-          "predicted_human_count": 8.5,
-          "waymo_rate_per_million": 0.022,
-          "human_rate_per_million": 0.031,
-          "reduction_pct": 29.6,
-          "reduction_ci_low": -68.0,
-          "reduction_ci_high": 78.1
+          "waymo_count": 7,
+          "predicted_human_count": 11.0,
+          "waymo_rate_per_million": 0.021,
+          "human_rate_per_million": 0.032,
+          "reduction_pct": 36.5,
+          "reduction_ci_low": -43.0,
+          "reduction_ci_high": 78.0
         },
         "V2V F2R": {
-          "waymo_count": 88,
-          "predicted_human_count": 169.7,
-          "waymo_rate_per_million": 0.324,
-          "human_rate_per_million": 0.626,
-          "reduction_pct": 48.2,
-          "reduction_ci_low": 34.3,
-          "reduction_ci_high": 59.8
+          "waymo_count": 100,
+          "predicted_human_count": 232.6,
+          "waymo_rate_per_million": 0.295,
+          "human_rate_per_million": 0.686,
+          "reduction_pct": 57.0,
+          "reduction_ci_low": 46.3,
+          "reduction_ci_high": 66.1
         },
         "V2V Head-on": {
-          "waymo_count": 10,
-          "predicted_human_count": 20.0,
-          "waymo_rate_per_million": 0.037,
-          "human_rate_per_million": 0.074,
-          "reduction_pct": 50.1,
-          "reduction_ci_low": 1.2,
-          "reduction_ci_high": 78.7
+          "waymo_count": 12,
+          "predicted_human_count": 28.6,
+          "waymo_rate_per_million": 0.035,
+          "human_rate_per_million": 0.084,
+          "reduction_pct": 58.1,
+          "reduction_ci_low": 21.5,
+          "reduction_ci_high": 80.5
         },
         "V2V Intersection": {
-          "waymo_count": 15,
-          "predicted_human_count": 405.5,
-          "waymo_rate_per_million": 0.055,
-          "human_rate_per_million": 1.495,
-          "reduction_pct": 96.3,
-          "reduction_ci_low": 93.5,
-          "reduction_ci_high": 98.1
+          "waymo_count": 17,
+          "predicted_human_count": 536.9,
+          "waymo_rate_per_million": 0.05,
+          "human_rate_per_million": 1.583,
+          "reduction_pct": 96.8,
+          "reduction_ci_low": 94.6,
+          "reduction_ci_high": 98.3
         },
         "V2V Lateral": {
-          "waymo_count": 12,
-          "predicted_human_count": 68.6,
-          "waymo_rate_per_million": 0.044,
-          "human_rate_per_million": 0.253,
-          "reduction_pct": 82.5,
-          "reduction_ci_low": 67.3,
-          "reduction_ci_high": 91.8
+          "waymo_count": 16,
+          "predicted_human_count": 89.0,
+          "waymo_rate_per_million": 0.047,
+          "human_rate_per_million": 0.263,
+          "reduction_pct": 82.0,
+          "reduction_ci_low": 69.0,
+          "reduction_ci_high": 90.6
         }
       },
       "airbag": {
         "All Others": {
           "waymo_count": 2,
-          "predicted_human_count": 9.7,
-          "waymo_rate_per_million": 0.007,
-          "human_rate_per_million": 0.036,
-          "reduction_pct": 79.4,
-          "reduction_ci_low": 15.9,
-          "reduction_ci_high": 98.3
+          "predicted_human_count": 13.1,
+          "waymo_rate_per_million": 0.006,
+          "human_rate_per_million": 0.039,
+          "reduction_pct": 84.8,
+          "reduction_ci_low": 37.8,
+          "reduction_ci_high": 98.7
         },
         "Cyclist": {
           "waymo_count": 0,
-          "predicted_human_count": 0.6,
+          "predicted_human_count": 0.8,
           "waymo_rate_per_million": 0.0,
           "human_rate_per_million": 0.002,
           "reduction_pct": 100.0,
-          "reduction_ci_low": -519.3,
+          "reduction_ci_low": -373.1,
           "reduction_ci_high": 100.0
         },
         "Motorcycle": {
           "waymo_count": 0,
-          "predicted_human_count": 2.3,
+          "predicted_human_count": 3.0,
           "waymo_rate_per_million": 0.0,
           "human_rate_per_million": 0.009,
           "reduction_pct": 100.0,
-          "reduction_ci_low": -59.3,
+          "reduction_ci_low": -24.2,
           "reduction_ci_high": 100.0
         },
         "Pedestrian": {
           "waymo_count": 0,
-          "predicted_human_count": 1.2,
+          "predicted_human_count": 1.5,
           "waymo_rate_per_million": 0.0,
           "human_rate_per_million": 0.004,
           "reduction_pct": 100.0,
-          "reduction_ci_low": -225.4,
+          "reduction_ci_low": -153.1,
           "reduction_ci_high": 100.0
         },
         "Secondary Crash": {
-          "waymo_count": 19,
-          "predicted_human_count": 30.3,
-          "waymo_rate_per_million": 0.072,
-          "human_rate_per_million": 0.115,
-          "reduction_pct": 37.3,
-          "reduction_ci_low": -3.7,
-          "reduction_ci_high": 65.1
+          "waymo_count": 25,
+          "predicted_human_count": 41.1,
+          "waymo_rate_per_million": 0.075,
+          "human_rate_per_million": 0.124,
+          "reduction_pct": 39.2,
+          "reduction_ci_low": 5.4,
+          "reduction_ci_high": 63.2
         },
         "Single Vehicle": {
           "waymo_count": 0,
-          "predicted_human_count": 54.3,
+          "predicted_human_count": 73.8,
           "waymo_rate_per_million": 0.0,
-          "human_rate_per_million": 0.2,
+          "human_rate_per_million": 0.218,
           "reduction_pct": 100.0,
-          "reduction_ci_low": 93.2,
+          "reduction_ci_low": 95.0,
           "reduction_ci_high": 100.0
         },
         "V2V Backing": {
           "waymo_count": 1,
-          "predicted_human_count": 1.6,
-          "waymo_rate_per_million": 0.004,
+          "predicted_human_count": 2.2,
+          "waymo_rate_per_million": 0.003,
           "human_rate_per_million": 0.006,
-          "reduction_pct": 38.7,
-          "reduction_ci_low": -301.3,
-          "reduction_ci_high": 99.2
+          "reduction_pct": 54.6,
+          "reduction_ci_low": -197.1,
+          "reduction_ci_high": 99.4
         },
         "V2V F2R": {
-          "waymo_count": 34,
-          "predicted_human_count": 57.8,
-          "waymo_rate_per_million": 0.125,
-          "human_rate_per_million": 0.213,
-          "reduction_pct": 41.1,
-          "reduction_ci_low": 14.0,
-          "reduction_ci_high": 61.5
+          "waymo_count": 41,
+          "predicted_human_count": 81.5,
+          "waymo_rate_per_million": 0.121,
+          "human_rate_per_million": 0.24,
+          "reduction_pct": 49.7,
+          "reduction_ci_low": 28.9,
+          "reduction_ci_high": 65.7
         },
         "V2V Head-on": {
-          "waymo_count": 9,
-          "predicted_human_count": 13.7,
-          "waymo_rate_per_million": 0.033,
-          "human_rate_per_million": 0.05,
-          "reduction_pct": 34.2,
-          "reduction_ci_low": -35.2,
-          "reduction_ci_high": 73.5
+          "waymo_count": 11,
+          "predicted_human_count": 20.0,
+          "waymo_rate_per_million": 0.032,
+          "human_rate_per_million": 0.059,
+          "reduction_pct": 44.9,
+          "reduction_ci_low": -6.0,
+          "reduction_ci_high": 75.4
         },
         "V2V Intersection": {
-          "waymo_count": 12,
-          "predicted_human_count": 242.7,
+          "waymo_count": 15,
+          "predicted_human_count": 331.2,
           "waymo_rate_per_million": 0.044,
-          "human_rate_per_million": 0.895,
-          "reduction_pct": 95.1,
-          "reduction_ci_low": 90.8,
+          "human_rate_per_million": 0.977,
+          "reduction_pct": 95.5,
+          "reduction_ci_low": 92.1,
           "reduction_ci_high": 97.7
         },
         "V2V Lateral": {
-          "waymo_count": 3,
-          "predicted_human_count": 23.4,
-          "waymo_rate_per_million": 0.011,
-          "human_rate_per_million": 0.086,
-          "reduction_pct": 87.2,
-          "reduction_ci_low": 58.3,
-          "reduction_ci_high": 98.0
+          "waymo_count": 5,
+          "predicted_human_count": 30.8,
+          "waymo_rate_per_million": 0.015,
+          "human_rate_per_million": 0.091,
+          "reduction_pct": 83.8,
+          "reduction_ci_low": 58.5,
+          "reduction_ci_high": 95.6
         }
       },
       "police": {
         "All Others": {
           "waymo_count": 9,
-          "predicted_human_count": 27.0,
-          "waymo_rate_per_million": 0.033,
-          "human_rate_per_million": 0.1,
-          "reduction_pct": 66.7,
-          "reduction_ci_low": 31.8,
-          "reduction_ci_high": 86.5
+          "predicted_human_count": 39.9,
+          "waymo_rate_per_million": 0.027,
+          "human_rate_per_million": 0.118,
+          "reduction_pct": 77.4,
+          "reduction_ci_low": 53.8,
+          "reduction_ci_high": 90.9
         },
         "Cyclist": {
           "waymo_count": 6,
-          "predicted_human_count": 46.4,
-          "waymo_rate_per_million": 0.022,
-          "human_rate_per_million": 0.171,
-          "reduction_pct": 87.1,
-          "reduction_ci_low": 69.3,
-          "reduction_ci_high": 96.0
+          "predicted_human_count": 58.4,
+          "waymo_rate_per_million": 0.018,
+          "human_rate_per_million": 0.172,
+          "reduction_pct": 89.7,
+          "reduction_ci_low": 75.6,
+          "reduction_ci_high": 96.8
         },
         "Motorcycle": {
-          "waymo_count": 9,
-          "predicted_human_count": 32.3,
-          "waymo_rate_per_million": 0.033,
-          "human_rate_per_million": 0.119,
-          "reduction_pct": 72.1,
-          "reduction_ci_low": 42.9,
-          "reduction_ci_high": 88.7
+          "waymo_count": 7,
+          "predicted_human_count": 41.1,
+          "waymo_rate_per_million": 0.021,
+          "human_rate_per_million": 0.121,
+          "reduction_pct": 83.0,
+          "reduction_ci_low": 61.9,
+          "reduction_ci_high": 94.1
         },
         "Pedestrian": {
-          "waymo_count": 5,
-          "predicted_human_count": 65.2,
+          "waymo_count": 6,
+          "predicted_human_count": 82.5,
           "waymo_rate_per_million": 0.018,
-          "human_rate_per_million": 0.24,
-          "reduction_pct": 92.3,
-          "reduction_ci_low": 80.4,
-          "reduction_ci_high": 97.9
-        },
-        "Secondary Crash": {
-          "waymo_count": 40,
-          "predicted_human_count": 65.6,
-          "waymo_rate_per_million": 0.152,
-          "human_rate_per_million": 0.249,
-          "reduction_pct": 39.0,
-          "reduction_ci_low": 13.4,
-          "reduction_ci_high": 58.6
-        },
-        "Single Vehicle": {
-          "waymo_count": 11,
-          "predicted_human_count": 212.5,
-          "waymo_rate_per_million": 0.041,
-          "human_rate_per_million": 0.783,
-          "reduction_pct": 94.8,
-          "reduction_ci_low": 90.1,
+          "human_rate_per_million": 0.243,
+          "reduction_pct": 92.7,
+          "reduction_ci_low": 82.8,
           "reduction_ci_high": 97.7
         },
-        "V2V Backing": {
-          "waymo_count": 39,
-          "predicted_human_count": 24.1,
-          "waymo_rate_per_million": 0.144,
-          "human_rate_per_million": 0.089,
-          "reduction_pct": -61.9,
-          "reduction_ci_low": -131.6,
-          "reduction_ci_high": -8.9
-        },
-        "V2V F2R": {
-          "waymo_count": 123,
-          "predicted_human_count": 294.8,
-          "waymo_rate_per_million": 0.453,
-          "human_rate_per_million": 1.087,
-          "reduction_pct": 58.3,
-          "reduction_ci_low": 49.0,
-          "reduction_ci_high": 66.3
-        },
-        "V2V Head-on": {
-          "waymo_count": 35,
-          "predicted_human_count": 36.4,
-          "waymo_rate_per_million": 0.129,
-          "human_rate_per_million": 0.134,
-          "reduction_pct": 3.8,
-          "reduction_ci_low": -39.9,
-          "reduction_ci_high": 36.7
-        },
-        "V2V Intersection": {
-          "waymo_count": 58,
-          "predicted_human_count": 529.2,
-          "waymo_rate_per_million": 0.214,
-          "human_rate_per_million": 1.95,
-          "reduction_pct": 89.0,
-          "reduction_ci_low": 85.3,
-          "reduction_ci_high": 92.0
-        },
-        "V2V Lateral": {
-          "waymo_count": 57,
-          "predicted_human_count": 175.9,
-          "waymo_rate_per_million": 0.21,
-          "human_rate_per_million": 0.648,
-          "reduction_pct": 67.6,
-          "reduction_ci_low": 56.5,
-          "reduction_ci_high": 76.5
-        }
-      },
-      "fatal": {
-        "All Others": {
-          "waymo_count": 0,
-          "predicted_human_count": 0.2,
-          "waymo_rate_per_million": 0.0,
-          "human_rate_per_million": 0.001,
-          "reduction_pct": 100.0,
-          "reduction_ci_low": -2492.0,
-          "reduction_ci_high": 100.0
-        },
-        "Cyclist": {
-          "waymo_count": 0,
-          "predicted_human_count": 0.2,
-          "waymo_rate_per_million": 0.0,
-          "human_rate_per_million": 0.001,
-          "reduction_pct": 100.0,
-          "reduction_ci_low": -2248.4,
-          "reduction_ci_high": 100.0
-        },
-        "Motorcycle": {
-          "waymo_count": 1,
-          "predicted_human_count": 1.2,
-          "waymo_rate_per_million": 0.004,
-          "human_rate_per_million": 0.004,
-          "reduction_pct": 15.0,
-          "reduction_ci_low": -462.2,
-          "reduction_ci_high": 98.9
-        },
-        "Pedestrian": {
-          "waymo_count": 0,
-          "predicted_human_count": 3.4,
-          "waymo_rate_per_million": 0.0,
-          "human_rate_per_million": 0.013,
-          "reduction_pct": 100.0,
-          "reduction_ci_low": -8.1,
-          "reduction_ci_high": 100.0
-        },
         "Secondary Crash": {
-          "waymo_count": 1,
-          "predicted_human_count": 0.7,
-          "waymo_rate_per_million": 0.004,
-          "human_rate_per_million": 0.003,
-          "reduction_pct": -41.7,
-          "reduction_ci_low": -857.5,
-          "reduction_ci_high": 98.3
+          "waymo_count": 55,
+          "predicted_human_count": 88.5,
+          "waymo_rate_per_million": 0.165,
+          "human_rate_per_million": 0.266,
+          "reduction_pct": 37.8,
+          "reduction_ci_low": 16.1,
+          "reduction_ci_high": 55.2
         },
         "Single Vehicle": {
-          "waymo_count": 0,
-          "predicted_human_count": 1.4,
-          "waymo_rate_per_million": 0.0,
-          "human_rate_per_million": 0.005,
-          "reduction_pct": 100.0,
-          "reduction_ci_low": -174.9,
-          "reduction_ci_high": 100.0
+          "waymo_count": 12,
+          "predicted_human_count": 288.9,
+          "waymo_rate_per_million": 0.035,
+          "human_rate_per_million": 0.852,
+          "reduction_pct": 95.8,
+          "reduction_ci_low": 92.2,
+          "reduction_ci_high": 98.1
         },
         "V2V Backing": {
-          "waymo_count": 0,
-          "predicted_human_count": 0.0,
-          "waymo_rate_per_million": 0.0,
-          "human_rate_per_million": 0.0,
-          "reduction_pct": 100.0,
-          "reduction_ci_low": -68038.2,
-          "reduction_ci_high": 100.0
+          "waymo_count": 43,
+          "predicted_human_count": 35.6,
+          "waymo_rate_per_million": 0.127,
+          "human_rate_per_million": 0.105,
+          "reduction_pct": -20.9,
+          "reduction_ci_low": -70.1,
+          "reduction_ci_high": 16.9
         },
         "V2V F2R": {
-          "waymo_count": 0,
-          "predicted_human_count": 0.2,
-          "waymo_rate_per_million": 0.0,
-          "human_rate_per_million": 0.001,
-          "reduction_pct": 100.0,
-          "reduction_ci_low": -2279.9,
-          "reduction_ci_high": 100.0
+          "waymo_count": 137,
+          "predicted_human_count": 430.2,
+          "waymo_rate_per_million": 0.404,
+          "human_rate_per_million": 1.269,
+          "reduction_pct": 68.2,
+          "reduction_ci_low": 61.5,
+          "reduction_ci_high": 74.0
         },
         "V2V Head-on": {
-          "waymo_count": 0,
-          "predicted_human_count": 0.4,
-          "waymo_rate_per_million": 0.0,
-          "human_rate_per_million": 0.001,
-          "reduction_pct": 100.0,
-          "reduction_ci_low": -1010.7,
-          "reduction_ci_high": 100.0
+          "waymo_count": 38,
+          "predicted_human_count": 54.1,
+          "waymo_rate_per_million": 0.112,
+          "human_rate_per_million": 0.16,
+          "reduction_pct": 29.8,
+          "reduction_ci_low": -0.6,
+          "reduction_ci_high": 52.9
         },
         "V2V Intersection": {
-          "waymo_count": 0,
-          "predicted_human_count": 1.9,
-          "waymo_rate_per_million": 0.0,
-          "human_rate_per_million": 0.007,
-          "reduction_pct": 100.0,
-          "reduction_ci_low": -93.0,
-          "reduction_ci_high": 100.0
+          "waymo_count": 65,
+          "predicted_human_count": 725.9,
+          "waymo_rate_per_million": 0.192,
+          "human_rate_per_million": 2.141,
+          "reduction_pct": 91.0,
+          "reduction_ci_low": 88.2,
+          "reduction_ci_high": 93.4
         },
         "V2V Lateral": {
-          "waymo_count": 0,
-          "predicted_human_count": 0.1,
-          "waymo_rate_per_million": 0.0,
-          "human_rate_per_million": 0.0,
-          "reduction_pct": 100.0,
-          "reduction_ci_low": -5019.6,
-          "reduction_ci_high": 100.0
+          "waymo_count": 66,
+          "predicted_human_count": 244.6,
+          "waymo_rate_per_million": 0.195,
+          "human_rate_per_million": 0.721,
+          "reduction_pct": 73.0,
+          "reduction_ci_low": 64.5,
+          "reduction_ci_high": 79.9
         }
       }
     }
@@ -1731,10 +1804,10 @@
     "study_url": "https://doi.org/10.1080/15389588.2025.2499887",
     "study_citation": "Kusano et al. (2025), Traffic Injury Prevention",
     "total_rider_only_miles": 339098000,
-    "data_through": "June 2026",
+    "data_through": "September 2026",
     "serious_crash_reduction_pct": 94.8,
-    "injury_crash_reduction_pct": 82.1,
-    "airbag_crash_reduction_pct": 81.7
+    "injury_crash_reduction_pct": 84.1,
+    "airbag_crash_reduction_pct": 83.4
   },
   "quarterly_rates": {
     "amendment_3_quarter": 202506,
@@ -1809,6 +1882,16 @@
           "crashes_per_million": 5.6,
           "injury_per_million": 0.53,
           "police_per_million": 0.93
+        },
+        {
+          "quarter": 202609,
+          "miles_millions": 51.288,
+          "crashes": 241,
+          "injury": 27,
+          "police": 34,
+          "crashes_per_million": 4.7,
+          "injury_per_million": 0.53,
+          "police_per_million": 0.66
         }
       ],
       "San Francisco": [
@@ -1881,6 +1964,16 @@
           "crashes_per_million": 6.0,
           "injury_per_million": 0.52,
           "police_per_million": 0.72
+        },
+        {
+          "quarter": 202609,
+          "miles_millions": 16.684,
+          "crashes": 90,
+          "injury": 5,
+          "police": 11,
+          "crashes_per_million": 5.39,
+          "injury_per_million": 0.3,
+          "police_per_million": 0.66
         }
       ],
       "Phoenix": [
@@ -1953,6 +2046,16 @@
           "crashes_per_million": 3.46,
           "injury_per_million": 0.52,
           "police_per_million": 0.95
+        },
+        {
+          "quarter": 202609,
+          "miles_millions": 10.005,
+          "crashes": 35,
+          "injury": 3,
+          "police": 10,
+          "crashes_per_million": 3.5,
+          "injury_per_million": 0.3,
+          "police_per_million": 1.0
         }
       ],
       "Los Angeles": [
@@ -2025,6 +2128,16 @@
           "crashes_per_million": 5.76,
           "injury_per_million": 0.72,
           "police_per_million": 0.98
+        },
+        {
+          "quarter": 202609,
+          "miles_millions": 15.363,
+          "crashes": 64,
+          "injury": 12,
+          "police": 8,
+          "crashes_per_million": 4.17,
+          "injury_per_million": 0.78,
+          "police_per_million": 0.52
         }
       ],
       "Austin": [
@@ -2077,6 +2190,16 @@
           "crashes_per_million": 7.77,
           "injury_per_million": 0.0,
           "police_per_million": 0.95
+        },
+        {
+          "quarter": 202609,
+          "miles_millions": 5.847,
+          "crashes": 31,
+          "injury": 3,
+          "police": 3,
+          "crashes_per_million": 5.3,
+          "injury_per_million": 0.51,
+          "police_per_million": 0.51
         }
       ],
       "Atlanta": [
@@ -2089,6 +2212,16 @@
           "crashes_per_million": 7.09,
           "injury_per_million": 0.62,
           "police_per_million": 1.54
+        },
+        {
+          "quarter": 202609,
+          "miles_millions": 3.389,
+          "crashes": 21,
+          "injury": 4,
+          "police": 2,
+          "crashes_per_million": 6.2,
+          "injury_per_million": 1.18,
+          "police_per_million": 0.59
         }
       ]
     }
@@ -2198,6 +2331,13 @@
       "source": "Waymo Safety Impact Data Hub CSV1, data through June 2026",
       "url": "https://storage.googleapis.com/waymo-uploads/files/documents/safety/safety-impact-data/CSV1%20-%20RO%20Miles%20per%20Location%20202009-202606-2022benchmark.csv",
       "kind": "hub"
+    },
+    {
+      "date": "2026-09-30",
+      "miles_millions": 339.098,
+      "source": "Waymo Safety Impact Data Hub CSV1, data through September 2026",
+      "url": "https://storage.googleapis.com/waymo-uploads/files/documents/safety/safety-impact-data/CSV1%20-%20RO%20Miles%20per%20Location%20202009-202609-2022benchmark.csv",
+      "kind": "hub"
     }
   ],
   "fatal_crashes": [
@@ -2233,37 +2373,36 @@
     }
   ],
   "geocoding": {
-    "total_mapped": 2280,
-    "accurate": 1780,
-    "estimated": 500,
-    "accuracy_pct": 78.1,
+    "total_mapped": 2430,
+    "accurate": 2047,
+    "estimated": 383,
+    "accuracy_pct": 84.2,
     "by_city": {
-      "San Francisco": 83,
-      "Phoenix": 79,
-      "Los Angeles": 78,
-      "Austin": 78,
-      "Atlanta": 63,
-      "Houston": 53,
-      "Orlando": 62,
-      "Nashville": 25,
+      "San Francisco": 88,
+      "Phoenix": 83,
+      "Los Angeles": 84,
+      "Austin": 87,
+      "Atlanta": 74,
+      "Houston": 71,
+      "Orlando": 46,
+      "Nashville": 73,
       "San Antonio": 100,
-      "Dallas": 43,
-      "Miami": 23,
-      "Las Vegas": 0,
-      "Denver": 0,
-      "San Diego": 0,
-      "Tampa": 0,
-      "OTHER": 0
+      "Dallas": 78,
+      "Miami": 51,
+      "Las Vegas": 20,
+      "Denver": 100,
+      "San Diego": 50,
+      "Tampa": 100
     },
-    "zip_coverage": 1966,
-    "zip_coverage_pct": 86.2,
-    "zip_checked": 1625,
-    "zip_match_pct": 63.3,
+    "zip_coverage": 2257,
+    "zip_coverage_pct": 92.9,
+    "zip_checked": 1892,
+    "zip_match_pct": 64.5,
     "tiers": {
-      "street": 571,
-      "road": 1209,
-      "zip": 184,
-      "city": 316,
+      "street": 632,
+      "road": 1415,
+      "zip": 208,
+      "city": 175,
       "metro": 0
     }
   }

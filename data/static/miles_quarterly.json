@@ -91,6 +91,24 @@
         "LOS_ANGELES": 67.098
       },
       "source_url": "https://storage.googleapis.com/waymo-uploads/files/documents/safety/safety-impact-data/CSV1%20-%20RO%20Miles%20per%20Location%20202009-202606-2022benchmark.csv"
+    },
+    {
+      "through": 202609,
+      "total_miles_millions": 339.098,
+      "metros": {
+        "MIAMI": 4.017,
+        "DALLAS": 3.551,
+        "SAN_ANTONIO": 1.237,
+        "SAN_FRANCISCO": 99.105,
+        "ATLANTA": 12.013,
+        "LOS_ANGELES": 82.461,
+        "HOUSTON": 1.957,
+        "ORLANDO": 3.325,
+        "AUSTIN": 26.911,
+        "NASHVILLE": 2.396,
+        "PHOENIX": 102.126
+      },
+      "source_url": "https://storage.googleapis.com/waymo-uploads/files/documents/safety/safety-impact-data/CSV1%20-%20RO%20Miles%20per%20Location%20202009-202609-2022benchmark.csv"
     }
   ]
 }
