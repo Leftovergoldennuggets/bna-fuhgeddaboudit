@@ -3,7 +3,7 @@
   "source_url": "https://waymo.com/safety/impact/#downloads",
   "data_through": "September 2026",
   "data_through_ym": 202609,
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-28",
   "cities": {
     "San Francisco": {
       "miles_millions": 99.105
